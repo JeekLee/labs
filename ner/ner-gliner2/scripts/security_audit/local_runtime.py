@@ -17,7 +17,8 @@ def write_json(path, value):
 
 
 class Runtime:
-    def __init__(self, directory, device):
+    def __init__(self, directory, device, *, normalize_grade_values=False):
+        self.normalize_grade_values = normalize_grade_values
         self.directory, self.device = Path(directory), device
         self.directory.mkdir(parents=True, exist_ok=True)
         self.progress = {'stage': 'initializing', 'pid': os.getpid()}
@@ -60,7 +61,10 @@ class Runtime:
         folder.mkdir(parents=True, exist_ok=True)
         engine = JointIEEngine(model, device=self.device)
         schemas = {k: ontology.joint_schema(engine, scope=k) for k in ('ledger', 'narrative')}
-        record_schemas = {k: ontology.record_schema(model, k) for k in ontology.records}
+        from config.security_audit.normalization import GRADE_POLICY, normalize_grades, restore_records
+        normalized = getattr(self, 'normalize_grade_values', False)
+        record_schemas = {k: ontology.record_schema(model, k, normalize_grade_values=True) if normalized
+                          else ontology.record_schema(model, k) for k in ontology.records}
         out, seconds = {}, {}
         for task in ('entities', 'relations', 'records'):
             items = golds['records' if task == 'records' else 'paragraphs']
@@ -73,24 +77,28 @@ class Runtime:
                     self.check()
                     g = item['gold']
                     key = hashlib.sha256((item['doc_id'] + ':' + str(i) + ':' + g.text +
-                                          (g.record if task == 'records' else '')).encode()).hexdigest()
+                                          (g.record if task == 'records' else '') + (GRADE_POLICY if normalized else '')).encode()).hexdigest()
                     self.progress = {'stage': f'{condition}/{split}/{task}', 'completed': i, 'total': len(items), 'pid': os.getpid()}
                     if i < len(cached):
                         row = cached[i]
                         if row['id'] != key: raise RuntimeError('Prediction checkpoint input mismatch')
                     else:
                         start = time.perf_counter()
+                        mapped = normalize_grades(g.text) if normalized else None
+                        text = mapped.text if mapped else g.text
                         if task == 'entities':
-                            raw = model.extract_entities(g.text, ontology.extract_labels(), threshold=0.5, include_spans=True)
-                            pred = sorted({(v['start'], v['end'], k) for k, vs in raw['entities'].items() for v in vs})
+                            raw = model.extract_entities(text, ontology.extract_labels(), threshold=0.5, include_spans=True)
+                            pred = sorted({(*mapped.original_span(v['start'], v['end']), k) if mapped
+                                           else (v['start'], v['end'], k)
+                                           for k, vs in raw['entities'].items() for v in vs})
                         elif task == 'relations':
-                            raw = engine.extract(g.text, schemas[item['doc_kind']], config=JointIEConfig(entity_threshold=0.5)).to_dict()
-                            names = {v['id']: v['text'] for v in raw['entities']}
+                            raw = engine.extract(text, schemas[item['doc_kind']], config=JointIEConfig(entity_threshold=0.5)).to_dict()
+                            names = {v['id']: mapped.surface(v['start'], v['end']) if mapped else v['text'] for v in raw['entities']}
                             pred = sorted({(names[r['head']], r['type'], names[r['tail']]) for r in raw['relations']})
                         else:
-                            raw = model.extract(g.text, record_schemas[g.record]).get(g.record) or [{}]
+                            raw = model.extract(text, record_schemas[g.record], **({'include_spans': True} if normalized else {})).get(g.record) or [{}]
                             raw = raw[0] if isinstance(raw, list) else raw
-                            pred = {k: v for k, v in (raw or {}).items() if v not in (None, '', [])}
+                            pred = restore_records(mapped, raw or {}, ontology.records[g.record]) if normalized else {k: v for k, v in (raw or {}).items() if v not in (None, '', [])}
                         torch.cuda.synchronize() if self.device == 'cuda' else None
                         row = {'id': key, 'doc_id': item['doc_id'], 'index': i, 'prediction': pred,
                                'seconds': time.perf_counter() - start}

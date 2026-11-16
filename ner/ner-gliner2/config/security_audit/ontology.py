@@ -72,10 +72,14 @@ class Ontology:
                 schema = schema.relation(r.type, list(r.sources), list(r.targets))
         return schema
 
-    def record_schema(self, model, record_name: str):
+    def record_schema(self, model, record_name: str, *, normalize_grade_values: bool = False):
         builder = model.create_schema().structure(record_name)
+        from config.security_audit.normalization import normalize_grades
         for f in self.records[record_name].fields:
-            builder = builder.field(f.name, dtype=f.dtype, choices=list(f.choices) if f.choices else None,
+            choices = [normalize_grades(c).text if normalize_grade_values else c for c in f.choices] if f.choices else None
+            if choices and len(set(choices)) != len(choices):
+                raise ValueError(f'Normalized choice collision in {record_name}.{f.name}')
+            builder = builder.field(f.name, dtype=f.dtype, choices=choices,
                                     description=f.description_ko)
         return builder
 

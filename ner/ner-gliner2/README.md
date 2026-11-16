@@ -63,6 +63,27 @@ uv run python scripts/security_audit/run_sft.py --device cuda --bf16 --cpu-threa
 
 `04`의 예측은 run 폴더의 `predictions/`에 항목별로 저장되고, `progress.json`·`resources.jsonl`에 단계와 자원 사용량을 기록한다. 결과는 run 폴더의 `result.json`에 먼저 저장하며 전체 평가 완료 후 확정 결과를 `experiments/results/`에 반영한다. `--limit-scenarios 3 --max-steps 4`로 각 분할 최대 3개 시나리오의 스모크를 별도 run 폴더에서 실행할 수 있다.
 
+등급 표기 `Ⅰ급/Ⅱ급/Ⅲ급`은 체크포인트 토크나이저에서 같은 `[UNK]` 토큰열로 충돌한다. `config/security_audit/normalization.py`는 등급 패턴만 ASCII로 정규화하고 원문 문자 위치를 매핑한다. 일반 필드·관계 표면형은 원문 위치에서 복원하며, 선택형은 온톨로지의 표기로 되돌린다. 전체 NFKC나 토크나이저 교체는 하지 않는다. 원래 점수는 유지하고 사후 진단·정규화 적용 평가는 별도 파일로 저장한다.
+
+```bash
+# 기존 어댑터를 재학습 없이 정규화 경로로 평가
+uv run python scripts/security_audit/evaluate_grade_normalization.py \
+    --source-run outputs/security_audit_gb10_v2 \
+    --run-dir outputs/security_audit_grade_normalized
+# 향후 별도 신규 학습에서 본문·정답·선택지를 함께 정규화하려면
+# run_sft.py에 --normalize-grades를 추가하고 새로운 --run-dir을 사용한다.
+```
+
+정규화 후 재평가도 동일 eval을 이용한 사후 검증이다. 별도로 작성한 3개 등급 예시는 스모크 용도이며, 독립된 실제 문서 벤치마크를 대체하지 않는다.
+
+관계·역할 혼동을 줄이는 첫 보강 실험은 `scripts/security_audit/run_contrastive_roles.py`로 실행한다. JointIE와 설치 라이브러리는 변경하지 않는다. 기존 데이터에 대비 문장 128개를 추가한 군과 기존 데이터만 사용한 군을 각각 578단계 학습하고, 같은 정규화 추론 경로로 평가한다. 정합성을 확인한 대비 문장은 `experiments/data/security_audit/contrastive_roles_v2.json`에 고정되며 별도 이름·부정 표현의 진단 64문장을 포함한다. 원본 평가 정답과 애매한 23건은 바꾸지 않는다. 실험 결과 관계 F1은 대조군0.742·보강군0.744로 기존 어댑터0.762를 넘지 못해 기존 모델을 유지했다. 상세 결과는 `experiments/results/security_audit_contrastive_roles.json`과 04 노트북에 있다. 기본 실행·어댑터·예측은 `outputs/security_audit_contrastive_v2/`에 별도 저장한다. 초기 데이터(v1)의 관계64개 정렬 실패 실행은 `outputs/security_audit_contrastive/`에 보존하며, `--legacy-unaligned`는 해당 실행 재현용이다.
+
+```bash
+uv run python scripts/security_audit/run_contrastive_roles.py --aligned-units
+```
+
+빈 `relations=[]` 예시는 해당 관계 쿼리를 만들지 않으므로, 대비 문단 안에 정답 관계와 다른 인물·대상을 함께 넣어 기존 pair loss의 음성 조합을 활용한다. 후보 생성 단계에서 모든 의도한 음성 쌍이 매번 선택되는 것은 아니다. 새 진단 세트의 정답 관계 재현율도 같이 확인해야 한다.
+
 순수 로직(KLUE 변환·채점, 선생님 라벨러, 온톨로지 로더, 표시 형식 검증, 데이터 변환·채점)의 테스트는 `uv run --with pytest python -m pytest tests`로 실행한다.
 
 ## 배경

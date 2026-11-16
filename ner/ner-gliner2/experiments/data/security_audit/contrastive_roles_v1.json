@@ -1,0 +1,8781 @@
+{
+ "version": 1,
+ "seed_train": 671,
+ "seed_challenge": 991,
+ "train": [
+  {
+   "id": "train-carry_out-000",
+   "family": "carry_out",
+   "text": "문윤재 중사는 자료대장-1000를 열람했다. 별도로 배서진 중사는 기록문서-1000를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배서진 중사",
+     "CARRIED_OUT",
+     "기록문서-1000"
+    ],
+    [
+     "문윤재 중사",
+     "ACCESSED",
+     "자료대장-1000"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문윤재 중사",
+     "CARRIED_OUT",
+     "자료대장-1000"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-001",
+   "family": "carry_out",
+   "text": "고하준 중사의 자료대장-1001 반출 사실은 확인되지 않았다. 별도로 고서우 중사는 기록문서-1001를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고서우 중사",
+     "CARRIED_OUT",
+     "기록문서-1001"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하준 중사",
+     "CARRIED_OUT",
+     "자료대장-1001"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-002",
+   "family": "carry_out",
+   "text": "고하준 중사는 자료대장-1002를 반출하지 않았다. 별도로 서서우 중사는 기록문서-1002를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서서우 중사",
+     "CARRIED_OUT",
+     "기록문서-1002"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하준 중사",
+     "CARRIED_OUT",
+     "자료대장-1002"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-003",
+   "family": "carry_out",
+   "text": "도서진 중사는 자료대장-1003 회수 작업의 담당자로 지정됐다. 별도로 고서우 중사는 기록문서-1003를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고서우 중사",
+     "CARRIED_OUT",
+     "기록문서-1003"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도서진 중사",
+     "CARRIED_OUT",
+     "자료대장-1003"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-004",
+   "family": "carry_out",
+   "text": "도유건 중사는 자료대장-1004를 열람했다. 별도로 도도원 중사는 기록문서-1004를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도도원 중사",
+     "CARRIED_OUT",
+     "기록문서-1004"
+    ],
+    [
+     "도유건 중사",
+     "ACCESSED",
+     "자료대장-1004"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도유건 중사",
+     "CARRIED_OUT",
+     "자료대장-1004"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-005",
+   "family": "carry_out",
+   "text": "도유건 중사의 자료대장-1005 반출 사실은 확인되지 않았다. 별도로 서하준 중사는 기록문서-1005를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서하준 중사",
+     "CARRIED_OUT",
+     "기록문서-1005"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도유건 중사",
+     "CARRIED_OUT",
+     "자료대장-1005"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-006",
+   "family": "carry_out",
+   "text": "문시원 중사는 자료대장-1006를 반출하지 않았다. 별도로 고유건 중사는 기록문서-1006를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고유건 중사",
+     "CARRIED_OUT",
+     "기록문서-1006"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문시원 중사",
+     "CARRIED_OUT",
+     "자료대장-1006"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-007",
+   "family": "carry_out",
+   "text": "고서우 중사는 자료대장-1007 회수 작업의 담당자로 지정됐다. 별도로 고채린 중사는 기록문서-1007를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고채린 중사",
+     "CARRIED_OUT",
+     "기록문서-1007"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고서우 중사",
+     "CARRIED_OUT",
+     "자료대장-1007"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-008",
+   "family": "carry_out",
+   "text": "서서진 중사는 자료대장-1008를 열람했다. 별도로 배하람 중사는 기록문서-1008를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배하람 중사",
+     "CARRIED_OUT",
+     "기록문서-1008"
+    ],
+    [
+     "서서진 중사",
+     "ACCESSED",
+     "자료대장-1008"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서서진 중사",
+     "CARRIED_OUT",
+     "자료대장-1008"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-009",
+   "family": "carry_out",
+   "text": "배가온 중사의 자료대장-1009 반출 사실은 확인되지 않았다. 별도로 고가온 중사는 기록문서-1009를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고가온 중사",
+     "CARRIED_OUT",
+     "기록문서-1009"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배가온 중사",
+     "CARRIED_OUT",
+     "자료대장-1009"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-010",
+   "family": "carry_out",
+   "text": "문은솔 중사는 자료대장-1010를 반출하지 않았다. 별도로 고가온 중사는 기록문서-1010를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고가온 중사",
+     "CARRIED_OUT",
+     "기록문서-1010"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문은솔 중사",
+     "CARRIED_OUT",
+     "자료대장-1010"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-011",
+   "family": "carry_out",
+   "text": "도태린 중사는 자료대장-1011 회수 작업의 담당자로 지정됐다. 별도로 서서우 중사는 기록문서-1011를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서서우 중사",
+     "CARRIED_OUT",
+     "기록문서-1011"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도태린 중사",
+     "CARRIED_OUT",
+     "자료대장-1011"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-012",
+   "family": "carry_out",
+   "text": "도지율 중사는 자료대장-1012를 열람했다. 별도로 서가온 중사는 기록문서-1012를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서가온 중사",
+     "CARRIED_OUT",
+     "기록문서-1012"
+    ],
+    [
+     "도지율 중사",
+     "ACCESSED",
+     "자료대장-1012"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도지율 중사",
+     "CARRIED_OUT",
+     "자료대장-1012"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-013",
+   "family": "carry_out",
+   "text": "문시원 중사의 자료대장-1013 반출 사실은 확인되지 않았다. 별도로 고서우 중사는 기록문서-1013를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고서우 중사",
+     "CARRIED_OUT",
+     "기록문서-1013"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문시원 중사",
+     "CARRIED_OUT",
+     "자료대장-1013"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-014",
+   "family": "carry_out",
+   "text": "서하람 중사는 자료대장-1014를 반출하지 않았다. 별도로 문지율 중사는 기록문서-1014를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문지율 중사",
+     "CARRIED_OUT",
+     "기록문서-1014"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서하람 중사",
+     "CARRIED_OUT",
+     "자료대장-1014"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-015",
+   "family": "carry_out",
+   "text": "고윤재 중사는 자료대장-1015 회수 작업의 담당자로 지정됐다. 별도로 서채린 중사는 기록문서-1015를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서채린 중사",
+     "CARRIED_OUT",
+     "기록문서-1015"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고윤재 중사",
+     "CARRIED_OUT",
+     "자료대장-1015"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-016",
+   "family": "carry_out",
+   "text": "배시원 중사는 자료대장-1016를 열람했다. 별도로 도예찬 중사는 기록문서-1016를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도예찬 중사",
+     "CARRIED_OUT",
+     "기록문서-1016"
+    ],
+    [
+     "배시원 중사",
+     "ACCESSED",
+     "자료대장-1016"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배시원 중사",
+     "CARRIED_OUT",
+     "자료대장-1016"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-017",
+   "family": "carry_out",
+   "text": "문시원 중사의 자료대장-1017 반출 사실은 확인되지 않았다. 별도로 도시원 중사는 기록문서-1017를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도시원 중사",
+     "CARRIED_OUT",
+     "기록문서-1017"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문시원 중사",
+     "CARRIED_OUT",
+     "자료대장-1017"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-018",
+   "family": "carry_out",
+   "text": "고은솔 중사는 자료대장-1018를 반출하지 않았다. 별도로 문하준 중사는 기록문서-1018를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문하준 중사",
+     "CARRIED_OUT",
+     "기록문서-1018"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고은솔 중사",
+     "CARRIED_OUT",
+     "자료대장-1018"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-019",
+   "family": "carry_out",
+   "text": "배서하 중사는 자료대장-1019 회수 작업의 담당자로 지정됐다. 별도로 문하준 중사는 기록문서-1019를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문하준 중사",
+     "CARRIED_OUT",
+     "기록문서-1019"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배서하 중사",
+     "CARRIED_OUT",
+     "자료대장-1019"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-020",
+   "family": "carry_out",
+   "text": "도윤재 중사는 자료대장-1020를 열람했다. 별도로 문예찬 중사는 기록문서-1020를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문예찬 중사",
+     "CARRIED_OUT",
+     "기록문서-1020"
+    ],
+    [
+     "도윤재 중사",
+     "ACCESSED",
+     "자료대장-1020"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도윤재 중사",
+     "CARRIED_OUT",
+     "자료대장-1020"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-021",
+   "family": "carry_out",
+   "text": "고예찬 중사의 자료대장-1021 반출 사실은 확인되지 않았다. 별도로 서도윤 중사는 기록문서-1021를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서도윤 중사",
+     "CARRIED_OUT",
+     "기록문서-1021"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고예찬 중사",
+     "CARRIED_OUT",
+     "자료대장-1021"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-022",
+   "family": "carry_out",
+   "text": "고하준 중사는 자료대장-1022를 반출하지 않았다. 별도로 고가온 중사는 기록문서-1022를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고가온 중사",
+     "CARRIED_OUT",
+     "기록문서-1022"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하준 중사",
+     "CARRIED_OUT",
+     "자료대장-1022"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-023",
+   "family": "carry_out",
+   "text": "서시원 중사는 자료대장-1023 회수 작업의 담당자로 지정됐다. 별도로 배서진 중사는 기록문서-1023를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배서진 중사",
+     "CARRIED_OUT",
+     "기록문서-1023"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서시원 중사",
+     "CARRIED_OUT",
+     "자료대장-1023"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-024",
+   "family": "carry_out",
+   "text": "도하람 중사는 자료대장-1024를 열람했다. 별도로 문서하 중사는 기록문서-1024를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문서하 중사",
+     "CARRIED_OUT",
+     "기록문서-1024"
+    ],
+    [
+     "도하람 중사",
+     "ACCESSED",
+     "자료대장-1024"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도하람 중사",
+     "CARRIED_OUT",
+     "자료대장-1024"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-025",
+   "family": "carry_out",
+   "text": "고하람 중사의 자료대장-1025 반출 사실은 확인되지 않았다. 별도로 배도윤 중사는 기록문서-1025를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배도윤 중사",
+     "CARRIED_OUT",
+     "기록문서-1025"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하람 중사",
+     "CARRIED_OUT",
+     "자료대장-1025"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-026",
+   "family": "carry_out",
+   "text": "서서진 중사는 자료대장-1026를 반출하지 않았다. 별도로 고시원 중사는 기록문서-1026를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고시원 중사",
+     "CARRIED_OUT",
+     "기록문서-1026"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서서진 중사",
+     "CARRIED_OUT",
+     "자료대장-1026"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-027",
+   "family": "carry_out",
+   "text": "배도윤 중사는 자료대장-1027 회수 작업의 담당자로 지정됐다. 별도로 서지율 중사는 기록문서-1027를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서지율 중사",
+     "CARRIED_OUT",
+     "기록문서-1027"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배도윤 중사",
+     "CARRIED_OUT",
+     "자료대장-1027"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-028",
+   "family": "carry_out",
+   "text": "고지율 중사는 자료대장-1028를 열람했다. 별도로 도지율 중사는 기록문서-1028를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도지율 중사",
+     "CARRIED_OUT",
+     "기록문서-1028"
+    ],
+    [
+     "고지율 중사",
+     "ACCESSED",
+     "자료대장-1028"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고지율 중사",
+     "CARRIED_OUT",
+     "자료대장-1028"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-029",
+   "family": "carry_out",
+   "text": "서지율 중사의 자료대장-1029 반출 사실은 확인되지 않았다. 별도로 도시원 중사는 기록문서-1029를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     39,
+     45,
+     "Person"
+    ],
+    [
+     47,
+     56,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도시원 중사",
+     "CARRIED_OUT",
+     "기록문서-1029"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서지율 중사",
+     "CARRIED_OUT",
+     "자료대장-1029"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-030",
+   "family": "carry_out",
+   "text": "문예찬 중사는 자료대장-1030를 반출하지 않았다. 별도로 문태린 중사는 기록문서-1030를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문태린 중사",
+     "CARRIED_OUT",
+     "기록문서-1030"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문예찬 중사",
+     "CARRIED_OUT",
+     "자료대장-1030"
+    ]
+   ]
+  },
+  {
+   "id": "train-carry_out-031",
+   "family": "carry_out",
+   "text": "서예찬 중사는 자료대장-1031 회수 작업의 담당자로 지정됐다. 별도로 도시원 중사는 기록문서-1031를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     40,
+     46,
+     "Person"
+    ],
+    [
+     48,
+     57,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도시원 중사",
+     "CARRIED_OUT",
+     "기록문서-1031"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서예찬 중사",
+     "CARRIED_OUT",
+     "자료대장-1031"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-000",
+   "family": "responsibility",
+   "text": "문태린 중사는 자료대장-1000를 열람했다. 고예찬 중사는 기록문서-1000의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고예찬 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1000"
+    ],
+    [
+     "문태린 중사",
+     "ACCESSED",
+     "자료대장-1000"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문태린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1000"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-001",
+   "family": "responsibility",
+   "text": "고채린 중사는 자료대장-1001의 내용을 점검했다. 배유건 중사는 기록문서-1001의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배유건 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1001"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고채린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1001"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-002",
+   "family": "responsibility",
+   "text": "배도윤 중사는 자료대장-1002를 업무에 사용했다. 서서하 중사는 기록문서-1002의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서서하 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1002"
+    ],
+    [
+     "배도윤 중사",
+     "ACCESSED",
+     "자료대장-1002"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배도윤 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1002"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-003",
+   "family": "responsibility",
+   "text": "배도원 중사는 자료대장-1003 회수 작업만 맡았다. 서예찬 중사는 기록문서-1003의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서예찬 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1003"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배도원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1003"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-004",
+   "family": "responsibility",
+   "text": "서은솔 중사는 자료대장-1004를 열람했다. 배채린 중사는 기록문서-1004의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배채린 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1004"
+    ],
+    [
+     "서은솔 중사",
+     "ACCESSED",
+     "자료대장-1004"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서은솔 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1004"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-005",
+   "family": "responsibility",
+   "text": "문서진 중사는 자료대장-1005의 내용을 점검했다. 배도원 중사는 기록문서-1005의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배도원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1005"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문서진 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1005"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-006",
+   "family": "responsibility",
+   "text": "서지율 중사는 자료대장-1006를 업무에 사용했다. 고은솔 중사는 기록문서-1006의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고은솔 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1006"
+    ],
+    [
+     "서지율 중사",
+     "ACCESSED",
+     "자료대장-1006"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서지율 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1006"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-007",
+   "family": "responsibility",
+   "text": "배도윤 중사는 자료대장-1007 회수 작업만 맡았다. 도하람 중사는 기록문서-1007의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도하람 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1007"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배도윤 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1007"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-008",
+   "family": "responsibility",
+   "text": "서도원 중사는 자료대장-1008를 열람했다. 고하람 중사는 기록문서-1008의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고하람 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1008"
+    ],
+    [
+     "서도원 중사",
+     "ACCESSED",
+     "자료대장-1008"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서도원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1008"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-009",
+   "family": "responsibility",
+   "text": "배은솔 중사는 자료대장-1009의 내용을 점검했다. 고예찬 중사는 기록문서-1009의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고예찬 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1009"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배은솔 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1009"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-010",
+   "family": "responsibility",
+   "text": "서은솔 중사는 자료대장-1010를 업무에 사용했다. 배윤재 중사는 기록문서-1010의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배윤재 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1010"
+    ],
+    [
+     "서은솔 중사",
+     "ACCESSED",
+     "자료대장-1010"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서은솔 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1010"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-011",
+   "family": "responsibility",
+   "text": "도지율 중사는 자료대장-1011 회수 작업만 맡았다. 배예찬 중사는 기록문서-1011의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배예찬 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1011"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도지율 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1011"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-012",
+   "family": "responsibility",
+   "text": "고유건 중사는 자료대장-1012를 열람했다. 고하람 중사는 기록문서-1012의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고하람 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1012"
+    ],
+    [
+     "고유건 중사",
+     "ACCESSED",
+     "자료대장-1012"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고유건 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1012"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-013",
+   "family": "responsibility",
+   "text": "도가온 중사는 자료대장-1013의 내용을 점검했다. 도유건 중사는 기록문서-1013의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도유건 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1013"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도가온 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1013"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-014",
+   "family": "responsibility",
+   "text": "서하준 중사는 자료대장-1014를 업무에 사용했다. 도서진 중사는 기록문서-1014의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도서진 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1014"
+    ],
+    [
+     "서하준 중사",
+     "ACCESSED",
+     "자료대장-1014"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서하준 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1014"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-015",
+   "family": "responsibility",
+   "text": "고윤재 중사는 자료대장-1015 회수 작업만 맡았다. 배가온 중사는 기록문서-1015의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배가온 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1015"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고윤재 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1015"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-016",
+   "family": "responsibility",
+   "text": "서윤재 중사는 자료대장-1016를 열람했다. 배유건 중사는 기록문서-1016의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배유건 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1016"
+    ],
+    [
+     "서윤재 중사",
+     "ACCESSED",
+     "자료대장-1016"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서윤재 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1016"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-017",
+   "family": "responsibility",
+   "text": "고하람 중사는 자료대장-1017의 내용을 점검했다. 도유건 중사는 기록문서-1017의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도유건 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1017"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하람 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1017"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-018",
+   "family": "responsibility",
+   "text": "문도원 중사는 자료대장-1018를 업무에 사용했다. 서예찬 중사는 기록문서-1018의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서예찬 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1018"
+    ],
+    [
+     "문도원 중사",
+     "ACCESSED",
+     "자료대장-1018"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문도원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1018"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-019",
+   "family": "responsibility",
+   "text": "서하람 중사는 자료대장-1019 회수 작업만 맡았다. 배서우 중사는 기록문서-1019의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "배서우 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1019"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서하람 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1019"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-020",
+   "family": "responsibility",
+   "text": "서채린 중사는 자료대장-1020를 열람했다. 고시원 중사는 기록문서-1020의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고시원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1020"
+    ],
+    [
+     "서채린 중사",
+     "ACCESSED",
+     "자료대장-1020"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서채린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1020"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-021",
+   "family": "responsibility",
+   "text": "서지율 중사는 자료대장-1021의 내용을 점검했다. 도서진 중사는 기록문서-1021의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도서진 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1021"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서지율 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1021"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-022",
+   "family": "responsibility",
+   "text": "배시원 중사는 자료대장-1022를 업무에 사용했다. 문시원 중사는 기록문서-1022의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문시원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1022"
+    ],
+    [
+     "배시원 중사",
+     "ACCESSED",
+     "자료대장-1022"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배시원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1022"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-023",
+   "family": "responsibility",
+   "text": "도도원 중사는 자료대장-1023 회수 작업만 맡았다. 문서하 중사는 기록문서-1023의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문서하 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1023"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도도원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1023"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-024",
+   "family": "responsibility",
+   "text": "도태린 중사는 자료대장-1024를 열람했다. 서서진 중사는 기록문서-1024의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서서진 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1024"
+    ],
+    [
+     "도태린 중사",
+     "ACCESSED",
+     "자료대장-1024"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도태린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1024"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-025",
+   "family": "responsibility",
+   "text": "고은솔 중사는 자료대장-1025의 내용을 점검했다. 문채린 중사는 기록문서-1025의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문채린 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1025"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고은솔 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1025"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-026",
+   "family": "responsibility",
+   "text": "서시원 중사는 자료대장-1026를 업무에 사용했다. 문서하 중사는 기록문서-1026의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "문서하 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1026"
+    ],
+    [
+     "서시원 중사",
+     "ACCESSED",
+     "자료대장-1026"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서시원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1026"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-027",
+   "family": "responsibility",
+   "text": "도은솔 중사는 자료대장-1027 회수 작업만 맡았다. 서서우 중사는 기록문서-1027의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서서우 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1027"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도은솔 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1027"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-028",
+   "family": "responsibility",
+   "text": "고예찬 중사는 자료대장-1028를 열람했다. 고은솔 중사는 기록문서-1028의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고은솔 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1028"
+    ],
+    [
+     "고예찬 중사",
+     "ACCESSED",
+     "자료대장-1028"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고예찬 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1028"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-029",
+   "family": "responsibility",
+   "text": "고도윤 중사는 자료대장-1029의 내용을 점검했다. 서유건 중사는 기록문서-1029의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "서유건 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1029"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고도윤 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1029"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-030",
+   "family": "responsibility",
+   "text": "문도윤 중사는 자료대장-1030를 업무에 사용했다. 고가온 중사는 기록문서-1030의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     29,
+     35,
+     "Person"
+    ],
+    [
+     37,
+     46,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "고가온 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1030"
+    ],
+    [
+     "문도윤 중사",
+     "ACCESSED",
+     "자료대장-1030"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문도윤 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1030"
+    ]
+   ]
+  },
+  {
+   "id": "train-responsibility-031",
+   "family": "responsibility",
+   "text": "고도원 중사는 자료대장-1031 회수 작업만 맡았다. 도하준 중사는 기록문서-1031의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     30,
+     36,
+     "Person"
+    ],
+    [
+     38,
+     47,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "도하준 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-1031"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고도원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-1031"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-000",
+   "family": "affiliation",
+   "text": "관리대장 / 제1000시험대대. 소속 제1100지원중대, 성명 도윤재 중사. 서유건 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도윤재 중사",
+     "BELONGS_TO",
+     "제1100지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도윤재 중사",
+     "BELONGS_TO",
+     "제1000시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-001",
+   "family": "affiliation",
+   "text": "방문대장 / 제1001시험대대. 고하람 중사는 이 부대를 방문했다. 고서진 중사의 소속은 제1101지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "고서진 중사",
+     "BELONGS_TO",
+     "제1101지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하람 중사",
+     "BELONGS_TO",
+     "제1001시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-002",
+   "family": "affiliation",
+   "text": "관리대장 / 제1002시험대대. 소속 제1102지원중대, 성명 도지율 중사. 문태린 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도지율 중사",
+     "BELONGS_TO",
+     "제1102지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도지율 중사",
+     "BELONGS_TO",
+     "제1002시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-003",
+   "family": "affiliation",
+   "text": "방문대장 / 제1003시험대대. 고하준 중사는 이 부대를 방문했다. 도예찬 중사의 소속은 제1103지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "도예찬 중사",
+     "BELONGS_TO",
+     "제1103지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하준 중사",
+     "BELONGS_TO",
+     "제1003시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-004",
+   "family": "affiliation",
+   "text": "관리대장 / 제1004시험대대. 소속 제1104지원중대, 성명 배가온 중사. 도채린 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "배가온 중사",
+     "BELONGS_TO",
+     "제1104지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배가온 중사",
+     "BELONGS_TO",
+     "제1004시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-005",
+   "family": "affiliation",
+   "text": "방문대장 / 제1005시험대대. 고예찬 중사는 이 부대를 방문했다. 도서하 중사의 소속은 제1105지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "도서하 중사",
+     "BELONGS_TO",
+     "제1105지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고예찬 중사",
+     "BELONGS_TO",
+     "제1005시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-006",
+   "family": "affiliation",
+   "text": "관리대장 / 제1006시험대대. 소속 제1106지원중대, 성명 도지율 중사. 도서우 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도지율 중사",
+     "BELONGS_TO",
+     "제1106지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도지율 중사",
+     "BELONGS_TO",
+     "제1006시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-007",
+   "family": "affiliation",
+   "text": "방문대장 / 제1007시험대대. 배윤재 중사는 이 부대를 방문했다. 문하준 중사의 소속은 제1107지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "문하준 중사",
+     "BELONGS_TO",
+     "제1107지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배윤재 중사",
+     "BELONGS_TO",
+     "제1007시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-008",
+   "family": "affiliation",
+   "text": "관리대장 / 제1008시험대대. 소속 제1108지원중대, 성명 서서하 중사. 고서우 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "서서하 중사",
+     "BELONGS_TO",
+     "제1108지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서서하 중사",
+     "BELONGS_TO",
+     "제1008시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-009",
+   "family": "affiliation",
+   "text": "방문대장 / 제1009시험대대. 서서하 중사는 이 부대를 방문했다. 고태린 중사의 소속은 제1109지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "고태린 중사",
+     "BELONGS_TO",
+     "제1109지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서서하 중사",
+     "BELONGS_TO",
+     "제1009시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-010",
+   "family": "affiliation",
+   "text": "관리대장 / 제1010시험대대. 소속 제1110지원중대, 성명 문도윤 중사. 배시원 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "문도윤 중사",
+     "BELONGS_TO",
+     "제1110지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문도윤 중사",
+     "BELONGS_TO",
+     "제1010시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-011",
+   "family": "affiliation",
+   "text": "방문대장 / 제1011시험대대. 배시원 중사는 이 부대를 방문했다. 고예찬 중사의 소속은 제1111지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "고예찬 중사",
+     "BELONGS_TO",
+     "제1111지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배시원 중사",
+     "BELONGS_TO",
+     "제1011시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-012",
+   "family": "affiliation",
+   "text": "관리대장 / 제1012시험대대. 소속 제1112지원중대, 성명 문하람 중사. 배윤재 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "문하람 중사",
+     "BELONGS_TO",
+     "제1112지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문하람 중사",
+     "BELONGS_TO",
+     "제1012시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-013",
+   "family": "affiliation",
+   "text": "방문대장 / 제1013시험대대. 배태린 중사는 이 부대를 방문했다. 고서진 중사의 소속은 제1113지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "고서진 중사",
+     "BELONGS_TO",
+     "제1113지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배태린 중사",
+     "BELONGS_TO",
+     "제1013시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-014",
+   "family": "affiliation",
+   "text": "관리대장 / 제1014시험대대. 소속 제1114지원중대, 성명 서도윤 중사. 고가온 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "서도윤 중사",
+     "BELONGS_TO",
+     "제1114지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서도윤 중사",
+     "BELONGS_TO",
+     "제1014시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-015",
+   "family": "affiliation",
+   "text": "방문대장 / 제1015시험대대. 배도원 중사는 이 부대를 방문했다. 도유건 중사의 소속은 제1115지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "도유건 중사",
+     "BELONGS_TO",
+     "제1115지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배도원 중사",
+     "BELONGS_TO",
+     "제1015시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-016",
+   "family": "affiliation",
+   "text": "관리대장 / 제1016시험대대. 소속 제1116지원중대, 성명 도가온 중사. 도하준 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도가온 중사",
+     "BELONGS_TO",
+     "제1116지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도가온 중사",
+     "BELONGS_TO",
+     "제1016시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-017",
+   "family": "affiliation",
+   "text": "방문대장 / 제1017시험대대. 문채린 중사는 이 부대를 방문했다. 서태린 중사의 소속은 제1117지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "서태린 중사",
+     "BELONGS_TO",
+     "제1117지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문채린 중사",
+     "BELONGS_TO",
+     "제1017시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-018",
+   "family": "affiliation",
+   "text": "관리대장 / 제1018시험대대. 소속 제1118지원중대, 성명 도유건 중사. 문도윤 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도유건 중사",
+     "BELONGS_TO",
+     "제1118지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도유건 중사",
+     "BELONGS_TO",
+     "제1018시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-019",
+   "family": "affiliation",
+   "text": "방문대장 / 제1019시험대대. 배시원 중사는 이 부대를 방문했다. 배유건 중사의 소속은 제1119지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "배유건 중사",
+     "BELONGS_TO",
+     "제1119지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배시원 중사",
+     "BELONGS_TO",
+     "제1019시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-020",
+   "family": "affiliation",
+   "text": "관리대장 / 제1020시험대대. 소속 제1120지원중대, 성명 도도윤 중사. 도서하 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도도윤 중사",
+     "BELONGS_TO",
+     "제1120지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도도윤 중사",
+     "BELONGS_TO",
+     "제1020시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-021",
+   "family": "affiliation",
+   "text": "방문대장 / 제1021시험대대. 배도윤 중사는 이 부대를 방문했다. 서유건 중사의 소속은 제1121지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "서유건 중사",
+     "BELONGS_TO",
+     "제1121지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배도윤 중사",
+     "BELONGS_TO",
+     "제1021시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-022",
+   "family": "affiliation",
+   "text": "관리대장 / 제1022시험대대. 소속 제1122지원중대, 성명 도예찬 중사. 고유건 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "도예찬 중사",
+     "BELONGS_TO",
+     "제1122지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도예찬 중사",
+     "BELONGS_TO",
+     "제1022시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-023",
+   "family": "affiliation",
+   "text": "방문대장 / 제1023시험대대. 문서하 중사는 이 부대를 방문했다. 문하준 중사의 소속은 제1123지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "문하준 중사",
+     "BELONGS_TO",
+     "제1123지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문서하 중사",
+     "BELONGS_TO",
+     "제1023시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-024",
+   "family": "affiliation",
+   "text": "관리대장 / 제1024시험대대. 소속 제1124지원중대, 성명 문가온 중사. 고서진 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "문가온 중사",
+     "BELONGS_TO",
+     "제1124지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문가온 중사",
+     "BELONGS_TO",
+     "제1024시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-025",
+   "family": "affiliation",
+   "text": "방문대장 / 제1025시험대대. 도가온 중사는 이 부대를 방문했다. 서태린 중사의 소속은 제1125지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "서태린 중사",
+     "BELONGS_TO",
+     "제1125지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도가온 중사",
+     "BELONGS_TO",
+     "제1025시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-026",
+   "family": "affiliation",
+   "text": "관리대장 / 제1026시험대대. 소속 제1126지원중대, 성명 배지율 중사. 배시원 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "배지율 중사",
+     "BELONGS_TO",
+     "제1126지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배지율 중사",
+     "BELONGS_TO",
+     "제1026시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-027",
+   "family": "affiliation",
+   "text": "방문대장 / 제1027시험대대. 고서하 중사는 이 부대를 방문했다. 문도윤 중사의 소속은 제1127지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "문도윤 중사",
+     "BELONGS_TO",
+     "제1127지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고서하 중사",
+     "BELONGS_TO",
+     "제1027시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-028",
+   "family": "affiliation",
+   "text": "관리대장 / 제1028시험대대. 소속 제1128지원중대, 성명 배유건 중사. 도채린 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "배유건 중사",
+     "BELONGS_TO",
+     "제1128지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배유건 중사",
+     "BELONGS_TO",
+     "제1028시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-029",
+   "family": "affiliation",
+   "text": "방문대장 / 제1029시험대대. 문은솔 중사는 이 부대를 방문했다. 서윤재 중사의 소속은 제1129지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "서윤재 중사",
+     "BELONGS_TO",
+     "제1129지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문은솔 중사",
+     "BELONGS_TO",
+     "제1029시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-030",
+   "family": "affiliation",
+   "text": "관리대장 / 제1030시험대대. 소속 제1130지원중대, 성명 배하람 중사. 도채린 중사는 이 관리대장의 확인자이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     21,
+     30,
+     "Unit"
+    ],
+    [
+     35,
+     41,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "배하람 중사",
+     "BELONGS_TO",
+     "제1130지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배하람 중사",
+     "BELONGS_TO",
+     "제1030시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-affiliation-031",
+   "family": "affiliation",
+   "text": "방문대장 / 제1031시험대대. 배유건 중사는 이 부대를 방문했다. 문하준 중사의 소속은 제1131지원중대이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     18,
+     24,
+     "Person"
+    ],
+    [
+     38,
+     44,
+     "Person"
+    ],
+    [
+     50,
+     59,
+     "Unit"
+    ]
+   ],
+   "relations": [
+    [
+     "문하준 중사",
+     "BELONGS_TO",
+     "제1131지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배유건 중사",
+     "BELONGS_TO",
+     "제1031시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-000",
+   "family": "grade_position",
+   "text": "문시원 중사의 비밀취급 인가등급은 I급이다. 문채린 중사는 제1000시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문채린 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1000시험대대"
+    ],
+    [
+     "문채린 중사",
+     "BELONGS_TO",
+     "제1000시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문시원 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1000시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-001",
+   "family": "grade_position",
+   "text": "문유건 중사의 비밀취급 인가등급은 II급이다. 배서우 중사는 제1001시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "배서우 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1001시험대대"
+    ],
+    [
+     "배서우 중사",
+     "BELONGS_TO",
+     "제1001시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문유건 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1001시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-002",
+   "family": "grade_position",
+   "text": "배은솔 중사의 비밀취급 인가등급은 III급이다. 배지율 중사는 제1002시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "배지율 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1002시험대대"
+    ],
+    [
+     "배지율 중사",
+     "BELONGS_TO",
+     "제1002시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배은솔 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1002시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-003",
+   "family": "grade_position",
+   "text": "고서하 중사의 비밀취급 인가등급은 I급이다. 도채린 중사는 제1003시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "도채린 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1003시험대대"
+    ],
+    [
+     "도채린 중사",
+     "BELONGS_TO",
+     "제1003시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고서하 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1003시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-004",
+   "family": "grade_position",
+   "text": "도서우 중사의 비밀취급 인가등급은 II급이다. 문도원 중사는 제1004시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문도원 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1004시험대대"
+    ],
+    [
+     "문도원 중사",
+     "BELONGS_TO",
+     "제1004시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도서우 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1004시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-005",
+   "family": "grade_position",
+   "text": "서예찬 중사의 비밀취급 인가등급은 III급이다. 문태린 중사는 제1005시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문태린 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1005시험대대"
+    ],
+    [
+     "문태린 중사",
+     "BELONGS_TO",
+     "제1005시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서예찬 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1005시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-006",
+   "family": "grade_position",
+   "text": "배가온 중사의 비밀취급 인가등급은 I급이다. 서예찬 중사는 제1006시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서예찬 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1006시험대대"
+    ],
+    [
+     "서예찬 중사",
+     "BELONGS_TO",
+     "제1006시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배가온 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1006시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-007",
+   "family": "grade_position",
+   "text": "배예찬 중사의 비밀취급 인가등급은 II급이다. 고하준 중사는 제1007시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "고하준 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1007시험대대"
+    ],
+    [
+     "고하준 중사",
+     "BELONGS_TO",
+     "제1007시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배예찬 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1007시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-008",
+   "family": "grade_position",
+   "text": "도서하 중사의 비밀취급 인가등급은 III급이다. 고유건 중사는 제1008시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "고유건 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1008시험대대"
+    ],
+    [
+     "고유건 중사",
+     "BELONGS_TO",
+     "제1008시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도서하 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1008시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-009",
+   "family": "grade_position",
+   "text": "배예찬 중사의 비밀취급 인가등급은 I급이다. 서하준 중사는 제1009시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서하준 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1009시험대대"
+    ],
+    [
+     "서하준 중사",
+     "BELONGS_TO",
+     "제1009시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배예찬 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1009시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-010",
+   "family": "grade_position",
+   "text": "서지율 중사의 비밀취급 인가등급은 II급이다. 도태린 중사는 제1010시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "도태린 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1010시험대대"
+    ],
+    [
+     "도태린 중사",
+     "BELONGS_TO",
+     "제1010시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서지율 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1010시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-011",
+   "family": "grade_position",
+   "text": "고서하 중사의 비밀취급 인가등급은 III급이다. 도도윤 중사는 제1011시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "도도윤 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1011시험대대"
+    ],
+    [
+     "도도윤 중사",
+     "BELONGS_TO",
+     "제1011시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고서하 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1011시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-012",
+   "family": "grade_position",
+   "text": "고하람 중사의 비밀취급 인가등급은 I급이다. 문도원 중사는 제1012시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문도원 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1012시험대대"
+    ],
+    [
+     "문도원 중사",
+     "BELONGS_TO",
+     "제1012시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고하람 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1012시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-013",
+   "family": "grade_position",
+   "text": "문서우 중사의 비밀취급 인가등급은 II급이다. 서은솔 중사는 제1013시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서은솔 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1013시험대대"
+    ],
+    [
+     "서은솔 중사",
+     "BELONGS_TO",
+     "제1013시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문서우 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1013시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-014",
+   "family": "grade_position",
+   "text": "서가온 중사의 비밀취급 인가등급은 III급이다. 고도윤 중사는 제1014시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "고도윤 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1014시험대대"
+    ],
+    [
+     "고도윤 중사",
+     "BELONGS_TO",
+     "제1014시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서가온 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1014시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-015",
+   "family": "grade_position",
+   "text": "배가온 중사의 비밀취급 인가등급은 I급이다. 문유건 중사는 제1015시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문유건 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1015시험대대"
+    ],
+    [
+     "문유건 중사",
+     "BELONGS_TO",
+     "제1015시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배가온 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1015시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-016",
+   "family": "grade_position",
+   "text": "고서하 중사의 비밀취급 인가등급은 II급이다. 문채린 중사는 제1016시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문채린 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1016시험대대"
+    ],
+    [
+     "문채린 중사",
+     "BELONGS_TO",
+     "제1016시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고서하 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1016시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-017",
+   "family": "grade_position",
+   "text": "배가온 중사의 비밀취급 인가등급은 III급이다. 문시원 중사는 제1017시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문시원 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1017시험대대"
+    ],
+    [
+     "문시원 중사",
+     "BELONGS_TO",
+     "제1017시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배가온 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1017시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-018",
+   "family": "grade_position",
+   "text": "서유건 중사의 비밀취급 인가등급은 I급이다. 고지율 중사는 제1018시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "고지율 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1018시험대대"
+    ],
+    [
+     "고지율 중사",
+     "BELONGS_TO",
+     "제1018시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서유건 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1018시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-019",
+   "family": "grade_position",
+   "text": "서지율 중사의 비밀취급 인가등급은 II급이다. 서유건 중사는 제1019시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서유건 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1019시험대대"
+    ],
+    [
+     "서유건 중사",
+     "BELONGS_TO",
+     "제1019시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서지율 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1019시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-020",
+   "family": "grade_position",
+   "text": "도은솔 중사의 비밀취급 인가등급은 III급이다. 도서진 중사는 제1020시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "도서진 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1020시험대대"
+    ],
+    [
+     "도서진 중사",
+     "BELONGS_TO",
+     "제1020시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도은솔 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1020시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-021",
+   "family": "grade_position",
+   "text": "문은솔 중사의 비밀취급 인가등급은 I급이다. 문예찬 중사는 제1021시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "문예찬 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1021시험대대"
+    ],
+    [
+     "문예찬 중사",
+     "BELONGS_TO",
+     "제1021시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문은솔 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1021시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-022",
+   "family": "grade_position",
+   "text": "배유건 중사의 비밀취급 인가등급은 II급이다. 서하람 중사는 제1022시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서하람 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1022시험대대"
+    ],
+    [
+     "서하람 중사",
+     "BELONGS_TO",
+     "제1022시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배유건 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1022시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-023",
+   "family": "grade_position",
+   "text": "도예찬 중사의 비밀취급 인가등급은 III급이다. 배도윤 중사는 제1023시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "배도윤 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1023시험대대"
+    ],
+    [
+     "배도윤 중사",
+     "BELONGS_TO",
+     "제1023시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도예찬 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1023시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-024",
+   "family": "grade_position",
+   "text": "서하준 중사의 비밀취급 인가등급은 I급이다. 도시원 중사는 제1024시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "도시원 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1024시험대대"
+    ],
+    [
+     "도시원 중사",
+     "BELONGS_TO",
+     "제1024시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서하준 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1024시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-025",
+   "family": "grade_position",
+   "text": "문도윤 중사의 비밀취급 인가등급은 II급이다. 배하람 중사는 제1025시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "배하람 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1025시험대대"
+    ],
+    [
+     "배하람 중사",
+     "BELONGS_TO",
+     "제1025시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "문도윤 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1025시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-026",
+   "family": "grade_position",
+   "text": "서가온 중사의 비밀취급 인가등급은 III급이다. 고윤재 중사는 제1026시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "고윤재 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1026시험대대"
+    ],
+    [
+     "고윤재 중사",
+     "BELONGS_TO",
+     "제1026시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "서가온 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1026시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-027",
+   "family": "grade_position",
+   "text": "고시원 중사의 비밀취급 인가등급은 I급이다. 서은솔 중사는 제1027시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서은솔 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1027시험대대"
+    ],
+    [
+     "서은솔 중사",
+     "BELONGS_TO",
+     "제1027시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고시원 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1027시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-028",
+   "family": "grade_position",
+   "text": "도윤재 중사의 비밀취급 인가등급은 II급이다. 배채린 중사는 제1028시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "배채린 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1028시험대대"
+    ],
+    [
+     "배채린 중사",
+     "BELONGS_TO",
+     "제1028시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도윤재 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1028시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-029",
+   "family": "grade_position",
+   "text": "도서우 중사의 비밀취급 인가등급은 III급이다. 서지율 중사는 제1029시험대대의 보관 담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     35,
+     44,
+     "Unit"
+    ],
+    [
+     46,
+     52,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서지율 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제1029시험대대"
+    ],
+    [
+     "서지율 중사",
+     "BELONGS_TO",
+     "제1029시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "도서우 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제1029시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-030",
+   "family": "grade_position",
+   "text": "고서우 중사의 비밀취급 인가등급은 I급이다. 서태린 중사는 제1030시험대대의 보안담당관이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     25,
+     31,
+     "Person"
+    ],
+    [
+     33,
+     42,
+     "Unit"
+    ],
+    [
+     44,
+     49,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "서태린 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제1030시험대대"
+    ],
+    [
+     "서태린 중사",
+     "BELONGS_TO",
+     "제1030시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "고서우 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제1030시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "train-grade_position-031",
+   "family": "grade_position",
+   "text": "배유건 중사의 비밀취급 인가등급은 II급이다. 배시원 중사는 제1031시험대대의 정보체계 관리자이다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     34,
+     43,
+     "Unit"
+    ],
+    [
+     45,
+     53,
+     "Position"
+    ]
+   ],
+   "relations": [
+    [
+     "배시원 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제1031시험대대"
+    ],
+    [
+     "배시원 중사",
+     "BELONGS_TO",
+     "제1031시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "배유건 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제1031시험대대"
+    ]
+   ]
+  }
+ ],
+ "challenge": [
+  {
+   "id": "challenge-carry_out-000",
+   "family": "carry_out",
+   "text": "자료대장-9000의 열람자는 한유건 중사이며 외부 반출 기록은 없다. 별도로 백서우 중사는 기록문서-9000를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     16,
+     22,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "백서우 중사",
+     "CARRIED_OUT",
+     "기록문서-9000"
+    ],
+    [
+     "한유건 중사",
+     "ACCESSED",
+     "자료대장-9000"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한유건 중사",
+     "CARRIED_OUT",
+     "자료대장-9000"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-001",
+   "family": "carry_out",
+   "text": "자료대장-9001를 한하람 중사가 가지고 나갔다는 증거는 발견되지 않았다. 별도로 차예찬 중사는 기록문서-9001를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     11,
+     17,
+     "Person"
+    ],
+    [
+     46,
+     52,
+     "Person"
+    ],
+    [
+     54,
+     63,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "차예찬 중사",
+     "CARRIED_OUT",
+     "기록문서-9001"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한하람 중사",
+     "CARRIED_OUT",
+     "자료대장-9001"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-002",
+   "family": "carry_out",
+   "text": "차서진 중사에 대한 자료대장-9002 반출 승인은 거부됐고 문서는 보관함에 남아 있다. 별도로 한하람 중사는 기록문서-9002를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     11,
+     20,
+     "ClassifiedDocument"
+    ],
+    [
+     53,
+     59,
+     "Person"
+    ],
+    [
+     61,
+     70,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한하람 중사",
+     "CARRIED_OUT",
+     "기록문서-9002"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차서진 중사",
+     "CARRIED_OUT",
+     "자료대장-9002"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-003",
+   "family": "carry_out",
+   "text": "자료대장-9003 회수 여부를 확인하는 업무는 한지율 중사가 맡았다. 별도로 백서우 중사는 기록문서-9003를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "백서우 중사",
+     "CARRIED_OUT",
+     "기록문서-9003"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한지율 중사",
+     "CARRIED_OUT",
+     "자료대장-9003"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-004",
+   "family": "carry_out",
+   "text": "자료대장-9004의 열람자는 유채린 중사이며 외부 반출 기록은 없다. 별도로 한지율 중사는 기록문서-9004를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     16,
+     22,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한지율 중사",
+     "CARRIED_OUT",
+     "기록문서-9004"
+    ],
+    [
+     "유채린 중사",
+     "ACCESSED",
+     "자료대장-9004"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유채린 중사",
+     "CARRIED_OUT",
+     "자료대장-9004"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-005",
+   "family": "carry_out",
+   "text": "자료대장-9005를 차서하 중사가 가지고 나갔다는 증거는 발견되지 않았다. 별도로 한윤재 중사는 기록문서-9005를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     11,
+     17,
+     "Person"
+    ],
+    [
+     46,
+     52,
+     "Person"
+    ],
+    [
+     54,
+     63,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한윤재 중사",
+     "CARRIED_OUT",
+     "기록문서-9005"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차서하 중사",
+     "CARRIED_OUT",
+     "자료대장-9005"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-006",
+   "family": "carry_out",
+   "text": "백하준 중사에 대한 자료대장-9006 반출 승인은 거부됐고 문서는 보관함에 남아 있다. 별도로 유하람 중사는 기록문서-9006를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     11,
+     20,
+     "ClassifiedDocument"
+    ],
+    [
+     53,
+     59,
+     "Person"
+    ],
+    [
+     61,
+     70,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "유하람 중사",
+     "CARRIED_OUT",
+     "기록문서-9006"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백하준 중사",
+     "CARRIED_OUT",
+     "자료대장-9006"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-007",
+   "family": "carry_out",
+   "text": "자료대장-9007 회수 여부를 확인하는 업무는 유태린 중사가 맡았다. 별도로 유은솔 중사는 기록문서-9007를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "유은솔 중사",
+     "CARRIED_OUT",
+     "기록문서-9007"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유태린 중사",
+     "CARRIED_OUT",
+     "자료대장-9007"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-008",
+   "family": "carry_out",
+   "text": "자료대장-9008의 열람자는 백태린 중사이며 외부 반출 기록은 없다. 별도로 한하람 중사는 기록문서-9008를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     16,
+     22,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한하람 중사",
+     "CARRIED_OUT",
+     "기록문서-9008"
+    ],
+    [
+     "백태린 중사",
+     "ACCESSED",
+     "자료대장-9008"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백태린 중사",
+     "CARRIED_OUT",
+     "자료대장-9008"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-009",
+   "family": "carry_out",
+   "text": "자료대장-9009를 류지율 중사가 가지고 나갔다는 증거는 발견되지 않았다. 별도로 유태린 중사는 기록문서-9009를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     11,
+     17,
+     "Person"
+    ],
+    [
+     46,
+     52,
+     "Person"
+    ],
+    [
+     54,
+     63,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "유태린 중사",
+     "CARRIED_OUT",
+     "기록문서-9009"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류지율 중사",
+     "CARRIED_OUT",
+     "자료대장-9009"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-010",
+   "family": "carry_out",
+   "text": "차지율 중사에 대한 자료대장-9010 반출 승인은 거부됐고 문서는 보관함에 남아 있다. 별도로 류서하 중사는 기록문서-9010를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     11,
+     20,
+     "ClassifiedDocument"
+    ],
+    [
+     53,
+     59,
+     "Person"
+    ],
+    [
+     61,
+     70,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류서하 중사",
+     "CARRIED_OUT",
+     "기록문서-9010"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차지율 중사",
+     "CARRIED_OUT",
+     "자료대장-9010"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-011",
+   "family": "carry_out",
+   "text": "자료대장-9011 회수 여부를 확인하는 업무는 유가온 중사가 맡았다. 별도로 차서진 중사는 기록문서-9011를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "차서진 중사",
+     "CARRIED_OUT",
+     "기록문서-9011"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유가온 중사",
+     "CARRIED_OUT",
+     "자료대장-9011"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-012",
+   "family": "carry_out",
+   "text": "자료대장-9012의 열람자는 백지율 중사이며 외부 반출 기록은 없다. 별도로 한도원 중사는 기록문서-9012를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     16,
+     22,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한도원 중사",
+     "CARRIED_OUT",
+     "기록문서-9012"
+    ],
+    [
+     "백지율 중사",
+     "ACCESSED",
+     "자료대장-9012"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백지율 중사",
+     "CARRIED_OUT",
+     "자료대장-9012"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-013",
+   "family": "carry_out",
+   "text": "자료대장-9013를 차서우 중사가 가지고 나갔다는 증거는 발견되지 않았다. 별도로 한도원 중사는 기록문서-9013를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     11,
+     17,
+     "Person"
+    ],
+    [
+     46,
+     52,
+     "Person"
+    ],
+    [
+     54,
+     63,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한도원 중사",
+     "CARRIED_OUT",
+     "기록문서-9013"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차서우 중사",
+     "CARRIED_OUT",
+     "자료대장-9013"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-014",
+   "family": "carry_out",
+   "text": "유채린 중사에 대한 자료대장-9014 반출 승인은 거부됐고 문서는 보관함에 남아 있다. 별도로 백채린 중사는 기록문서-9014를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     11,
+     20,
+     "ClassifiedDocument"
+    ],
+    [
+     53,
+     59,
+     "Person"
+    ],
+    [
+     61,
+     70,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "백채린 중사",
+     "CARRIED_OUT",
+     "기록문서-9014"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유채린 중사",
+     "CARRIED_OUT",
+     "자료대장-9014"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-carry_out-015",
+   "family": "carry_out",
+   "text": "자료대장-9015 회수 여부를 확인하는 업무는 한유건 중사가 맡았다. 별도로 류윤재 중사는 기록문서-9015를 부대 밖으로 반출했다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     26,
+     32,
+     "Person"
+    ],
+    [
+     43,
+     49,
+     "Person"
+    ],
+    [
+     51,
+     60,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류윤재 중사",
+     "CARRIED_OUT",
+     "기록문서-9015"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한유건 중사",
+     "CARRIED_OUT",
+     "자료대장-9015"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-000",
+   "family": "responsibility",
+   "text": "백예찬 중사는 자료대장-9000를 읽고 반납했다. 유하람 중사는 기록문서-9000의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     28,
+     34,
+     "Person"
+    ],
+    [
+     36,
+     45,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "유하람 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9000"
+    ],
+    [
+     "백예찬 중사",
+     "ACCESSED",
+     "자료대장-9000"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백예찬 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9000"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-001",
+   "family": "responsibility",
+   "text": "차태린 중사는 자료대장-9001의 일회성 점검만 수행했다. 백도원 중사는 기록문서-9001의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "백도원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9001"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차태린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9001"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-002",
+   "family": "responsibility",
+   "text": "유은솔 중사는 자료대장-9002를 업무상 잠시 사용했다. 류시원 중사는 기록문서-9002의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     32,
+     38,
+     "Person"
+    ],
+    [
+     40,
+     49,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류시원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9002"
+    ],
+    [
+     "유은솔 중사",
+     "ACCESSED",
+     "자료대장-9002"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유은솔 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9002"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-003",
+   "family": "responsibility",
+   "text": "자료대장-9003 반환 확인 업무만 백가온 중사가 담당했다. 류서우 중사는 기록문서-9003의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     20,
+     26,
+     "Person"
+    ],
+    [
+     34,
+     40,
+     "Person"
+    ],
+    [
+     42,
+     51,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류서우 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9003"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백가온 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9003"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-004",
+   "family": "responsibility",
+   "text": "유채린 중사는 자료대장-9004를 읽고 반납했다. 차태린 중사는 기록문서-9004의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     28,
+     34,
+     "Person"
+    ],
+    [
+     36,
+     45,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "차태린 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9004"
+    ],
+    [
+     "유채린 중사",
+     "ACCESSED",
+     "자료대장-9004"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유채린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9004"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-005",
+   "family": "responsibility",
+   "text": "한서하 중사는 자료대장-9005의 일회성 점검만 수행했다. 한도윤 중사는 기록문서-9005의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한도윤 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9005"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한서하 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9005"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-006",
+   "family": "responsibility",
+   "text": "유태린 중사는 자료대장-9006를 업무상 잠시 사용했다. 차서진 중사는 기록문서-9006의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     32,
+     38,
+     "Person"
+    ],
+    [
+     40,
+     49,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "차서진 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9006"
+    ],
+    [
+     "유태린 중사",
+     "ACCESSED",
+     "자료대장-9006"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유태린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9006"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-007",
+   "family": "responsibility",
+   "text": "자료대장-9007 반환 확인 업무만 차하준 중사가 담당했다. 류윤재 중사는 기록문서-9007의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     20,
+     26,
+     "Person"
+    ],
+    [
+     34,
+     40,
+     "Person"
+    ],
+    [
+     42,
+     51,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류윤재 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9007"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차하준 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9007"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-008",
+   "family": "responsibility",
+   "text": "백태린 중사는 자료대장-9008를 읽고 반납했다. 유서우 중사는 기록문서-9008의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     28,
+     34,
+     "Person"
+    ],
+    [
+     36,
+     45,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "유서우 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9008"
+    ],
+    [
+     "백태린 중사",
+     "ACCESSED",
+     "자료대장-9008"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백태린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9008"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-009",
+   "family": "responsibility",
+   "text": "백하람 중사는 자료대장-9009의 일회성 점검만 수행했다. 한도원 중사는 기록문서-9009의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한도원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9009"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백하람 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9009"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-010",
+   "family": "responsibility",
+   "text": "한채린 중사는 자료대장-9010를 업무상 잠시 사용했다. 한시원 중사는 기록문서-9010의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     32,
+     38,
+     "Person"
+    ],
+    [
+     40,
+     49,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한시원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9010"
+    ],
+    [
+     "한채린 중사",
+     "ACCESSED",
+     "자료대장-9010"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한채린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9010"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-011",
+   "family": "responsibility",
+   "text": "자료대장-9011 반환 확인 업무만 유서하 중사가 담당했다. 류유건 중사는 기록문서-9011의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     20,
+     26,
+     "Person"
+    ],
+    [
+     34,
+     40,
+     "Person"
+    ],
+    [
+     42,
+     51,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류유건 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9011"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유서하 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9011"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-012",
+   "family": "responsibility",
+   "text": "백하준 중사는 자료대장-9012를 읽고 반납했다. 류서하 중사는 기록문서-9012의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     28,
+     34,
+     "Person"
+    ],
+    [
+     36,
+     45,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "류서하 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9012"
+    ],
+    [
+     "백하준 중사",
+     "ACCESSED",
+     "자료대장-9012"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백하준 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9012"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-013",
+   "family": "responsibility",
+   "text": "유예찬 중사는 자료대장-9013의 일회성 점검만 수행했다. 차시원 중사는 기록문서-9013의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     33,
+     39,
+     "Person"
+    ],
+    [
+     41,
+     50,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "차시원 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9013"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유예찬 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9013"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-014",
+   "family": "responsibility",
+   "text": "류시원 중사는 자료대장-9014를 업무상 잠시 사용했다. 한하준 중사는 기록문서-9014의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     6,
+     "Person"
+    ],
+    [
+     8,
+     17,
+     "ClassifiedDocument"
+    ],
+    [
+     32,
+     38,
+     "Person"
+    ],
+    [
+     40,
+     49,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "한하준 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9014"
+    ],
+    [
+     "류시원 중사",
+     "ACCESSED",
+     "자료대장-9014"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류시원 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9014"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-responsibility-015",
+   "family": "responsibility",
+   "text": "자료대장-9015 반환 확인 업무만 차태린 중사가 담당했다. 차하람 중사는 기록문서-9015의 지속적인 보관책임자로 지정됐다.",
+   "spans": [
+    [
+     0,
+     9,
+     "ClassifiedDocument"
+    ],
+    [
+     20,
+     26,
+     "Person"
+    ],
+    [
+     34,
+     40,
+     "Person"
+    ],
+    [
+     42,
+     51,
+     "ClassifiedDocument"
+    ]
+   ],
+   "relations": [
+    [
+     "차하람 중사",
+     "RESPONSIBLE_FOR",
+     "기록문서-9015"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차태린 중사",
+     "RESPONSIBLE_FOR",
+     "자료대장-9015"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-000",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9000시험대대. 인원 소속 칸: 제9100지원중대. 인원 성명 칸: 백태린 중사. 확인 서명: 차도원 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "백태린 중사",
+     "BELONGS_TO",
+     "제9100지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백태린 중사",
+     "BELONGS_TO",
+     "제9000시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-001",
+   "family": "affiliation",
+   "text": "점검 대상은 제9001시험대대이다. 외부 점검자 유은솔 중사의 소속은 적혀 있지 않다. 제9101지원중대 소속 직원은 차하준 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차하준 중사",
+     "BELONGS_TO",
+     "제9101지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유은솔 중사",
+     "BELONGS_TO",
+     "제9001시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-002",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9002시험대대. 인원 소속 칸: 제9102지원중대. 인원 성명 칸: 백지율 중사. 확인 서명: 차태린 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "백지율 중사",
+     "BELONGS_TO",
+     "제9102지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백지율 중사",
+     "BELONGS_TO",
+     "제9002시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-003",
+   "family": "affiliation",
+   "text": "점검 대상은 제9003시험대대이다. 외부 점검자 유하람 중사의 소속은 적혀 있지 않다. 제9103지원중대 소속 직원은 한윤재 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한윤재 중사",
+     "BELONGS_TO",
+     "제9103지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유하람 중사",
+     "BELONGS_TO",
+     "제9003시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-004",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9004시험대대. 인원 소속 칸: 제9104지원중대. 인원 성명 칸: 한도윤 중사. 확인 서명: 유지율 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한도윤 중사",
+     "BELONGS_TO",
+     "제9104지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한도윤 중사",
+     "BELONGS_TO",
+     "제9004시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-005",
+   "family": "affiliation",
+   "text": "점검 대상은 제9005시험대대이다. 외부 점검자 백서우 중사의 소속은 적혀 있지 않다. 제9105지원중대 소속 직원은 백시원 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "백시원 중사",
+     "BELONGS_TO",
+     "제9105지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백서우 중사",
+     "BELONGS_TO",
+     "제9005시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-006",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9006시험대대. 인원 소속 칸: 제9106지원중대. 인원 성명 칸: 차서하 중사. 확인 서명: 유태린 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차서하 중사",
+     "BELONGS_TO",
+     "제9106지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차서하 중사",
+     "BELONGS_TO",
+     "제9006시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-007",
+   "family": "affiliation",
+   "text": "점검 대상은 제9007시험대대이다. 외부 점검자 유은솔 중사의 소속은 적혀 있지 않다. 제9107지원중대 소속 직원은 류하람 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "류하람 중사",
+     "BELONGS_TO",
+     "제9107지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유은솔 중사",
+     "BELONGS_TO",
+     "제9007시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-008",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9008시험대대. 인원 소속 칸: 제9108지원중대. 인원 성명 칸: 류서하 중사. 확인 서명: 한도원 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "류서하 중사",
+     "BELONGS_TO",
+     "제9108지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류서하 중사",
+     "BELONGS_TO",
+     "제9008시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-009",
+   "family": "affiliation",
+   "text": "점검 대상은 제9009시험대대이다. 외부 점검자 한태린 중사의 소속은 적혀 있지 않다. 제9109지원중대 소속 직원은 류서하 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "류서하 중사",
+     "BELONGS_TO",
+     "제9109지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한태린 중사",
+     "BELONGS_TO",
+     "제9009시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-010",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9010시험대대. 인원 소속 칸: 제9110지원중대. 인원 성명 칸: 한시원 중사. 확인 서명: 한은솔 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한시원 중사",
+     "BELONGS_TO",
+     "제9110지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한시원 중사",
+     "BELONGS_TO",
+     "제9010시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-011",
+   "family": "affiliation",
+   "text": "점검 대상은 제9011시험대대이다. 외부 점검자 차시원 중사의 소속은 적혀 있지 않다. 제9111지원중대 소속 직원은 차채린 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차채린 중사",
+     "BELONGS_TO",
+     "제9111지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차시원 중사",
+     "BELONGS_TO",
+     "제9011시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-012",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9012시험대대. 인원 소속 칸: 제9112지원중대. 인원 성명 칸: 한하람 중사. 확인 서명: 차지율 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한하람 중사",
+     "BELONGS_TO",
+     "제9112지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한하람 중사",
+     "BELONGS_TO",
+     "제9012시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-013",
+   "family": "affiliation",
+   "text": "점검 대상은 제9013시험대대이다. 외부 점검자 백윤재 중사의 소속은 적혀 있지 않다. 제9113지원중대 소속 직원은 한서진 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한서진 중사",
+     "BELONGS_TO",
+     "제9113지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백윤재 중사",
+     "BELONGS_TO",
+     "제9013시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-014",
+   "family": "affiliation",
+   "text": "문서 작성기관: 제9014시험대대. 인원 소속 칸: 제9114지원중대. 인원 성명 칸: 차서우 중사. 확인 서명: 한서하 중사.",
+   "spans": [
+    [
+     9,
+     18,
+     "Unit"
+    ],
+    [
+     29,
+     38,
+     "Unit"
+    ],
+    [
+     49,
+     55,
+     "Person"
+    ],
+    [
+     64,
+     70,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차서우 중사",
+     "BELONGS_TO",
+     "제9114지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차서우 중사",
+     "BELONGS_TO",
+     "제9014시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-affiliation-015",
+   "family": "affiliation",
+   "text": "점검 대상은 제9015시험대대이다. 외부 점검자 백하람 중사의 소속은 적혀 있지 않다. 제9115지원중대 소속 직원은 한예찬 중사이다.",
+   "spans": [
+    [
+     7,
+     16,
+     "Unit"
+    ],
+    [
+     27,
+     33,
+     "Person"
+    ],
+    [
+     49,
+     58,
+     "Unit"
+    ],
+    [
+     66,
+     72,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한예찬 중사",
+     "BELONGS_TO",
+     "제9115지원중대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "백하람 중사",
+     "BELONGS_TO",
+     "제9015시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-000",
+   "family": "grade_position",
+   "text": "인가 내역: 차도원 중사, 등급 I급. 제9000시험대대 직책 현황에는 보안담당관: 유태린 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     22,
+     31,
+     "Unit"
+    ],
+    [
+     40,
+     45,
+     "Position"
+    ],
+    [
+     47,
+     53,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "유태린 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제9000시험대대"
+    ],
+    [
+     "유태린 중사",
+     "BELONGS_TO",
+     "제9000시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차도원 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제9000시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-001",
+   "family": "grade_position",
+   "text": "인가 내역: 차서진 중사, 등급 II급. 제9001시험대대 직책 현황에는 정보체계 관리자: 백윤재 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     23,
+     32,
+     "Unit"
+    ],
+    [
+     41,
+     49,
+     "Position"
+    ],
+    [
+     51,
+     57,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "백윤재 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제9001시험대대"
+    ],
+    [
+     "백윤재 중사",
+     "BELONGS_TO",
+     "제9001시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차서진 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제9001시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-002",
+   "family": "grade_position",
+   "text": "인가 내역: 차지율 중사, 등급 III급. 제9002시험대대 직책 현황에는 보관 담당관: 류도원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     24,
+     33,
+     "Unit"
+    ],
+    [
+     42,
+     48,
+     "Position"
+    ],
+    [
+     50,
+     56,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "류도원 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제9002시험대대"
+    ],
+    [
+     "류도원 중사",
+     "BELONGS_TO",
+     "제9002시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차지율 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제9002시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-003",
+   "family": "grade_position",
+   "text": "인가 내역: 차도원 중사, 등급 I급. 제9003시험대대 직책 현황에는 보안담당관: 차은솔 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     22,
+     31,
+     "Unit"
+    ],
+    [
+     40,
+     45,
+     "Position"
+    ],
+    [
+     47,
+     53,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차은솔 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제9003시험대대"
+    ],
+    [
+     "차은솔 중사",
+     "BELONGS_TO",
+     "제9003시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차도원 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제9003시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-004",
+   "family": "grade_position",
+   "text": "인가 내역: 류은솔 중사, 등급 II급. 제9004시험대대 직책 현황에는 정보체계 관리자: 유예찬 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     23,
+     32,
+     "Unit"
+    ],
+    [
+     41,
+     49,
+     "Position"
+    ],
+    [
+     51,
+     57,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "유예찬 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제9004시험대대"
+    ],
+    [
+     "유예찬 중사",
+     "BELONGS_TO",
+     "제9004시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류은솔 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제9004시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-005",
+   "family": "grade_position",
+   "text": "인가 내역: 차가온 중사, 등급 III급. 제9005시험대대 직책 현황에는 보관 담당관: 류도원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     24,
+     33,
+     "Unit"
+    ],
+    [
+     42,
+     48,
+     "Position"
+    ],
+    [
+     50,
+     56,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "류도원 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제9005시험대대"
+    ],
+    [
+     "류도원 중사",
+     "BELONGS_TO",
+     "제9005시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차가온 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제9005시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-006",
+   "family": "grade_position",
+   "text": "인가 내역: 류채린 중사, 등급 I급. 제9006시험대대 직책 현황에는 보안담당관: 차도원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     22,
+     31,
+     "Unit"
+    ],
+    [
+     40,
+     45,
+     "Position"
+    ],
+    [
+     47,
+     53,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차도원 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제9006시험대대"
+    ],
+    [
+     "차도원 중사",
+     "BELONGS_TO",
+     "제9006시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류채린 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제9006시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-007",
+   "family": "grade_position",
+   "text": "인가 내역: 유하준 중사, 등급 II급. 제9007시험대대 직책 현황에는 정보체계 관리자: 차채린 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     23,
+     32,
+     "Unit"
+    ],
+    [
+     41,
+     49,
+     "Position"
+    ],
+    [
+     51,
+     57,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차채린 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제9007시험대대"
+    ],
+    [
+     "차채린 중사",
+     "BELONGS_TO",
+     "제9007시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유하준 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제9007시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-008",
+   "family": "grade_position",
+   "text": "인가 내역: 한윤재 중사, 등급 III급. 제9008시험대대 직책 현황에는 보관 담당관: 류가온 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     24,
+     33,
+     "Unit"
+    ],
+    [
+     42,
+     48,
+     "Position"
+    ],
+    [
+     50,
+     56,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "류가온 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제9008시험대대"
+    ],
+    [
+     "류가온 중사",
+     "BELONGS_TO",
+     "제9008시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한윤재 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제9008시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-009",
+   "family": "grade_position",
+   "text": "인가 내역: 한채린 중사, 등급 I급. 제9009시험대대 직책 현황에는 보안담당관: 한서우 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     22,
+     31,
+     "Unit"
+    ],
+    [
+     40,
+     45,
+     "Position"
+    ],
+    [
+     47,
+     53,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한서우 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제9009시험대대"
+    ],
+    [
+     "한서우 중사",
+     "BELONGS_TO",
+     "제9009시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한채린 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제9009시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-010",
+   "family": "grade_position",
+   "text": "인가 내역: 류채린 중사, 등급 II급. 제9010시험대대 직책 현황에는 정보체계 관리자: 유시원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     23,
+     32,
+     "Unit"
+    ],
+    [
+     41,
+     49,
+     "Position"
+    ],
+    [
+     51,
+     57,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "유시원 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제9010시험대대"
+    ],
+    [
+     "유시원 중사",
+     "BELONGS_TO",
+     "제9010시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류채린 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제9010시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-011",
+   "family": "grade_position",
+   "text": "인가 내역: 유유건 중사, 등급 III급. 제9011시험대대 직책 현황에는 보관 담당관: 차시원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     24,
+     33,
+     "Unit"
+    ],
+    [
+     42,
+     48,
+     "Position"
+    ],
+    [
+     50,
+     56,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차시원 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제9011시험대대"
+    ],
+    [
+     "차시원 중사",
+     "BELONGS_TO",
+     "제9011시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유유건 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제9011시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-012",
+   "family": "grade_position",
+   "text": "인가 내역: 차도윤 중사, 등급 I급. 제9012시험대대 직책 현황에는 보안담당관: 한채린 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     22,
+     31,
+     "Unit"
+    ],
+    [
+     40,
+     45,
+     "Position"
+    ],
+    [
+     47,
+     53,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한채린 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제9012시험대대"
+    ],
+    [
+     "한채린 중사",
+     "BELONGS_TO",
+     "제9012시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "차도윤 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제9012시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-013",
+   "family": "grade_position",
+   "text": "인가 내역: 류지율 중사, 등급 II급. 제9013시험대대 직책 현황에는 정보체계 관리자: 차서우 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     23,
+     32,
+     "Unit"
+    ],
+    [
+     41,
+     49,
+     "Position"
+    ],
+    [
+     51,
+     57,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차서우 중사",
+     "HOLDS_POSITION",
+     "정보체계 관리자"
+    ],
+    [
+     "정보체계 관리자",
+     "POSITION_OF",
+     "제9013시험대대"
+    ],
+    [
+     "차서우 중사",
+     "BELONGS_TO",
+     "제9013시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "류지율 중사",
+     "HOLDS_POSITION",
+     "II급"
+    ],
+    [
+     "II급",
+     "POSITION_OF",
+     "제9013시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-014",
+   "family": "grade_position",
+   "text": "인가 내역: 한채린 중사, 등급 III급. 제9014시험대대 직책 현황에는 보관 담당관: 차시원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     24,
+     33,
+     "Unit"
+    ],
+    [
+     42,
+     48,
+     "Position"
+    ],
+    [
+     50,
+     56,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "차시원 중사",
+     "HOLDS_POSITION",
+     "보관 담당관"
+    ],
+    [
+     "보관 담당관",
+     "POSITION_OF",
+     "제9014시험대대"
+    ],
+    [
+     "차시원 중사",
+     "BELONGS_TO",
+     "제9014시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "한채린 중사",
+     "HOLDS_POSITION",
+     "III급"
+    ],
+    [
+     "III급",
+     "POSITION_OF",
+     "제9014시험대대"
+    ]
+   ]
+  },
+  {
+   "id": "challenge-grade_position-015",
+   "family": "grade_position",
+   "text": "인가 내역: 유서우 중사, 등급 I급. 제9015시험대대 직책 현황에는 보안담당관: 한도원 중사로 적혀 있다.",
+   "spans": [
+    [
+     7,
+     13,
+     "Person"
+    ],
+    [
+     22,
+     31,
+     "Unit"
+    ],
+    [
+     40,
+     45,
+     "Position"
+    ],
+    [
+     47,
+     53,
+     "Person"
+    ]
+   ],
+   "relations": [
+    [
+     "한도원 중사",
+     "HOLDS_POSITION",
+     "보안담당관"
+    ],
+    [
+     "보안담당관",
+     "POSITION_OF",
+     "제9015시험대대"
+    ],
+    [
+     "한도원 중사",
+     "BELONGS_TO",
+     "제9015시험대대"
+    ]
+   ],
+   "forbidden": [
+    [
+     "유서우 중사",
+     "HOLDS_POSITION",
+     "I급"
+    ],
+    [
+     "I급",
+     "POSITION_OF",
+     "제9015시험대대"
+    ]
+   ]
+  }
+ ]
+}

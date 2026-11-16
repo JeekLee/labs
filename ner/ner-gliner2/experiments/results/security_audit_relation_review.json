@@ -1,0 +1,6098 @@
+{
+ "method": "Pattern/role grouping plus review of representative ledger rows and all narrative FP contexts; not independent double annotation.",
+ "scope": "Normalized adapter eval; 276 extra triples, 42 ledger documents/314 rows regenerated in memory",
+ "confirmed_gold_omissions": 0,
+ "counts": {
+  "unsupported_personal_affiliation": 97,
+  "unsupported_persistent_responsibility": 97,
+  "annotation_scope_needs_decision": 23,
+  "unsupported_carry_out": 17,
+  "endpoint_or_type_mismatch": 35,
+  "unsupported_or_wrong_location": 4,
+  "inspection_target_as_position_employer": 3
+ },
+ "items": [
+  {
+   "doc_id": "eval-045-L2",
+   "row": 0,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-874 | 외장하드 | 일반용 | 2026-09-20 | 정시후 하사 |  |  | 완전 삭제 후 파쇄 |  |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 1,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-703 | 업무용 USB | 일반용 | 2026-09-26 | 안하은 대위 | 2026-09-27 | 정시후 하사 | 완전 삭제 후 파쇄 | 대리 수령 |",
+   "triple": [
+    "안하은 대위",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 2,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-785 | 업무용 USB | 일반용 | 2026-09-22 | 정시후 하사 | 2026-09-22 | 정시후 하사 | 완전 삭제 후 파쇄 | 확인 필요 |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 3,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-874 | 외장하드 | 비밀용 | 2026-09-14 | 정시후 하사 |  |  | 완전 삭제 후 파쇄 | 서명 누락 |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 4,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-703 | 외장하드 | 일반용 | 2026-09-10 | 정시후 하사 | 2026-09-10 | 정시후 하사 |  |  |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 5,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-705 | 업무용 USB | 비밀용 | 2026-09-14 | 정시후 하사 | 2026-09-16 | 정시후 하사 |  |  |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 6,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-705 | 보안 USB | 일반용 | 2026-09-03 | 원사 조수아 | 2026-09-10 | 원사 조수아 |  | 반납 지연 |",
+   "triple": [
+    "원사 조수아",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 6,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-705 | 보안 USB | 일반용 | 2026-09-03 | 원사 조수아 | 2026-09-10 | 원사 조수아 |  | 반납 지연 |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-L2",
+   "row": 7,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 정시후 하사\n| 등록번호 | 매체형태 | 등급 | 수령 일자 | 수령 확인관 | 반납/불용 일자 | 반납 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-785 | 외장하드 | 비밀용 | 2026-09-02 | 정시후 하사 | 2026-09-12 | 정시후 하사 | 물리적 파괴 | 반납 지연 |",
+   "triple": [
+    "정시후 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-045-N1",
+   "row": 1,
+   "text": "발생 일시·장소: 2026. 9. 18., 암호실. 관련자: 제6191방공대대 작전과 강태민 상병.",
+   "triple": [
+    "강태민 상병",
+    "RESPONSIBLE_FOR",
+    "암호실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-045-N1",
+   "row": 2,
+   "text": "경위: 강 상병은 암호실 근무 중 본인 명의가 아닌 타인 계정으로 단말에 로그인함. 로그인 상태에서 저장매체 SM-874를 연결해 사용한 기록이 접속 이력 점검 중 드러남.",
+   "triple": [
+    "SM-874",
+    "LOCATED_AT",
+    "암호실"
+   ],
+   "endpoint_types": [
+    "StorageMedium",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "LOCATED_AT",
+    "StorageMedium",
+    "Facility"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-045-N1",
+   "row": 2,
+   "text": "경위: 강 상병은 암호실 근무 중 본인 명의가 아닌 타인 계정으로 단말에 로그인함. 로그인 상태에서 저장매체 SM-874를 연결해 사용한 기록이 접속 이력 점검 중 드러남.",
+   "triple": [
+    "강 상병",
+    "CARRIED_OUT",
+    "SM-874"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-045-N1",
+   "row": 2,
+   "text": "경위: 강 상병은 암호실 근무 중 본인 명의가 아닌 타인 계정으로 단말에 로그인함. 로그인 상태에서 저장매체 SM-874를 연결해 사용한 기록이 접속 이력 점검 중 드러남.",
+   "triple": [
+    "강 상병",
+    "RESPONSIBLE_FOR",
+    "SM-874"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-045-N2",
+   "row": 2,
+   "text": "1. 암호실 단말 접속 기록상 강태민 상병이 타인 계정 사용, 같은 세션에서 SM-874 연결. 정보체계 계정 관리 지침에 어긋남.",
+   "triple": [
+    "상 강태민 상병",
+    "ACCESSED",
+    "SM-874"
+   ],
+   "endpoint_types": [
+    null,
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "ACCESSED",
+    "UNMARKED",
+    "StorageMedium"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-045-N2",
+   "row": 2,
+   "text": "1. 암호실 단말 접속 기록상 강태민 상병이 타인 계정 사용, 같은 세션에서 SM-874 연결. 정보체계 계정 관리 지침에 어긋남.",
+   "triple": [
+    "상 강태민 상병",
+    "RESPONSIBLE_FOR",
+    "SM-874"
+   ],
+   "endpoint_types": [
+    null,
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "UNMARKED",
+    "StorageMedium"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 0,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 정 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 16일 | 2026년 3월 16일 | 대리 수령 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4429수송대대 본부"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 0,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 정 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 16일 | 2026년 3월 16일 | 대리 수령 |",
+   "triple": [
+    "송현우 7급 군무원",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 1,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 12일 | 2026년 3월 22일 | 대리 수령 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4429수송대대 본부"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 1,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 12일 | 2026년 3월 22일 | 대리 수령 |",
+   "triple": [
+    "송현우 7급 군무원",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 4,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 1일 | 2026년 3월 19일 | 대리 수령 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4429수송대대 본부"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 4,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 1일 | 2026년 3월 19일 | 대리 수령 |",
+   "triple": [
+    "송현우 7급 군무원",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 7,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 정 | 명진혁 6급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 12일 | 2026년 3월 23일 | 확인 필요 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4429수송대대 본부"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 7,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 정 | 명진혁 6급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 12일 | 2026년 3월 23일 | 확인 필요 |",
+   "triple": [
+    "명진혁 6급 군무원",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 8,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 정 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 12일 | 2026년 3월 21일 | 사후 결재 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4429수송대대 본부"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-L1",
+   "row": 8,
+   "text": "비밀보관책임자 명부 / 제4429수송대대 본부\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 정 | 송현우 7급 군무원 | 제4429수송대대 본부 | Ⅲ급 | 2026년 3월 12일 | 2026년 3월 21일 | 사후 결재 |",
+   "triple": [
+    "송현우 7급 군무원",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-N1",
+   "row": 1,
+   "text": "관련자: 국하율 병장(제4429수송대대 본부). 일자: 2026-03-04. 장소: 제2제한구역.",
+   "triple": [
+    "국하율 병장",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-046-N1",
+   "row": 2,
+   "text": "경위: 국 병장은 정기 보안교육과 보안 서약 갱신을 마치지 않은 상태로 제2제한구역 근무에 투입됨. 서약서 철 확인 과정에서 누락이 발견됨.",
+   "triple": [
+    "국 병장",
+    "BELONGS_TO",
+    "정기 보안교육과"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "narrative",
+    "BELONGS_TO",
+    "Person",
+    "UNMARKED"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-N1",
+   "row": 2,
+   "text": "경위: 국 병장은 정기 보안교육과 보안 서약 갱신을 마치지 않은 상태로 제2제한구역 근무에 투입됨. 서약서 철 확인 과정에서 누락이 발견됨.",
+   "triple": [
+    "국 병장",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-046-N1",
+   "row": 4,
+   "text": "조치: 보안담당관 송현우 7급 군무원 주관으로 국 병장 재교육 실시 예정. 기한 2026. 12. 31.",
+   "triple": [
+    "송현우",
+    "HOLDS_POSITION",
+    "보안담당관"
+   ],
+   "endpoint_types": [
+    null,
+    "Position"
+   ],
+   "pattern": [
+    "narrative",
+    "HOLDS_POSITION",
+    "UNMARKED",
+    "Position"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-046-N2",
+   "row": 2,
+   "text": "발견 1) 인원보안 — 국하율 병장, 보안교육 미이수 및 서약 미갱신 상태로 제2제한구역 근무. 근거 보안 서약 관리 지침.",
+   "triple": [
+    "국하율 병장",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-L2",
+   "row": 0,
+   "text": "비밀열람기록전 / 제9147보병사단 정보처 / 관리번호: 26-07 / 건명: 작전계획 부록 2\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 이병 최진우 | 제9147보병사단 정보처 | 2026년 2월 10일 17:50 | Ⅱ급 | 자료 백업 | 대리 수령 |",
+   "triple": [
+    "이병 최진우",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-L2",
+   "row": 1,
+   "text": "비밀열람기록전 / 제9147보병사단 정보처 / 관리번호: 26-07 / 건명: 작전계획 부록 2\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 안현수 이병 | 제6191방공대대 작전과 | 2026년 2월 1일 17:20 | Ⅰ급 | 자료 백업 |  |",
+   "triple": [
+    "안현수 이병",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-L2",
+   "row": 2,
+   "text": "비밀열람기록전 / 제9147보병사단 정보처 / 관리번호: 26-07 / 건명: 작전계획 부록 2\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 조주원 상병 | 제6008공병단 정보과 | 2026년 2월 11일 17:30 | Ⅰ급 | 장비 점검 | 반납 지연 |",
+   "triple": [
+    "조주원 상병",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-L2",
+   "row": 3,
+   "text": "비밀열람기록전 / 제9147보병사단 정보처 / 관리번호: 26-07 / 건명: 작전계획 부록 2\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 하윤우 이병 | 제6008공병단 정보과 | 2026년 2월 24일 18:20 | Ⅱ급 | 장비 점검 | 확인 필요 |",
+   "triple": [
+    "하윤우 이병",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-L2",
+   "row": 6,
+   "text": "비밀열람기록전 / 제9147보병사단 정보처 / 관리번호: 26-07 / 건명: 작전계획 부록 2\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 방진혁 이병 | 제9147보병사단 정보처 | 2026년 2월 19일 14:00 | Ⅱ급 | 업무 협조 | 대리 수령 |",
+   "triple": [
+    "방진혁 이병",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-N1",
+   "row": 0,
+   "text": "사고 요지: 2026. 2. 3. 제9147보병사단 정보처 소속 이병 최진우이 비밀취급 인가 기간이 끝난 상태에서 통신기계실에 들어가 작전계획 부록 2를 열람함.",
+   "triple": [
+    "이병 최진우",
+    "CARRIED_OUT",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-047-N1",
+   "row": 0,
+   "text": "사고 요지: 2026. 2. 3. 제9147보병사단 정보처 소속 이병 최진우이 비밀취급 인가 기간이 끝난 상태에서 통신기계실에 들어가 작전계획 부록 2를 열람함.",
+   "triple": [
+    "이병 최진우",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-N1",
+   "row": 2,
+   "text": "세부 경위: 당일 오전 최 이병은 선임 지시로 통신기계실 자료 정리 수행. 정리 중 작전계획 부록 2 내용을 확인함. 인가 만료 사실은 다음 날 명부 대조 과정에서 편 중사가 확인함.",
+   "triple": [
+    "최 이병",
+    "CARRIED_OUT",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-047-N1",
+   "row": 2,
+   "text": "세부 경위: 당일 오전 최 이병은 선임 지시로 통신기계실 자료 정리 수행. 정리 중 작전계획 부록 2 내용을 확인함. 인가 만료 사실은 다음 날 명부 대조 과정에서 편 중사가 확인함.",
+   "triple": [
+    "편 중사",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-047-N2",
+   "row": 2,
+   "text": "①. 이병 최진우 — 인가 기간 경과 후 통신기계실 출입, 작전계획 부록 2 열람. 인가자 관리 운영 지침 미준수.",
+   "triple": [
+    "이병 최진우",
+    "CARRIED_OUT",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-047-N2",
+   "row": 2,
+   "text": "①. 이병 최진우 — 인가 기간 경과 후 통신기계실 출입, 작전계획 부록 2 열람. 인가자 관리 운영 지침 미준수.",
+   "triple": [
+    "이병 최진우",
+    "RESPONSIBLE_FOR",
+    "작전계획 부록 2"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 0,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 12. 12:10 | 반출 | 외장하드 | USB-347 | 병장 서하율 | 교육 자료 출력 | 미실시 |  |  |",
+   "triple": [
+    "병장 서하율",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 1,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 27. 14:00 | 반출 | 업무용 USB | USB-164 | 이현우 병장 | 자료 백업 | 미실시 | 옥수아 소령 |  |",
+   "triple": [
+    "이현우 병장",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 2,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 5. 08:50 | 반출 | 외장 SSD | USB-347 | 병장 서하율 | 장비 점검 | 보안 점검 이상 없음 | 송현우 상사 | 사후 결재 |",
+   "triple": [
+    "병장 서하율",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 3,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 13. 16:10 | 반입 | 업무용 USB | USB-308 | 나지훈 이병 | 장비 점검 | 자료 삭제 확인 | 장동현 하사 |  |",
+   "triple": [
+    "나지훈 이병",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 4,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 24. 13:30 | 반입 | 외장 SSD | HDD-246 | 나지훈 이병 | 자료 백업 | 미실시 | 장동현 하사 | 확인 필요 |",
+   "triple": [
+    "나지훈 이병",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 5,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 3. 10:00 | 반입 | 외장 SSD | HDD-246 | 나지훈 이병 | 회의 자료 준비 | 악성코드 검사 완료 | 송현우 상사 | 대리 수령 |",
+   "triple": [
+    "나지훈 이병",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L1",
+   "row": 6,
+   "text": "휴대용 저장매체 반출·입 대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 반출입 일시 | 입·출 | 장비명 | 관리번호 | 사용자 | 용도 | 점검사항 | 확인 서명 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| 2026. 11. 25. 09:10 | 반입 | 외장 SSD | USB-308 | 손건우 이병 | 장비 점검 | 미실시 | 송현우 상사 | 반납 지연 |",
+   "triple": [
+    "손건우 이병",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 0,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB | SM-807 | 일반용 | 2026년 11월 5일 | 송현우 상사 | 2026년 11월 18일 장동현 하사 |  |  |",
+   "triple": [
+    "송현우 상사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 1,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB | USB-164 | 일반용 | 2026년 11월 7일 | 옥수아 소령 | 2026년 11월 27일 송현우 상사 | 소자 처리 | 반납 지연 |",
+   "triple": [
+    "옥수아 소령",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 2,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB | HDD-246 | 일반용 | 2026년 11월 10일 | 장동현 하사 | 2026년 11월 15일 옥수아 소령 | 완전 삭제 후 파쇄 |  |",
+   "triple": [
+    "장동현 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 3,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB | USB-347 | 일반용 | 2026년 11월 3일 | 송현우 상사 | 2026년 11월 16일 |  |  |",
+   "triple": [
+    "송현우 상사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 4,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB | USB-347 | 일반용 | 2026년 11월 6일 | 송현우 상사 | 2026년 11월 27일 |  |  |",
+   "triple": [
+    "송현우 상사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 5,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장하드 | USB-164 | 비밀용 | 2026년 11월 12일 | 장동현 하사 | 2026년 11월 24일 송현우 상사 |  | 확인 필요 |",
+   "triple": [
+    "장동현 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 6,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장하드 | USB-308 | 일반용 | 2026년 11월 21일 | 장동현 하사 | 2026년 11월 23일 장동현 하사 | 물리적 파괴 |  |",
+   "triple": [
+    "장동현 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L2",
+   "row": 7,
+   "text": "저장매체 관리대장 / 제6191방공대대 작전과 / 관리책임자: 송현우 상사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB | USB-308 | 비밀용 | 2026년 11월 5일 | 장동현 하사 | 2026년 11월 21일 송현우 상사 |  |  |",
+   "triple": [
+    "장동현 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-048-L3",
+   "row": 0,
+   "text": "통제구역 출입자명부 / 제6191방공대대 작전과 / 구역: 탄약관리실 / 관리책임자: 송현우 상사\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 이현우 병장 | 제6191방공대대 작전과 | 2026년 11월 20일 | 14:50 | 17:10 | 업무 협조 | 장동현 하사 | 대리 수령 |",
+   "triple": [
+    "탄약관리실",
+    "LOCATED_AT",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-048-L3",
+   "row": 2,
+   "text": "통제구역 출입자명부 / 제6191방공대대 작전과 / 구역: 탄약관리실 / 관리책임자: 송현우 상사\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 병장 서하율 | 제6191방공대대 작전과 | 2026년 11월 16일 | 11:20 |  | 회의 자료 준비 |  |  |",
+   "triple": [
+    "탄약관리실",
+    "LOCATED_AT",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-048-L3",
+   "row": 4,
+   "text": "통제구역 출입자명부 / 제6191방공대대 작전과 / 구역: 탄약관리실 / 관리책임자: 송현우 상사\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 상병 진수빈 | 제6191방공대대 작전과 | 2026년 11월 15일 | 09:20 | 13:50 | 업무 협조 | 옥수아 소령 | 서명 누락 |",
+   "triple": [
+    "탄약관리실",
+    "LOCATED_AT",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-048-L3",
+   "row": 5,
+   "text": "통제구역 출입자명부 / 제6191방공대대 작전과 / 구역: 탄약관리실 / 관리책임자: 송현우 상사\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 상병 진수빈 | 제6191방공대대 작전과 | 2026년 11월 20일 | 11:00 | 14:50 | 교육 자료 출력 | 옥수아 소령 |  |",
+   "triple": [
+    "탄약관리실",
+    "LOCATED_AT",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-048-L3",
+   "row": 6,
+   "text": "통제구역 출입자명부 / 제6191방공대대 작전과 / 구역: 탄약관리실 / 관리책임자: 송현우 상사\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 이병 유도윤 | 제6191방공대대 작전과 | 2026년 11월 18일 | 13:20 | 18:20 | 회의 자료 준비 | 송현우 상사 | 대리 수령 |",
+   "triple": [
+    "탄약관리실",
+    "LOCATED_AT",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-048-N1",
+   "row": 3,
+   "text": "경위: 서 병장이 탄약관리실에 보관 중이던 USB-347을 반출 승인 없이 가지고 나감. 대장에 반출 기록 없음. 퇴근 전 매체 수량 확인 시 송 상사가 결손 인지.",
+   "triple": [
+    "송 상사",
+    "CARRIED_OUT",
+    "USB-347"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-048-N1",
+   "row": 3,
+   "text": "경위: 서 병장이 탄약관리실에 보관 중이던 USB-347을 반출 승인 없이 가지고 나감. 대장에 반출 기록 없음. 퇴근 전 매체 수량 확인 시 송 상사가 결손 인지.",
+   "triple": [
+    "송 상사",
+    "RESPONSIBLE_FOR",
+    "USB-347"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-048-N1",
+   "row": 4,
+   "text": "조치: 송 상사가 USB-347 회수 진행, 기한 2026. 12. 31.",
+   "triple": [
+    "송 상사",
+    "CARRIED_OUT",
+    "USB-347"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-048-N1",
+   "row": 4,
+   "text": "조치: 송 상사가 USB-347 회수 진행, 기한 2026. 12. 31.",
+   "triple": [
+    "송 상사",
+    "RESPONSIBLE_FOR",
+    "USB-347"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-048-N2",
+   "row": 3,
+   "text": "1. 정보통신보안 — 병장 서하율, 탄약관리실 보관 USB-347 무단 반출. 휴대용 저장매체 운용 지침 위반.",
+   "triple": [
+    "병장 서하율",
+    "ACCESSED",
+    "탄약관리실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "ACCESSED",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Carry-out from a facility suggests access but does not explicitly state entry; event entailment policy is unspecified."
+  },
+  {
+   "doc_id": "eval-048-N2",
+   "row": 3,
+   "text": "1. 정보통신보안 — 병장 서하율, 탄약관리실 보관 USB-347 무단 반출. 휴대용 저장매체 운용 지침 위반.",
+   "triple": [
+    "병장 서하율",
+    "RESPONSIBLE_FOR",
+    "USB-347"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 0,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 병장 서지민 | 제9013보병사단 작전처 | 2026년 4월 21일 | 10:50 | 12:20 | 정비 자료 이동 | 장동욱 7급 군무원 | 서명 누락 |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 1,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 장동현 이병 | 제9013보병사단 정보통신대대 | 2026년 4월 19일 | 10:30 | 11:00 | 장비 점검 | 채예린 상사 | 서명 누락 |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 1,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 장동현 이병 | 제9013보병사단 정보통신대대 | 2026년 4월 19일 | 10:30 | 11:00 | 장비 점검 | 채예린 상사 | 서명 누락 |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 정보통신대대"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "row:소속"
+   ],
+   "verdict": "unsupported_or_wrong_location",
+   "rationale": "Visitor affiliation or operating department is substituted for an explicit physical location."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 2,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 장동현 이병 | 제9013보병사단 작전처 | 2026년 4월 9일 | 13:10 | 14:20 | 정비 자료 이동 | 장동욱 7급 군무원 |  |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 3,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 병장 서지민 | 제9013보병사단 작전처 | 2026년 4월 9일 | 11:40 | 15:40 | 회의 자료 준비 | 장동욱 7급 군무원 | 서명 누락 |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 4,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 명재현 병장 | 제9013보병사단 작전처 | 2026년 4월 24일 | 09:10 | 11:30 | 정비 자료 이동 |  | 반납 지연 |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-049-L1",
+   "row": 5,
+   "text": "통제구역 출입자명부 / 제9013보병사단 작전처 / 구역: 정보통신실 / 관리책임자: 장동욱 7급 군무원\n| 출입 인원 | 소속 | 날짜 | IN | OUT | 사유 | 동행자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 제진혁 이병 | 제9013보병사단 작전처 | 2026년 4월 17일 | 09:00 | 16:50 | 회의 자료 준비 | 장동욱 7급 군무원 |  |",
+   "triple": [
+    "정보통신실",
+    "LOCATED_AT",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 0,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 26일 | 10:50 | 제진혁 하사 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "제진혁 하사",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 0,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 26일 | 10:50 | 제진혁 하사 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "제진혁 하사",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 1,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 지휘통제실 | 2026년 4월 1일 | 14:20 | 제진혁 하사 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "제진혁 하사",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 1,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 지휘통제실 | 2026년 4월 1일 | 14:20 | 제진혁 하사 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "제진혁 하사",
+    "RESPONSIBLE_FOR",
+    "지휘통제실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 2,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 11일 | 17:50 | 장동욱 7급 군무원 | 미흡 |  |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 2,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 11일 | 17:50 | 장동욱 7급 군무원 | 미흡 |  |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 3,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 17일 | 17:50 | 장동욱 7급 군무원 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 3,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 17일 | 17:50 | 장동욱 7급 군무원 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 4,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 지휘통제실 | 2026년 4월 9일 | 11:20 | 채예린 상사 | 미흡 |  |",
+   "triple": [
+    "채예린 상사",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 4,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 지휘통제실 | 2026년 4월 9일 | 11:20 | 채예린 상사 | 미흡 |  |",
+   "triple": [
+    "채예린 상사",
+    "RESPONSIBLE_FOR",
+    "지휘통제실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 5,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 17일 | 08:20 | 장동욱 7급 군무원 | 미흡 |  |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 5,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 4월 17일 | 08:20 | 장동욱 7급 군무원 | 미흡 |  |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 6,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 정문 출입통제소 | 2026년 4월 16일 | 12:50 | 장동욱 7급 군무원 | 이상 없음 | 소등 미실시 |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 6,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 정문 출입통제소 | 2026년 4월 16일 | 12:50 | 장동욱 7급 군무원 | 이상 없음 | 소등 미실시 |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "RESPONSIBLE_FOR",
+    "정문 출입통제소"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 7,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 정보통신실 | 2026년 4월 11일 | 08:40 | 장동욱 7급 군무원 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-049-L2",
+   "row": 7,
+   "text": "보안점검표 / 제9013보병사단 작전처\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 정보통신실 | 2026년 4월 11일 | 08:40 | 장동욱 7급 군무원 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "장동욱 7급 군무원",
+    "RESPONSIBLE_FOR",
+    "정보통신실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-N1",
+   "row": 0,
+   "text": "보안사고 경위서 (제9013보병사단 작전처)",
+   "triple": [
+    "보안사고 경위서",
+    "BELONGS_TO",
+    "제9013보병사단 작전처"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "BELONGS_TO",
+    "UNMARKED",
+    "Unit"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-049-N1",
+   "row": 1,
+   "text": "1) 개요: 2026년 4월 5일 명재현 병장이 출입 허가 명단에 없는 상태로 정보통신실에 들어감.",
+   "triple": [
+    "명재현 병장",
+    "RESPONSIBLE_FOR",
+    "정보통신실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-049-N1",
+   "row": 3,
+   "text": "3) 경위: 출입문 개방 시간대에 정비 인원 뒤를 따라 입실함. 출입 기록부 서명 없음. 명 병장은 전달 물품이 있어 잠시 들어갔다고 진술함. 순찰 중이던 출입통제 담당관 장동욱 7급 군무원이 실내에서 발견함.",
+   "triple": [
+    "명 병장",
+    "ACCESSED",
+    "출입문 개방 시간대"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "narrative",
+    "ACCESSED",
+    "Person",
+    "UNMARKED"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-049-N1",
+   "row": 3,
+   "text": "3) 경위: 출입문 개방 시간대에 정비 인원 뒤를 따라 입실함. 출입 기록부 서명 없음. 명 병장은 전달 물품이 있어 잠시 들어갔다고 진술함. 순찰 중이던 출입통제 담당관 장동욱 7급 군무원이 실내에서 발견함.",
+   "triple": [
+    "장동욱 7급 군무원",
+    "RESPONSIBLE_FOR",
+    "출입문 개방 시간대"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "UNMARKED"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 0,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-76 | Ⅰ급 | 화력운용 계획 | 26-09-03 | 제4429수송대대 본부 | 후문 위병소 | 보관 | 26-09-24 | 우지후 7급 군무원 | 윤윤호 원사 | 대리 수령 |",
+   "triple": [
+    "후문 위병소",
+    "BELONGS_TO",
+    "제4429수송대대 본부"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "row:보관장소",
+    "row:생산처"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 1,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-25 | Ⅰ급 | 정보수집 계획 | 26-09-09 | 제3051포병대대 지휘통제반 | 제1통제구역 | 등급변경 | 26-09-10 | 우지후 7급 군무원 |  | 서명 누락 |",
+   "triple": [
+    "우지후 7급 군무원",
+    "BELONGS_TO",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 2,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-12 | Ⅱ급 | 정보수집 계획 | 26-09-12 | 제3051포병대대 지휘통제반 | 제1통제구역 | 파기 | 26-09-16 | 우지후 7급 군무원 | 우지후 7급 군무원 | 확인 필요 |",
+   "triple": [
+    "우지후 7급 군무원",
+    "BELONGS_TO",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자|row:확인자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 3,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-11 | Ⅱ급 | 동원계획 요약 | 26-09-06 | 제3051포병대대 지휘통제반 | 작전회의실 | 이관 | 26-09-06 | 윤윤호 원사 | 우지후 7급 군무원 | 확인 필요 |",
+   "triple": [
+    "윤윤호 원사",
+    "BELONGS_TO",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "row:처리자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 4,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-45 | Ⅲ급 | 예비군 동원 명단 요약 | 26-09-03 | 제3051포병대대 지휘통제반 | 작전회의실 | 이관 | 26-09-04 | 우지후 7급 군무원 | 우지후 7급 군무원 |  |",
+   "triple": [
+    "우지후 7급 군무원",
+    "BELONGS_TO",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자|row:확인자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 5,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-24 | Ⅰ급 | 동원계획 요약 | 26-09-11 | 제3051포병대대 지휘통제반 | 서버실 | 등급변경 | 26-09-21 | 우지후 7급 군무원 | 우지후 7급 군무원 |  |",
+   "triple": [
+    "우지후 7급 군무원",
+    "BELONGS_TO",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자|row:확인자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-050-L1",
+   "row": 6,
+   "text": "비밀관리기록부 / 제3051포병대대 지휘통제반 / 보관책임자: 우지후 7급 군무원\n| 관리 No. | 비밀등급 | 건명 | 접수일 | 생산처 | 보관 위치 | 처리 구분 | 처리일 | 처리자 | 확인자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 26-40 | Ⅰ급 | 동원계획 요약 | 26-09-13 | 제3051포병대대 지휘통제반 | 후문 위병소 | 보관 | 26-09-27 | 윤윤호 원사 | 우지후 7급 군무원 | 사후 결재 |",
+   "triple": [
+    "후문 위병소",
+    "BELONGS_TO",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "row:보관장소",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 0,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 6. 12:40 | 제4429수송대대 본부 | 안진우 병장 | Ⅲ급 | 자료 백업 |  |",
+   "triple": [
+    "안진우 병장",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 1,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 5. 18:20 | 제6008공병단 인사과 | 일병 김진우 | Ⅱ급 | 자료 백업 |  |",
+   "triple": [
+    "일병 김진우",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 2,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 26. 13:30 | 제3051포병대대 지휘통제반 | 고민성 일병 | Ⅰ급 | 업무 협조 |  |",
+   "triple": [
+    "고민성 일병",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 3,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 7. 10:20 | 제3051포병대대 지휘통제반 | 안진우 병장 | Ⅰ급 | 자료 백업 |  |",
+   "triple": [
+    "안진우 병장",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 4,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 14. 09:50 | 제3051포병대대 지휘통제반 | 상병 최유준 | Ⅱ급 | 정비 자료 이동 | 서명 누락 |",
+   "triple": [
+    "상병 최유준",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 5,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 10. 18:50 | 제3051포병대대 지휘통제반 | 천유나 병장 | Ⅱ급 | 장비 점검 | 반납 지연 |",
+   "triple": [
+    "천유나 병장",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 6,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 6. 13:00 | 제3051포병대대 지휘통제반 | 고민성 일병 | Ⅲ급 | 보고서 작성 | 서명 누락 |",
+   "triple": [
+    "고민성 일병",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 7,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 22. 14:30 | 제6008공병단 인사과 | 고민성 일병 | Ⅰ급 | 교육 자료 출력 |  |",
+   "triple": [
+    "고민성 일병",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-L3",
+   "row": 8,
+   "text": "비밀열람기록전 / 제3051포병대대 지휘통제반 / 관리번호: 26-07 / 건명: 정보수집 계획\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 9. 3. 13:30 | 제3051포병대대 지휘통제반 | 천유나 병장 | Ⅲ급 | 업무 협조 |  |",
+   "triple": [
+    "천유나 병장",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-N1",
+   "row": 2,
+   "text": "경위: 천 병장은 제1통제구역에서 정보수집 계획을 대출받아 열람함. 업무 종료 후 반납 절차 없이 책상 위에 둔 채 자리를 비움. 일과 후 순회 중 문서가 방치된 상태로 발견됨.",
+   "triple": [
+    "천 병장",
+    "CARRIED_OUT",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-050-N1",
+   "row": 2,
+   "text": "경위: 천 병장은 제1통제구역에서 정보수집 계획을 대출받아 열람함. 업무 종료 후 반납 절차 없이 책상 위에 둔 채 자리를 비움. 일과 후 순회 중 문서가 방치된 상태로 발견됨.",
+   "triple": [
+    "천 병장",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-050-N2",
+   "row": 1,
+   "text": "가. 문서보안: 천유나 병장, 대출받은 정보수집 계획을 제1통제구역 내 방치. 비밀 대출 관리 지침 위반.",
+   "triple": [
+    "천유나 병장",
+    "CARRIED_OUT",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-050-N2",
+   "row": 1,
+   "text": "가. 문서보안: 천유나 병장, 대출받은 정보수집 계획을 제1통제구역 내 방치. 비밀 대출 관리 지침 위반.",
+   "triple": [
+    "천유나 병장",
+    "RESPONSIBLE_FOR",
+    "정보수집 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-L1",
+   "row": 2,
+   "text": "정보시스템 관리대장 / 제2068기갑여단 통신중대\n| 장비명 | 구분 | 위치 | 운용 부서 | 관리자 | 비고 |\n|---|---|---|---|---|---|\n| 망연계서버-80 | 망연계 장비 | 후문 위병소 | 제2068기갑여단 통신중대 | 한현수 이병 | 사후 결재 |",
+   "triple": [
+    "망연계서버-80",
+    "LOCATED_AT",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "InformationSystem",
+    "Unit"
+   ],
+   "pattern": [
+    "system_entry",
+    "LOCATED_AT",
+    "row:관리번호",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "unsupported_or_wrong_location",
+   "rationale": "Visitor affiliation or operating department is substituted for an explicit physical location."
+  },
+  {
+   "doc_id": "eval-051-L1",
+   "row": 2,
+   "text": "정보시스템 관리대장 / 제2068기갑여단 통신중대\n| 장비명 | 구분 | 위치 | 운용 부서 | 관리자 | 비고 |\n|---|---|---|---|---|---|\n| 망연계서버-80 | 망연계 장비 | 후문 위병소 | 제2068기갑여단 통신중대 | 한현수 이병 | 사후 결재 |",
+   "triple": [
+    "후문 위병소",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "system_entry",
+    "BELONGS_TO",
+    "row:설치장소",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 0,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-745 | 보안 USB | 비밀용 | 2026. 10. 12. | 명진우 대위 | 2026. 10. 20. |  |  | 대리 수령 |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 1,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-857 | 외장하드 | 비밀용 | 2026. 10. 19. | 장민성 하사 | 2026. 10. 23. | 명진우 대위 | 물리적 파괴 | 대리 수령 |",
+   "triple": [
+    "장민성 하사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 2,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-786 | 외장하드 | 비밀용 | 2026. 10. 6. | 명진우 대위 | 2026. 10. 20. | 장민성 하사 |  | 반납 지연 |",
+   "triple": [
+    "EXT-786",
+    "LOCATED_AT",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "StorageMedium",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "LOCATED_AT",
+    "row:등록번호",
+    "meta:부대"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 2,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-786 | 외장하드 | 비밀용 | 2026. 10. 6. | 명진우 대위 | 2026. 10. 20. | 장민성 하사 |  | 반납 지연 |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 3,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-786 | 업무용 USB | 일반용 | 2026. 10. 9. | 명진우 대위 | 2026. 10. 22. | 명진우 대위 | 완전 삭제 후 파쇄 |  |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 4,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-786 | 보안 USB | 비밀용 | 2026. 10. 3. | 명진우 대위 | 2026. 10. 23. | 장민성 하사 | 소자 처리 | 반납 지연 |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 5,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-857 | 외장 SSD | 일반용 | 2026. 10. 11. | 명진우 대위 | 2026. 10. 18. | 명진우 대위 | 물리적 파괴 |  |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 6,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-818 | 외장 SSD | 비밀용 | 2026. 10. 9. | 장민성 하사 | 2026. 10. 18. | 명진우 대위 | 소자 처리 |  |",
+   "triple": [
+    "장민성 하사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 7,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-818 | 외장하드 | 비밀용 | 2026. 10. 7. | 장민성 하사 | 2026. 10. 10. | 명진우 대위 | 완전 삭제 후 파쇄 | 서명 누락 |",
+   "triple": [
+    "장민성 하사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L2",
+   "row": 8,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 명진우 대위\n| 등록번호 | 매체형태 | 등급 | 수령일자 | 수령 확인관 | 반납일자 | 반납 확인관 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| EXT-745 | 외장 SSD | 비밀용 | 2026. 10. 13. | 명진우 대위 |  | 명진우 대위 |  |  |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 0,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 10월 4일 | 10:10 | 장민성 하사 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "장민성 하사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 0,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 10월 4일 | 10:10 | 장민성 하사 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "장민성 하사",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 1,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 후문 위병소 | 2026년 10월 14일 | 14:40 | 명진우 대위 | 이상 없음 | 화기 점검 누락 |",
+   "triple": [
+    "후문 위병소",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:장소",
+    "meta:부대"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 2,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 10월 12일 | 18:50 | 장민성 하사 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "장민성 하사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 2,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 10월 12일 | 18:50 | 장민성 하사 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "장민성 하사",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 3,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 10월 21일 | 18:00 | 명진우 대위 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 3,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 10월 21일 | 18:00 | 명진우 대위 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "명진우 대위",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 4,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 10월 21일 | 14:30 | 명진우 대위 | 미흡 |  |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 4,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 10월 21일 | 14:30 | 명진우 대위 | 미흡 |  |",
+   "triple": [
+    "명진우 대위",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 5,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 10월 18일 | 11:30 | 명진우 대위 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "명진우 대위",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 5,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 10월 18일 | 11:30 | 명진우 대위 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "명진우 대위",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-L3",
+   "row": 6,
+   "text": "보안점검표 / 제2068기갑여단 통신중대\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 후문 위병소 | 2026년 10월 10일 | 10:30 | 명진우 대위 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "후문 위병소",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:장소",
+    "meta:부대"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-051-N1",
+   "row": 2,
+   "text": "사실관계: 2026.10.21. 보안자재실에서 제2068기갑여단 통신중대 진도윤 일병이 퇴직·전출자용으로 남아 있던 관리자 권한을 이용해 단말에 접속함. 접속 중 외장매체 EXT-745를 연결함.",
+   "triple": [
+    "진도윤 일병",
+    "HOLDS_POSITION",
+    "관리자"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "narrative",
+    "HOLDS_POSITION",
+    "Person",
+    "UNMARKED"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-051-N1",
+   "row": 2,
+   "text": "사실관계: 2026.10.21. 보안자재실에서 제2068기갑여단 통신중대 진도윤 일병이 퇴직·전출자용으로 남아 있던 관리자 권한을 이용해 단말에 접속함. 접속 중 외장매체 EXT-745를 연결함.",
+   "triple": [
+    "진도윤 일병",
+    "RESPONSIBLE_FOR",
+    "EXT-745"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-051-N2",
+   "row": 2,
+   "text": "(1) 진도윤 일병: 보안자재실 단말에서 본인에게 부여되지 않은 관리자 권한 사용, EXT-745 연결 이력 있음. 정보시스템 보안 운용 규정 위반 사항임.",
+   "triple": [
+    "진도윤 일병",
+    "RESPONSIBLE_FOR",
+    "EXT-745"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-052-L1",
+   "row": 0,
+   "text": "비밀보관책임자 명부 / 제4027기계화여단 본부중대\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 안현수 상사 | 제4027기계화여단 본부중대 | Ⅲ급 | 2026년 1월 2일 | 2026년 1월 20일 |  |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4027기계화여단 본부중대"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-052-L1",
+   "row": 0,
+   "text": "비밀보관책임자 명부 / 제4027기계화여단 본부중대\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 안현수 상사 | 제4027기계화여단 본부중대 | Ⅲ급 | 2026년 1월 2일 | 2026년 1월 20일 |  |",
+   "triple": [
+    "안현수 상사",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-052-L1",
+   "row": 3,
+   "text": "비밀보관책임자 명부 / 제4027기계화여단 본부중대\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 오유준 중위 | 제3051포병대대 지휘통제반 | Ⅲ급 | 2026년 1월 13일 | 2026년 1월 28일 | 대리 수령 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4027기계화여단 본부중대"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-052-L1",
+   "row": 3,
+   "text": "비밀보관책임자 명부 / 제4027기계화여단 본부중대\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 오유준 중위 | 제3051포병대대 지휘통제반 | Ⅲ급 | 2026년 1월 13일 | 2026년 1월 28일 | 대리 수령 |",
+   "triple": [
+    "오유준 중위",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-052-L1",
+   "row": 6,
+   "text": "비밀보관책임자 명부 / 제4027기계화여단 본부중대\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 오유준 중위 | 제4027기계화여단 본부중대 | Ⅲ급 | 2026년 1월 13일 | 2026년 1월 28일 | 서명 누락 |",
+   "triple": [
+    "Ⅲ급",
+    "POSITION_OF",
+    "제4027기계화여단 본부중대"
+   ],
+   "endpoint_types": [
+    null,
+    "Unit"
+   ],
+   "pattern": [
+    "custodian",
+    "POSITION_OF",
+    "row:인가등급",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-052-L1",
+   "row": 6,
+   "text": "비밀보관책임자 명부 / 제4027기계화여단 본부중대\n| 정부 구분 | 관리 담당 | 소속 | 인가 | 지정일 | 교체일 | 비고 |\n|---|---|---|---|---|---|---|\n| 부 | 오유준 중위 | 제4027기계화여단 본부중대 | Ⅲ급 | 2026년 1월 13일 | 2026년 1월 28일 | 서명 누락 |",
+   "triple": [
+    "오유준 중위",
+    "HOLDS_POSITION",
+    "Ⅲ급"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "custodian",
+    "HOLDS_POSITION",
+    "row:보관책임자",
+    "row:인가등급"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-052-N1",
+   "row": 2,
+   "text": "관련자: 길 일병(제4027기계화여단 본부중대). 일자 2026. 1. 28. 장소 문서보관실.",
+   "triple": [
+    "길 일병",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-052-N1",
+   "row": 3,
+   "text": "경위: 전입 후 실시된 필수 보안교육에 불참한 상태에서 길 일병이 문서보관실 업무 지원에 투입됨. 교육 이수 명부 확인 시 미이수 사실 드러남.",
+   "triple": [
+    "길 일병",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-052-N2",
+   "row": 2,
+   "text": "1. 인원보안 분야: 길주원 일병 보안교육 미이수 상태로 문서보관실 근무. 보안교육 시행 지침 위반.",
+   "triple": [
+    "길주원 일병",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L2",
+   "row": 0,
+   "text": "비밀열람기록전 / 제7022통신단 운영과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 선보람 | 제7022통신단 운영과 | 2026년 2월 22일 12:20 | Ⅰ급 | 정비 자료 이동 | 반납 지연 |",
+   "triple": [
+    "상병 선보람",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L2",
+   "row": 1,
+   "text": "비밀열람기록전 / 제7022통신단 운영과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 선보람 | 제9013보병사단 정보통신대대 | 2026년 2월 14일 14:30 | Ⅲ급 | 교육 자료 출력 |  |",
+   "triple": [
+    "상병 선보람",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L2",
+   "row": 2,
+   "text": "비밀열람기록전 / 제7022통신단 운영과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 용성민 상병 | 제5033보급대대 행정과 | 2026년 2월 19일 14:00 | Ⅱ급 | 교육 자료 출력 | 사후 결재 |",
+   "triple": [
+    "용성민 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L2",
+   "row": 3,
+   "text": "비밀열람기록전 / 제7022통신단 운영과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 선보람 | 제7022통신단 운영과 | 2026년 2월 21일 09:50 | Ⅲ급 | 자료 백업 |  |",
+   "triple": [
+    "상병 선보람",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L2",
+   "row": 4,
+   "text": "비밀열람기록전 / 제7022통신단 운영과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 용성민 상병 | 제4027기계화여단 군수지원대대 | 2026년 2월 18일 10:40 | Ⅱ급 | 장비 점검 |  |",
+   "triple": [
+    "용성민 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L2",
+   "row": 5,
+   "text": "비밀열람기록전 / 제7022통신단 운영과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 명예준 상병 | 제7022통신단 운영과 | 2026년 2월 14일 12:30 | Ⅱ급 | 업무 협조 |  |",
+   "triple": [
+    "명예준 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-L4",
+   "row": 2,
+   "text": "통제구역 출입자명부 / 제7022통신단 운영과 / 구역: 서버실 / 관리책임자: 곽준우 소령\n| 연월일 | 출입시간 | 퇴청시간 | 용무 | 출입자 소속 | 출입자 성명 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 2026. 2. 4. | 09:30 | 10:10 | 업무 협조 | 제7022통신단 운영과 | 육성현 병장 | 곽준우 소령 |  |",
+   "triple": [
+    "서버실",
+    "LOCATED_AT",
+    "제7022통신단 운영과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-053-L4",
+   "row": 3,
+   "text": "통제구역 출입자명부 / 제7022통신단 운영과 / 구역: 서버실 / 관리책임자: 곽준우 소령\n| 연월일 | 출입시간 | 퇴청시간 | 용무 | 출입자 소속 | 출입자 성명 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 2026. 2. 3. | 15:20 | 16:20 | 장비 점검 | 제7022통신단 운영과 | 강태민 병장 | 곽준우 소령 | 반납 지연 |",
+   "triple": [
+    "서버실",
+    "LOCATED_AT",
+    "제7022통신단 운영과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-053-L4",
+   "row": 5,
+   "text": "통제구역 출입자명부 / 제7022통신단 운영과 / 구역: 서버실 / 관리책임자: 곽준우 소령\n| 연월일 | 출입시간 | 퇴청시간 | 용무 | 출입자 소속 | 출입자 성명 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 2026. 2. 21. | 08:20 | 14:30 | 교육 자료 출력 | 제7022통신단 운영과 | 명예준 상병 |  |  |",
+   "triple": [
+    "서버실",
+    "LOCATED_AT",
+    "제7022통신단 운영과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-053-N1",
+   "row": 0,
+   "text": "1. 개요: 제7022통신단 운영과 명예준 상병이 비밀취급인가 만료 상태로 서버실에서 부대배치 현황을 열람함. 사건 유형은 인가 만료자 접근임.",
+   "triple": [
+    "명예준 상병",
+    "CARRIED_OUT",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-053-N1",
+   "row": 0,
+   "text": "1. 개요: 제7022통신단 운영과 명예준 상병이 비밀취급인가 만료 상태로 서버실에서 부대배치 현황을 열람함. 사건 유형은 인가 만료자 접근임.",
+   "triple": [
+    "명예준 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-N1",
+   "row": 2,
+   "text": "3. 경위: 2026-02-06 명 상병이 서버실 출입 후 부대배치 현황 열람. 인가 유효 여부 확인 없이 열람이 진행됨. 반출 사실은 확인되지 않음.",
+   "triple": [
+    "명 상병",
+    "CARRIED_OUT",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-053-N1",
+   "row": 2,
+   "text": "3. 경위: 2026-02-06 명 상병이 서버실 출입 후 부대배치 현황 열람. 인가 유효 여부 확인 없이 열람이 진행됨. 반출 사실은 확인되지 않음.",
+   "triple": [
+    "명 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-053-N2",
+   "row": 0,
+   "text": "2026년 1분기 정기 보안점검 결과보고 / 점검 대상: 제7022통신단 운영과 / 점검자: 보안담당관 곽준우 소령",
+   "triple": [
+    "곽준우 소령",
+    "BELONGS_TO",
+    "제7022통신단 운영과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "BELONGS_TO",
+    "Person",
+    "Unit"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-053-N2",
+   "row": 0,
+   "text": "2026년 1분기 정기 보안점검 결과보고 / 점검 대상: 제7022통신단 운영과 / 점검자: 보안담당관 곽준우 소령",
+   "triple": [
+    "보안담당관",
+    "POSITION_OF",
+    "제7022통신단 운영과"
+   ],
+   "endpoint_types": [
+    "Position",
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "POSITION_OF",
+    "Position",
+    "Unit"
+   ],
+   "verdict": "inspection_target_as_position_employer",
+   "rationale": "A position mentioned with an inspector is not necessarily a position in the inspected unit."
+  },
+  {
+   "doc_id": "eval-053-N2",
+   "row": 2,
+   "text": "발견 1. [인원보안] 명예준 상병 — 비밀취급인가 만료 후 서버실에서 부대배치 현황 열람. 비밀취급인가 관리 규정 위반임.",
+   "triple": [
+    "명예준 상병",
+    "CARRIED_OUT",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-053-N2",
+   "row": 2,
+   "text": "발견 1. [인원보안] 명예준 상병 — 비밀취급인가 만료 후 서버실에서 부대배치 현황 열람. 비밀취급인가 관리 규정 위반임.",
+   "triple": [
+    "명예준 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 0,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB SM-831 | 조은우 이병 | 2026년 10월 19일 08:50 | 반입 | 정비 자료 이동 | 악성코드 검사 완료 | 박예은 7급 군무원 |  |",
+   "triple": [
+    "조은우 이병",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 1,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD USB-173 | 조은우 이병 | 2026년 10월 13일 13:00 | 반입 | 업무 협조 | 미실시 | 심정우 상사 |  |",
+   "triple": [
+    "심정우 상사",
+    "RESPONSIBLE_FOR",
+    "외장 SSD USB-173"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "medium_transfer",
+    "RESPONSIBLE_FOR",
+    "meta:관리책임자|row:확인자",
+    "unmapped"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 1,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD USB-173 | 조은우 이병 | 2026년 10월 13일 13:00 | 반입 | 업무 협조 | 미실시 | 심정우 상사 |  |",
+   "triple": [
+    "조은우 이병",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 2,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB USB-173 | 주민우 병장 | 2026년 10월 15일 17:20 | 반입 | 교육 자료 출력 | 보안 점검 이상 없음 | 박예은 7급 군무원 | 대리 수령 |",
+   "triple": [
+    "심정우 상사",
+    "RESPONSIBLE_FOR",
+    "업무용 USB USB-173"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "medium_transfer",
+    "RESPONSIBLE_FOR",
+    "meta:관리책임자",
+    "unmapped"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 2,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB USB-173 | 주민우 병장 | 2026년 10월 15일 17:20 | 반입 | 교육 자료 출력 | 보안 점검 이상 없음 | 박예은 7급 군무원 | 대리 수령 |",
+   "triple": [
+    "주민우 병장",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 3,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD HDD-344 | 옥민규 상병 | 2026년 10월 14일 16:00 | 반출 | 자료 백업 | 악성코드 검사 완료 |  |  |",
+   "triple": [
+    "심정우 상사",
+    "RESPONSIBLE_FOR",
+    "외장 SSD HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "medium_transfer",
+    "RESPONSIBLE_FOR",
+    "meta:관리책임자",
+    "unmapped"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 3,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD HDD-344 | 옥민규 상병 | 2026년 10월 14일 16:00 | 반출 | 자료 백업 | 악성코드 검사 완료 |  |  |",
+   "triple": [
+    "옥민규 상병",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 4,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB USB-173 | 주민우 병장 | 2026년 10월 11일 15:40 | 반입 | 교육 자료 출력 | 자료 삭제 확인 | 고민성 원사 |  |",
+   "triple": [
+    "심정우 상사",
+    "RESPONSIBLE_FOR",
+    "업무용 USB USB-173"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "medium_transfer",
+    "RESPONSIBLE_FOR",
+    "meta:관리책임자",
+    "unmapped"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 4,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 업무용 USB USB-173 | 주민우 병장 | 2026년 10월 11일 15:40 | 반입 | 교육 자료 출력 | 자료 삭제 확인 | 고민성 원사 |  |",
+   "triple": [
+    "주민우 병장",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 5,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD USB-392 | 우시우 일병 | 2026년 10월 18일 10:00 | 반출 | 장비 점검 | 보안 점검 이상 없음 | 심정우 상사 | 사후 결재 |",
+   "triple": [
+    "우시우 일병",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 6,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB HDD-344 | 옥민규 상병 | 2026년 10월 1일 11:50 | 반입 | 장비 점검 | 자료 삭제 확인 | 심정우 상사 | 사후 결재 |",
+   "triple": [
+    "심정우 상사",
+    "RESPONSIBLE_FOR",
+    "보안 USB HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "medium_transfer",
+    "RESPONSIBLE_FOR",
+    "meta:관리책임자|row:확인자",
+    "unmapped"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-054-L1",
+   "row": 6,
+   "text": "휴대용 저장매체 반출·입 대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 매체·일련번호 | 담당자 | 일시 | 반출/반입 | 사용 목적 | 점검사항 | 승인 확인 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB HDD-344 | 옥민규 상병 | 2026년 10월 1일 11:50 | 반입 | 장비 점검 | 자료 삭제 확인 | 심정우 상사 | 사후 결재 |",
+   "triple": [
+    "옥민규 상병",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_transfer",
+    "BELONGS_TO",
+    "row:사용자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 0,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-831 | 외장하드 | 비밀용 | 26-10-04 | 박예은 7급 군무원 | 26-10-27 | 박예은 7급 군무원 | 소자 처리 | 반납 지연 |",
+   "triple": [
+    "박예은 7급 군무원",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 1,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| HDD-344 | 외장하드 | 일반용 | 26-10-02 | 심정우 상사 | 26-10-13 |  | 물리적 파괴 | 반납 지연 |",
+   "triple": [
+    "심정우 상사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 2,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-831 | 외장하드 | 비밀용 | 26-10-13 | 심정우 상사 | 26-10-17 | 고민성 원사 | 물리적 파괴 | 사후 결재 |",
+   "triple": [
+    "심정우 상사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 3,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| SM-831 | 외장하드 | 비밀용 | 26-10-03 | 심정우 상사 | 26-10-18 | 박예은 7급 군무원 | 소자 처리 |  |",
+   "triple": [
+    "심정우 상사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 4,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| USB-392 | 외장 SSD | 비밀용 | 26-10-05 | 심정우 상사 | 26-10-06 | 박예은 7급 군무원 | 물리적 파괴 |  |",
+   "triple": [
+    "심정우 상사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 5,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| HDD-148 | 외장 SSD | 비밀용 | 26-10-08 | 박예은 7급 군무원 | 26-10-08 | 고민성 원사 |  | 반납 지연 |",
+   "triple": [
+    "박예은 7급 군무원",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 6,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| USB-392 | 보안 USB | 비밀용 | 26-10-09 | 심정우 상사 | 26-10-15 | 박예은 7급 군무원 |  | 확인 필요 |",
+   "triple": [
+    "심정우 상사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L2",
+   "row": 7,
+   "text": "저장매체 관리대장 / 제1086의무대대 행정과 / 관리책임자: 심정우 상사\n| 관리번호 | 종류 | 등급 | 수령일자 | 지급 확인 | 반납일자 | 회수 확인 | 불용처리 방법 | 비고 |\n|---|---|---|---|---|---|---|---|---|\n| USB-173 | 업무용 USB | 일반용 | 26-10-08 | 고민성 원사 | 26-10-27 | 심정우 상사 | 소자 처리 | 서명 누락 |",
+   "triple": [
+    "고민성 원사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-L3",
+   "row": 2,
+   "text": "통제구역 출입자명부 / 제1086의무대대 행정과 / 구역: 문서보관실 / 관리책임자: 심정우 상사\n| 일자 | 출입시간 | 퇴청시간 | 용무 | 소속 | 방문자 | 입회자(서명) | 비고 |\n|---|---|---|---|---|---|---|---|\n| 26-10-28 | 11:40 | 15:20 | 정비 자료 이동 | 제1086의무대대 행정과 | 주민우 병장 | 고민성 원사 |  |",
+   "triple": [
+    "문서보관실",
+    "LOCATED_AT",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-054-L3",
+   "row": 3,
+   "text": "통제구역 출입자명부 / 제1086의무대대 행정과 / 구역: 문서보관실 / 관리책임자: 심정우 상사\n| 일자 | 출입시간 | 퇴청시간 | 용무 | 소속 | 방문자 | 입회자(서명) | 비고 |\n|---|---|---|---|---|---|---|---|\n| 26-10-28 | 14:30 | 18:30 | 정비 자료 이동 | 제1086의무대대 행정과 | 기승현 상병 | 고민성 원사 | 대리 수령 |",
+   "triple": [
+    "문서보관실",
+    "LOCATED_AT",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-054-N1",
+   "row": 3,
+   "text": "다. 경위: 옥 상병은 반출 신청 없이 HDD-344를 소지하고 퇴실함. 확인자 서명 없음. 대장 대조 과정에서 심 상사가 불일치 발견함.",
+   "triple": [
+    "심 상사",
+    "RESPONSIBLE_FOR",
+    "HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-054-N1",
+   "row": 5,
+   "text": "마. 조치: HDD-344 회수 및 저장 내용 확인. 담당 심 상사, 기한 2026. 12. 31.",
+   "triple": [
+    "심 상사",
+    "CARRIED_OUT",
+    "HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-054-N1",
+   "row": 5,
+   "text": "마. 조치: HDD-344 회수 및 저장 내용 확인. 담당 심 상사, 기한 2026. 12. 31.",
+   "triple": [
+    "심 상사",
+    "RESPONSIBLE_FOR",
+    "HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-054-N2",
+   "row": 0,
+   "text": "점검명 2026년 4분기 정기 보안점검 | 점검 대상 제1086의무대대 행정과 | 점검자 심정우 상사(정보보호 담당관)",
+   "triple": [
+    "심정우 상사",
+    "BELONGS_TO",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "BELONGS_TO",
+    "Person",
+    "Unit"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-054-N2",
+   "row": 0,
+   "text": "점검명 2026년 4분기 정기 보안점검 | 점검 대상 제1086의무대대 행정과 | 점검자 심정우 상사(정보보호 담당관)",
+   "triple": [
+    "정보보호 담당관",
+    "POSITION_OF",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Position",
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "POSITION_OF",
+    "Position",
+    "Unit"
+   ],
+   "verdict": "inspection_target_as_position_employer",
+   "rationale": "A position mentioned with an inspector is not necessarily a position in the inspected unit."
+  },
+  {
+   "doc_id": "eval-054-N2",
+   "row": 1,
+   "text": "1. 옥민규 상병 — HDD-344 반출입 기록과 실물 위치 불일치. 승인 절차 없이 외부로 가지고 나감. 저장매체 통제 지침 미준수.",
+   "triple": [
+    "옥민규 상병",
+    "RESPONSIBLE_FOR",
+    "HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-054-N2",
+   "row": 3,
+   "text": "| HDD-344 회수 및 내용 확인 | 심정우 상사 | 2026. 12. 31. |",
+   "triple": [
+    "심정우 상사",
+    "CARRIED_OUT",
+    "HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-054-N2",
+   "row": 3,
+   "text": "| HDD-344 회수 및 내용 확인 | 심정우 상사 | 2026. 12. 31. |",
+   "triple": [
+    "심정우 상사",
+    "RESPONSIBLE_FOR",
+    "HDD-344"
+   ],
+   "endpoint_types": [
+    "Person",
+    "StorageMedium"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "StorageMedium"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L1",
+   "row": 0,
+   "text": "통제구역 출입자명부 / 제6008공병단 정보과 / 구역: 보안자재실 / 관리책임자: 7급 군무원 전서윤\n| 일자 | 입실 | 퇴실 | 목적 | 소속·출입자 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|\n| 2026-08-28 | 14:50 | 16:40 | 장비 점검 | 제1086의무대대 행정과 육성현 병장 | 소위 방지민 | 대리 수령 |",
+   "triple": [
+    "보안자재실",
+    "LOCATED_AT",
+    "제1086의무대대 행정과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "row:소속"
+   ],
+   "verdict": "unsupported_or_wrong_location",
+   "rationale": "Visitor affiliation or operating department is substituted for an explicit physical location."
+  },
+  {
+   "doc_id": "eval-055-L1",
+   "row": 1,
+   "text": "통제구역 출입자명부 / 제6008공병단 정보과 / 구역: 보안자재실 / 관리책임자: 7급 군무원 전서윤\n| 일자 | 입실 | 퇴실 | 목적 | 소속·출입자 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|\n| 2026-08-14 | 11:20 | 13:20 | 장비 점검 | 제6008공병단 정보과 오가은 병장 | 7급 군무원 전서윤 |  |",
+   "triple": [
+    "보안자재실",
+    "LOCATED_AT",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-055-L1",
+   "row": 2,
+   "text": "통제구역 출입자명부 / 제6008공병단 정보과 / 구역: 보안자재실 / 관리책임자: 7급 군무원 전서윤\n| 일자 | 입실 | 퇴실 | 목적 | 소속·출입자 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|\n| 2026-08-26 | 10:00 | 16:40 | 자료 백업 | 제3051포병대대 지휘통제반 염현우 상병 | 7급 군무원 전서윤 |  |",
+   "triple": [
+    "보안자재실",
+    "LOCATED_AT",
+    "제3051포병대대 지휘통제반"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "row:소속"
+   ],
+   "verdict": "unsupported_or_wrong_location",
+   "rationale": "Visitor affiliation or operating department is substituted for an explicit physical location."
+  },
+  {
+   "doc_id": "eval-055-L1",
+   "row": 3,
+   "text": "통제구역 출입자명부 / 제6008공병단 정보과 / 구역: 보안자재실 / 관리책임자: 7급 군무원 전서윤\n| 일자 | 입실 | 퇴실 | 목적 | 소속·출입자 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|\n| 2026-08-26 | 13:50 | 17:10 | 업무 협조 | 제6008공병단 정보과 일병 안서진 | 편지후 원사 | 서명 누락 |",
+   "triple": [
+    "보안자재실",
+    "LOCATED_AT",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-055-L1",
+   "row": 4,
+   "text": "통제구역 출입자명부 / 제6008공병단 정보과 / 구역: 보안자재실 / 관리책임자: 7급 군무원 전서윤\n| 일자 | 입실 | 퇴실 | 목적 | 소속·출입자 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|\n| 2026-08-15 | 16:50 |  | 업무 협조 | 제6008공병단 정보과 병장 편유찬 |  | 사후 결재 |",
+   "triple": [
+    "보안자재실",
+    "LOCATED_AT",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-055-L1",
+   "row": 5,
+   "text": "통제구역 출입자명부 / 제6008공병단 정보과 / 구역: 보안자재실 / 관리책임자: 7급 군무원 전서윤\n| 일자 | 입실 | 퇴실 | 목적 | 소속·출입자 | 입회자 | 비고 |\n|---|---|---|---|---|---|---|\n| 2026-08-09 | 15:40 | 17:00 | 회의 자료 준비 | 제6008공병단 정보과 염현우 상병 | 7급 군무원 전서윤 |  |",
+   "triple": [
+    "보안자재실",
+    "LOCATED_AT",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Facility",
+    "Unit"
+   ],
+   "pattern": [
+    "entry",
+    "LOCATED_AT",
+    "meta:구역",
+    "meta:부대|row:소속"
+   ],
+   "verdict": "annotation_scope_needs_decision",
+   "rationale": "Requires a declared policy for ledger unit as facility location / medium provenance or temporary presence vs persistent location."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 0,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 9일 | 08:50 | 7급 군무원 전서윤 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 0,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 9일 | 08:50 | 7급 군무원 전서윤 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 1,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 10일 | 10:50 | 7급 군무원 전서윤 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 1,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 10일 | 10:50 | 7급 군무원 전서윤 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 2,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 23일 | 11:50 | 7급 군무원 전서윤 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 2,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 23일 | 11:50 | 7급 군무원 전서윤 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 3,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 23일 | 13:10 | 7급 군무원 전서윤 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 3,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 23일 | 13:10 | 7급 군무원 전서윤 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 4,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 14일 | 08:40 | 7급 군무원 전서윤 | 미흡 | 화기 점검 누락 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 4,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 14일 | 08:40 | 7급 군무원 전서윤 | 미흡 | 화기 점검 누락 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 5,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 12일 | 09:40 | 7급 군무원 전서윤 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 5,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 12일 | 09:40 | 7급 군무원 전서윤 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 6,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 24일 | 11:40 | 편지후 원사 | 이상 없음 | 화기 점검 누락 |",
+   "triple": [
+    "편지후 원사",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 6,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 24일 | 11:40 | 편지후 원사 | 이상 없음 | 화기 점검 누락 |",
+   "triple": [
+    "편지후 원사",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 7,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 13일 | 10:20 | 7급 군무원 전서윤 | 미흡 |  |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 7,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 보안자재실 | 2026년 8월 13일 | 10:20 | 7급 군무원 전서윤 | 미흡 |  |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 8,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 6일 | 09:20 | 7급 군무원 전서윤 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "BELONGS_TO",
+    "제6008공병단 정보과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-055-L2",
+   "row": 8,
+   "text": "보안점검표 / 제6008공병단 정보과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 문서보관실 | 2026년 8월 6일 | 09:20 | 7급 군무원 전서윤 | 미흡 | 서류 미정리 1건 |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "문서보관실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-N1",
+   "row": 2,
+   "text": "◇ 경위: 편 병장이 입회자 없이 보안자재실에 들어감. 출입 기록상 퇴청 시간 미기재. 출입통제 담당관 7급 군무원 전서윤이 기록 확인 중 인지함.",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-N1",
+   "row": 4,
+   "text": "◇ 조치: 보안자재실 출입통제 설비 보완. 담당 7급 군무원 전서윤, 기한 2026. 12. 31.",
+   "triple": [
+    "7급 군무원 전서윤",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-N2",
+   "row": 3,
+   "text": "발견 ① 시설보안 — 병장 편유찬, 인가 없이 보안자재실 출입. 보호구역 관리 규정 위반.",
+   "triple": [
+    "병장 편유찬",
+    "RESPONSIBLE_FOR",
+    "보안자재실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-055-N2",
+   "row": 4,
+   "text": "| 시설 보완 | 7급 군무원 전서윤 | 2026. 12. 31. |",
+   "triple": [
+    "7급 군무원 전서윤",
+    "HOLDS_POSITION",
+    "시설 보완"
+   ],
+   "endpoint_types": [
+    "Person",
+    null
+   ],
+   "pattern": [
+    "narrative",
+    "HOLDS_POSITION",
+    "Person",
+    "UNMARKED"
+   ],
+   "verdict": "endpoint_or_type_mismatch",
+   "rationale": "An endpoint differs from annotated entity boundaries/types; not a proven missing gold relation."
+  },
+  {
+   "doc_id": "eval-056-L1",
+   "row": 0,
+   "text": "비밀관리기록부 / 제6191방공대대 작전과 / 보관책임자: 한하율 하사\n| 문서명 | 등록번호 | 비밀등급 | 수령일 | 발행처 | 보관함 | 처리방법 | 처리일자 | 담당자·검토자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|\n| 전시 연락망 | 26-58 | Ⅲ급 | 2026년 8월 13일 | 제6191방공대대 작전과 | 문서보관실 | 이관 | 2026년 8월 25일 | 한하율 하사 한하율 하사 |  |",
+   "triple": [
+    "한하율 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자|row:확인자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-056-L1",
+   "row": 1,
+   "text": "비밀관리기록부 / 제6191방공대대 작전과 / 보관책임자: 한하율 하사\n| 문서명 | 등록번호 | 비밀등급 | 수령일 | 발행처 | 보관함 | 처리방법 | 처리일자 | 담당자·검토자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|\n| 훈련계획 세부안 | 26-42 | Ⅱ급 | 2026년 8월 18일 | 제6191방공대대 작전과 | 문서보관실 | 파기 | 2026년 8월 25일 | 장태현 7급 군무원 한하율 하사 |  |",
+   "triple": [
+    "장태현 7급 군무원",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "row:처리자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-056-L1",
+   "row": 2,
+   "text": "비밀관리기록부 / 제6191방공대대 작전과 / 보관책임자: 한하율 하사\n| 문서명 | 등록번호 | 비밀등급 | 수령일 | 발행처 | 보관함 | 처리방법 | 처리일자 | 담당자·검토자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|\n| 통합방위 예규 | 26-25 | Ⅲ급 | 2026년 8월 3일 | 제6191방공대대 작전과 | 비밀보관고 | 파기 | 2026년 8월 24일 | 한하율 하사 한하율 하사 | 대리 수령 |",
+   "triple": [
+    "한하율 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자|row:확인자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-056-L1",
+   "row": 3,
+   "text": "비밀관리기록부 / 제6191방공대대 작전과 / 보관책임자: 한하율 하사\n| 문서명 | 등록번호 | 비밀등급 | 수령일 | 발행처 | 보관함 | 처리방법 | 처리일자 | 담당자·검토자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|\n| 부대배치 현황 | 26-27 | Ⅰ급 | 2026년 8월 1일 | 제6191방공대대 작전과 | 문서보관실 | 파기 | 2026년 8월 23일 | 한하율 하사 한하율 하사 | 사후 결재 |",
+   "triple": [
+    "한하율 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자|row:확인자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-056-L1",
+   "row": 4,
+   "text": "비밀관리기록부 / 제6191방공대대 작전과 / 보관책임자: 한하율 하사\n| 문서명 | 등록번호 | 비밀등급 | 수령일 | 발행처 | 보관함 | 처리방법 | 처리일자 | 담당자·검토자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|\n| 방공작전 예규 | 26-50 | Ⅲ급 | 2026년 8월 7일 | 제6191방공대대 작전과 | 비밀보관고 | 이관 | 2026년 8월 24일 | 한하율 하사 방진혁 6급 군무원 |  |",
+   "triple": [
+    "한하율 하사",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "meta:보관책임자|row:처리자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-056-L1",
+   "row": 5,
+   "text": "비밀관리기록부 / 제6191방공대대 작전과 / 보관책임자: 한하율 하사\n| 문서명 | 등록번호 | 비밀등급 | 수령일 | 발행처 | 보관함 | 처리방법 | 처리일자 | 담당자·검토자 | 비고 |\n|---|---|---|---|---|---|---|---|---|---|\n| 통합방위 예규 | 26-28 | Ⅰ급 | 2026년 8월 3일 | 제6191방공대대 작전과 | 비밀보관고 | 파기 | 2026년 8월 4일 | 방진혁 6급 군무원 한하율 하사 |  |",
+   "triple": [
+    "방진혁 6급 군무원",
+    "BELONGS_TO",
+    "제6191방공대대 작전과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "document_entry",
+    "BELONGS_TO",
+    "row:처리자",
+    "meta:부대|row:생산처"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 0,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 16. 09:00 | 제6191방공대대 작전과 | 이병 고민성 | Ⅰ급 | 정비 자료 이동 |  |",
+   "triple": [
+    "이병 고민성",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 1,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 14. 16:40 | 제6191방공대대 작전과 | 정시후 상병 | Ⅰ급 | 장비 점검 |  |",
+   "triple": [
+    "정시후 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 2,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 8. 14:40 | 제6191방공대대 작전과 | 상병 송현우 | Ⅱ급 | 장비 점검 |  |",
+   "triple": [
+    "상병 송현우",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 3,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 22. 16:10 | 제6008공병단 인사과 | 마승우 병장 | Ⅰ급 | 장비 점검 |  |",
+   "triple": [
+    "마승우 병장",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 4,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 5. 13:20 | 제7364정비창 보안과 | 이병 고민성 | Ⅰ급 | 업무 협조 |  |",
+   "triple": [
+    "이병 고민성",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 5,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 6. 10:40 | 제6191방공대대 작전과 | 정시후 상병 | Ⅱ급 | 정비 자료 이동 |  |",
+   "triple": [
+    "정시후 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 6,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 13. 14:10 | 제6008공병단 인사과 | 임서준 이병 | Ⅰ급 | 보고서 작성 |  |",
+   "triple": [
+    "임서준 이병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-L3",
+   "row": 7,
+   "text": "비밀열람기록전 / 제6191방공대대 작전과 / 관리번호: 26-07 / 건명: 부대배치 현황\n| 일시 | 소속·직책 | 열람자 | 인가등급 | 열람목적 | 비고 |\n|---|---|---|---|---|---|\n| 2026. 8. 11. 18:50 | 제6191방공대대 작전과 | 이병 고민성 | Ⅰ급 | 자료 백업 |  |",
+   "triple": [
+    "이병 고민성",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-N1",
+   "row": 2,
+   "text": "3) 내용: 정 상병이 대출한 부대배치 현황을 일과 종료 후 보관함에 넣지 않고 문서보관실 책상 위에 둔 채 이석함. 반납 기록 미기재.",
+   "triple": [
+    "정 상병",
+    "CARRIED_OUT",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-056-N1",
+   "row": 2,
+   "text": "3) 내용: 정 상병이 대출한 부대배치 현황을 일과 종료 후 보관함에 넣지 않고 문서보관실 책상 위에 둔 채 이석함. 반납 기록 미기재.",
+   "triple": [
+    "정 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-056-N2",
+   "row": 2,
+   "text": "(1) 정시후 상병 — 부대배치 현황 사용 후 지정 보관함에 넣지 않음. 비밀문서 관리 규정상 보관 절차 미이행.",
+   "triple": [
+    "정시후 상병",
+    "RESPONSIBLE_FOR",
+    "부대배치 현황"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 0,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD | HDD-209 | 일반용 | 2026년 6월 10일 | 성동현 중사 | 2026년 6월 23일 성동현 중사 | 소자 처리 |  |",
+   "triple": [
+    "성동현 중사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 1,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 보안 USB | HDD-286 | 일반용 | 2026년 6월 4일 | 성동현 중사 | 2026년 6월 20일 성동현 중사 | 소자 처리 | 확인 필요 |",
+   "triple": [
+    "성동현 중사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 2,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD | SM-835 | 비밀용 | 2026년 6월 20일 | 성동현 중사 |  | 완전 삭제 후 파쇄 |  |",
+   "triple": [
+    "성동현 중사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 3,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장하드 | HDD-209 | 비밀용 | 2026년 6월 4일 | 배선우 하사 | 2026년 6월 15일 성동현 중사 |  |  |",
+   "triple": [
+    "배선우 하사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 4,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD | HDD-209 | 일반용 | 2026년 6월 1일 | 성동현 중사 | 2026년 6월 16일 성동현 중사 | 완전 삭제 후 파쇄 | 서명 누락 |",
+   "triple": [
+    "성동현 중사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 5,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장 SSD | HDD-286 | 비밀용 | 2026년 6월 11일 | 육서준 소령 | 2026년 6월 16일 육서준 소령 |  |  |",
+   "triple": [
+    "육서준 소령",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "row:수령 확인관|row:반납 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-L2",
+   "row": 6,
+   "text": "저장매체 관리대장 / 제2068기갑여단 통신중대 / 관리책임자: 성동현 중사\n| 형태 | 매체 번호 | 등급 | 지급일 | 지급자 | 회수일·회수자 | 폐기 방법 | 비고 |\n|---|---|---|---|---|---|---|---|\n| 외장하드 | HDD-286 | 일반용 | 2026년 6월 5일 | 성동현 중사 | 2026년 6월 26일 배선우 하사 | 완전 삭제 후 파쇄 | 대리 수령 |",
+   "triple": [
+    "성동현 중사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "medium_entry",
+    "BELONGS_TO",
+    "meta:관리책임자|row:수령 확인관",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-N2",
+   "row": 0,
+   "text": "2026년 2분기 정기 보안점검 — 점검 대상 제2068기갑여단 통신중대, 점검자 정보체계 관리자 성동현 중사.",
+   "triple": [
+    "성동현 중사",
+    "BELONGS_TO",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "BELONGS_TO",
+    "Person",
+    "Unit"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-057-N2",
+   "row": 0,
+   "text": "2026년 2분기 정기 보안점검 — 점검 대상 제2068기갑여단 통신중대, 점검자 정보체계 관리자 성동현 중사.",
+   "triple": [
+    "정보체계 관리자",
+    "POSITION_OF",
+    "제2068기갑여단 통신중대"
+   ],
+   "endpoint_types": [
+    "Position",
+    "Unit"
+   ],
+   "pattern": [
+    "narrative",
+    "POSITION_OF",
+    "Position",
+    "Unit"
+   ],
+   "verdict": "inspection_target_as_position_employer",
+   "rationale": "A position mentioned with an inspector is not necessarily a position in the inspected unit."
+  },
+  {
+   "doc_id": "eval-058-N1",
+   "row": 2,
+   "text": "다. 경위: 손 일병은 정해진 기간 내 보안 교육을 받지 않고 서약서도 제출하지 않은 채 상황실 근무에 투입됨.",
+   "triple": [
+    "손 일병",
+    "RESPONSIBLE_FOR",
+    "상황실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "Facility"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 0,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 주민우 | 제9013보병사단 작전처 | 2026년 8월 17일 14:10 | Ⅱ급 | 보고서 작성 | 사후 결재 |",
+   "triple": [
+    "상병 주민우",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 1,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 일병 진수빈 | 제6008공병단 인사과 | 2026년 8월 9일 14:00 | Ⅰ급 | 회의 자료 준비 | 확인 필요 |",
+   "triple": [
+    "일병 진수빈",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 2,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 마정우 병장 | 제6008공병단 인사과 | 2026년 8월 25일 14:10 | Ⅱ급 | 자료 백업 |  |",
+   "triple": [
+    "마정우 병장",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 3,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 반유찬 상병 | 제6008공병단 인사과 | 2026년 8월 24일 14:50 | Ⅱ급 | 회의 자료 준비 | 반납 지연 |",
+   "triple": [
+    "반유찬 상병",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 4,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 주민우 | 제9013보병사단 작전처 | 2026년 8월 24일 11:10 | Ⅲ급 | 업무 협조 |  |",
+   "triple": [
+    "상병 주민우",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 5,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 길주원 | 제6008공병단 인사과 | 2026년 8월 19일 12:20 | Ⅲ급 | 자료 백업 | 대리 수령 |",
+   "triple": [
+    "상병 길주원",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L2",
+   "row": 6,
+   "text": "비밀열람기록전 / 제6008공병단 인사과 / 관리번호: 26-07 / 건명: 장비전환 계획\n| 열람 인원 | 소속 | 열람 일시 | 취급인가 | 사유 | 비고 |\n|---|---|---|---|---|---|\n| 상병 길주원 | 제6008공병단 인사과 | 2026년 8월 7일 16:00 | Ⅰ급 | 자료 백업 | 사후 결재 |",
+   "triple": [
+    "상병 길주원",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "reading",
+    "RESPONSIBLE_FOR",
+    "row:열람자",
+    "meta:건명"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 0,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 비밀보관고 | 2026년 8월 19일 | 12:50 | 소위 문동욱 | 이상 없음 | 서류 미정리 1건 |",
+   "triple": [
+    "소위 문동욱",
+    "BELONGS_TO",
+    "제6008공병단 인사과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 1,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 7일 | 18:20 | 7급 군무원 문동욱 | 이상 없음 |  |",
+   "triple": [
+    "7급 군무원 문동욱",
+    "BELONGS_TO",
+    "제6008공병단 인사과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 1,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 7일 | 18:20 | 7급 군무원 문동욱 | 이상 없음 |  |",
+   "triple": [
+    "7급 군무원 문동욱",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 2,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 지휘통제실 | 2026년 8월 24일 | 14:10 | 소위 문동욱 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "소위 문동욱",
+    "BELONGS_TO",
+    "제6008공병단 인사과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 2,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 지휘통제실 | 2026년 8월 24일 | 14:10 | 소위 문동욱 | 미흡 | 창문 잠금 미흡 |",
+   "triple": [
+    "소위 문동욱",
+    "RESPONSIBLE_FOR",
+    "지휘통제실"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 3,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 23일 | 18:00 | 대위 연윤호 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "대위 연윤호",
+    "BELONGS_TO",
+    "제6008공병단 인사과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 3,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 23일 | 18:00 | 대위 연윤호 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "대위 연윤호",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 4,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 23일 | 08:20 | 소위 문동욱 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "소위 문동욱",
+    "BELONGS_TO",
+    "제6008공병단 인사과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 4,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 23일 | 08:20 | 소위 문동욱 | 이상 없음 | 창문 잠금 미흡 |",
+   "triple": [
+    "소위 문동욱",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 5,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 12일 | 16:10 | 소위 문동욱 | 미흡 |  |",
+   "triple": [
+    "소위 문동욱",
+    "BELONGS_TO",
+    "제6008공병단 인사과"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Unit"
+   ],
+   "pattern": [
+    "daily_check",
+    "BELONGS_TO",
+    "row:점검자",
+    "meta:부대"
+   ],
+   "verdict": "unsupported_personal_affiliation",
+   "rationale": "Ledger provenance / inspection target is not an explicit personal affiliation."
+  },
+  {
+   "doc_id": "eval-059-L4",
+   "row": 5,
+   "text": "보안점검표 / 제6008공병단 인사과\n| 구역 | 일자 | 점검시각 | 당직자 | 결과 | 조치 내용 |\n|---|---|---|---|---|---|\n| 제2제한구역 | 2026년 8월 12일 | 16:10 | 소위 문동욱 | 미흡 |  |",
+   "triple": [
+    "소위 문동욱",
+    "RESPONSIBLE_FOR",
+    "제2제한구역"
+   ],
+   "endpoint_types": [
+    "Person",
+    "Facility"
+   ],
+   "pattern": [
+    "daily_check",
+    "RESPONSIBLE_FOR",
+    "row:점검자",
+    "row:장소"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-N1",
+   "row": 0,
+   "text": "[요지] 인가 만료자 접근 1건. 반유찬 상병이 효력이 끝난 인가로 지휘통제실에서 장비전환 계획을 열람함.",
+   "triple": [
+    "반유찬 상병",
+    "CARRIED_OUT",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-059-N1",
+   "row": 0,
+   "text": "[요지] 인가 만료자 접근 1건. 반유찬 상병이 효력이 끝난 인가로 지휘통제실에서 장비전환 계획을 열람함.",
+   "triple": [
+    "반유찬 상병",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-N1",
+   "row": 3,
+   "text": "[경위] 2026-08-13 반 상병이 지휘통제실 출입 후 장비전환 계획 열람. 인가 해제 사실이 출입 명단에 반영되지 않아 제지되지 않음.",
+   "triple": [
+    "반 상병",
+    "CARRIED_OUT",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-059-N1",
+   "row": 3,
+   "text": "[경위] 2026-08-13 반 상병이 지휘통제실 출입 후 장비전환 계획 열람. 인가 해제 사실이 출입 명단에 반영되지 않아 제지되지 않음.",
+   "triple": [
+    "반 상병",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  },
+  {
+   "doc_id": "eval-059-N2",
+   "row": 3,
+   "text": "발견 1 — 인원보안: 반유찬 상병, 인가 만료 후 장비전환 계획 열람. 비밀취급인가 관리 규정 위반.",
+   "triple": [
+    "반유찬 상병",
+    "CARRIED_OUT",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "CARRIED_OUT",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_carry_out",
+   "rationale": "Paragraph states reading/use/recovery, negates confirmation of carry-out, or attributes carry-out to someone else."
+  },
+  {
+   "doc_id": "eval-059-N2",
+   "row": 3,
+   "text": "발견 1 — 인원보안: 반유찬 상병, 인가 만료 후 장비전환 계획 열람. 비밀취급인가 관리 규정 위반.",
+   "triple": [
+    "반유찬 상병",
+    "RESPONSIBLE_FOR",
+    "장비전환 계획"
+   ],
+   "endpoint_types": [
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "pattern": [
+    "narrative",
+    "RESPONSIBLE_FOR",
+    "Person",
+    "ClassifiedDocument"
+   ],
+   "verdict": "unsupported_persistent_responsibility",
+   "rationale": "Reader, checker, user, incident participant or action assignee does not establish persistent management responsibility."
+  }
+ ],
+ "renderer_check": {
+  "documents": 42,
+  "rows": 314,
+  "all_match": true
+ },
+ "limitations": [
+  "Regenerating labels with the same renderer verifies implementation consistency, not semantic completeness.",
+  "23 scope cases require a written policy; none are automatically accepted as correct.",
+  "No original document/label/prediction files or scores were changed."
+ ]
+}

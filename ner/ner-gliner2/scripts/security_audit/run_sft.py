@@ -170,6 +170,7 @@ def main() -> None:
     parser.add_argument("--run-dir", type=Path)
     parser.add_argument("--stage", choices=["validate", "train", "evaluate", "all"], default="all")
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--normalize-grades", action="store_true", help="Normalize Roman grade values with original offset restoration")
     args = parser.parse_args()
     global DEVICE
     DEVICE = args.device
@@ -206,7 +207,7 @@ def main() -> None:
     fingerprint = hashlib.sha256(json.dumps({"docs": docs, "ontology": (ROOT / "config/domains/military-security-audit.yaml").read_text(),
         "revision": checkpoint_revision, "cpu_threads": args.cpu_threads,
         "limit": args.limit_scenarios, "max_steps": args.max_steps, "seed": SEED, "epochs": EPOCHS,
-        "batch": BATCH_SIZE, "device": DEVICE, "bf16": args.bf16, "torch": torch.__version__,
+        "normalize_grades": args.normalize_grades, "batch": BATCH_SIZE, "device": DEVICE, "bf16": args.bf16, "torch": torch.__version__,
         "sources": {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
           for p in sorted([*(ROOT / "config/security_audit").glob("*.py"),
                            ROOT / "config/extractors.py", ROOT / "config/klue.py",
@@ -225,7 +226,7 @@ def main() -> None:
     else:
         if args.stage == "evaluate": raise SystemExit("Evaluation requires an existing training run")
         write_json(manifest_path, manifest)
-    runtime = Runtime(out_dir, DEVICE)
+    runtime = Runtime(out_dir, DEVICE, normalize_grade_values=args.normalize_grades)
     golds = {name: golds_for(split, ontology) for name, split in splits.items()}
     train_surfaces = {(p["gold"].text[s:e], t) for p in golds["train"]["paragraphs"] for s, e, t in p["gold"].spans}
     log("[data] docs " + ", ".join(f"{k}={len(v)}" for k, v in splits.items()))
@@ -251,7 +252,7 @@ def main() -> None:
             return {item["value"] for item in processor.find_unalignable_entities(text, {"value": list(values)})}
 
         examples, data_stats = to_training_examples([p["gold"] for p in golds["train"]["paragraphs"]],
-                                                    [r["gold"] for r in golds["train"]["records"]], ontology, unalignable)
+                                                    [r["gold"] for r in golds["train"]["records"]], ontology, unalignable, normalize_grade_values=args.normalize_grades)
         dataset = TrainingDataset(examples)
         dataset.validate(raise_on_error=True)
         log(f"[data] {data_stats}")

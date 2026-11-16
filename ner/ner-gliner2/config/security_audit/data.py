@@ -64,8 +64,22 @@ def record_examples(doc: dict, ontology: Ontology) -> list[RecordGold]:
 
 
 def to_training_examples(paragraphs: list[ParagraphGold], records: list[RecordGold], ontology: Ontology,
-                         unalignable: Unalignable | None = None) -> tuple[list, dict]:
+                         unalignable: Unalignable | None = None, *, normalize_grade_values: bool = False) -> tuple[list, dict]:
     from gliner2.training.data import ChoiceField, InputExample, Relation, Structure
+
+    if normalize_grade_values:
+        from config.security_audit.normalization import normalize_grades
+        converted = []
+        for p in paragraphs:
+            mapped = normalize_grades(p.text)
+            converted.append(ParagraphGold(mapped.text,
+                [(*mapped.normalized_span(s, e), label) for s, e, label in p.spans],
+                [(normalize_grades(h).text, k, normalize_grades(t).text) for h, k, t in p.relations]))
+        paragraphs = converted
+        def normalize_value(value):
+            return [normalize_value(v) for v in value] if isinstance(value, list) else normalize_grades(value).text
+        records = [RecordGold(r.record, normalize_grades(r.text).text,
+                    {k: normalize_value(v) for k, v in r.fields.items()}) for r in records]
 
     descriptions = ontology.extract_labels()
     labels = list(descriptions)
@@ -101,7 +115,7 @@ def to_training_examples(paragraphs: list[ParagraphGold], records: list[RecordGo
         fields = {}
         for name, value in r.fields.items():
             if spec[name].choices:
-                fields[name] = ChoiceField(value, list(spec[name].choices))
+                fields[name] = ChoiceField(value, [normalize_grades(c).text for c in spec[name].choices] if normalize_grade_values else list(spec[name].choices))
                 continue
             items = value if isinstance(value, list) else [value]
             kept = [v for v in items if v and v not in bad]

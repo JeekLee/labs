@@ -1,0 +1,3473 @@
+{
+ "purpose": "Post-hoc read-only diagnosis, not a replacement for the original evaluation",
+ "base_model": "fastino/gliner2.5-multi-v1",
+ "revision": "7b005274e82da37dcf1f5fd9d6a2ef413c6a004c",
+ "adapter_sha256": "aa88c88110ab60c2ca90d41da137c773aed21b475b1333b9790b8dc7d9c36d02",
+ "original_run_fingerprint": "c2a245467abc5fa74a2780859a7eaca43a01a85012e327f42fc12154b55a9831",
+ "tokenizer_encodings": {
+  "Ⅰ급": {
+   "ids": [
+    260,
+    3,
+    8164
+   ],
+   "tokens": [
+    "▁",
+    "Ⅰ",
+    "급"
+   ]
+  },
+  "Ⅱ급": {
+   "ids": [
+    260,
+    3,
+    8164
+   ],
+   "tokens": [
+    "▁",
+    "Ⅱ",
+    "급"
+   ]
+  },
+  "Ⅲ급": {
+   "ids": [
+    260,
+    3,
+    8164
+   ],
+   "tokens": [
+    "▁",
+    "Ⅲ",
+    "급"
+   ]
+  },
+  "I급": {
+   "ids": [
+    337,
+    8164
+   ],
+   "tokens": [
+    "▁I",
+    "급"
+   ]
+  },
+  "II급": {
+   "ids": [
+    2053,
+    8164
+   ],
+   "tokens": [
+    "▁II",
+    "급"
+   ]
+  },
+  "III급": {
+   "ids": [
+    4548,
+    8164
+   ],
+   "tokens": [
+    "▁III",
+    "급"
+   ]
+  },
+  "1급": {
+   "ids": [
+    334,
+    8164
+   ],
+   "tokens": [
+    "▁1",
+    "급"
+   ]
+  },
+  "2급": {
+   "ids": [
+    357,
+    8164
+   ],
+   "tokens": [
+    "▁2",
+    "급"
+   ]
+  },
+  "3급": {
+   "ids": [
+    382,
+    8164
+   ],
+   "tokens": [
+    "▁3",
+    "급"
+   ]
+  }
+ },
+ "training_gold_schema": {
+  "json_structures": [
+   {
+    "clearance": {
+     "인가번호": "제2025-948호",
+     "소속": [
+      "제4429수송대대 본부"
+     ],
+     "인가 대상자": [
+      "병장 조주원"
+     ],
+     "인가등급": {
+      "value": "Ⅱ급",
+      "choices": [
+       "Ⅰ급",
+       "Ⅱ급",
+       "Ⅲ급"
+      ]
+     },
+     "인가일": "2026년 3월 2일",
+     "해제일": "2026년 3월 3일",
+     "해제사유": "전역"
+    }
+   }
+  ],
+  "json_descriptions": {
+   "clearance": {
+    "인가번호": "비밀취급인가 번호",
+    "소속": "소속 부대나 부서",
+    "인가 대상자": "비밀취급인가를 받은 사람",
+    "인가등급": "비밀취급인가 등급",
+    "인가일": "인가한 날짜",
+    "해제일": "인가를 해제한 날짜",
+    "해제사유": "인가를 해제한 사유"
+   }
+  },
+  "record_metadata": {
+   "clearance": {
+    "mode": "natural",
+    "anchor": "인가번호"
+   }
+  }
+ },
+ "grade_gold_mentions": [
+  {
+   "start": 8,
+   "end": 9,
+   "tokens": [
+    "Ⅱ급"
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "condition": "zero_shot",
+   "variant": "roman",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "Ⅰ급",
+     "Ⅱ급",
+     "Ⅲ급"
+    ],
+    "prefix_indices": [
+     [
+      "Ⅰ급",
+      4
+     ],
+     [
+      "Ⅱ급",
+      6
+     ],
+     [
+      "Ⅲ급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "Ⅰ급": 0.9691458940505981,
+     "Ⅱ급": 0.9522227048873901,
+     "Ⅲ급": 0.9606208205223083
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "Ⅰ급",
+     "confidence": 0.9691458940505981
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.8967164158821106
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.7219456434249878
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9353228807449341
+       }
+      ],
+      "인가등급": {
+       "text": "Ⅰ급",
+       "confidence": 0.9691458940505981
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.998085618019104
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9971416592597961
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9880679249763489
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.6551989912986755
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "roman",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "Ⅰ급",
+     "Ⅱ급",
+     "Ⅲ급"
+    ],
+    "prefix_indices": [
+     [
+      "Ⅰ급",
+      4
+     ],
+     [
+      "Ⅱ급",
+      6
+     ],
+     [
+      "Ⅲ급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "Ⅰ급": 0.9691458940505981,
+     "Ⅱ급": 0.9522227048873901,
+     "Ⅲ급": 0.9606208205223083
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "Ⅰ급",
+     "confidence": 0.9691458940505981
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.8967164158821106
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.7219456434249878
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9353228807449341
+       }
+      ],
+      "인가등급": {
+       "text": "Ⅰ급",
+       "confidence": 0.9691458940505981
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.998085618019104
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9971416592597961
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9880679249763489
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.6551989912986755
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "roman",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "Ⅰ급",
+     "Ⅱ급",
+     "Ⅲ급"
+    ],
+    "prefix_indices": [
+     [
+      "Ⅰ급",
+      4
+     ],
+     [
+      "Ⅱ급",
+      6
+     ],
+     [
+      "Ⅲ급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "Ⅰ급": 0.9691458940505981,
+     "Ⅱ급": 0.9522227048873901,
+     "Ⅲ급": 0.9606208205223083
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "Ⅰ급",
+     "confidence": 0.9691458940505981
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.8967164158821106
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.7219456434249878
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9353228807449341
+       }
+      ],
+      "인가등급": {
+       "text": "Ⅰ급",
+       "confidence": 0.9691458940505981
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.998085618019104
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9971416592597961
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9880679249763489
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.6551989912986755
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "ascii",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "I급",
+     "II급",
+     "III급"
+    ],
+    "prefix_indices": [
+     [
+      "I급",
+      4
+     ],
+     [
+      "II급",
+      6
+     ],
+     [
+      "III급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "I급": 0.15938705205917358,
+     "II급": 0.9990941286087036,
+     "III급": 0.07966579496860504
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "II급",
+     "confidence": 0.9990941286087036
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.8960410356521606
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.7935541272163391
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9447261691093445
+       }
+      ],
+      "인가등급": {
+       "text": "II급",
+       "confidence": 0.9990941286087036
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9985002279281616
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9975236058235168
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9912607073783875
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.5990880131721497
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "ascii",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "I급",
+     "II급",
+     "III급"
+    ],
+    "prefix_indices": [
+     [
+      "I급",
+      4
+     ],
+     [
+      "II급",
+      6
+     ],
+     [
+      "III급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "I급": 0.15938705205917358,
+     "II급": 0.9990941286087036,
+     "III급": 0.07966579496860504
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "II급",
+     "confidence": 0.9990941286087036
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.8960410356521606
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.7935541272163391
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9447261691093445
+       }
+      ],
+      "인가등급": {
+       "text": "II급",
+       "confidence": 0.9990941286087036
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9985002279281616
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9975236058235168
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9912607073783875
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.5990880131721497
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "ascii",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "I급",
+     "II급",
+     "III급"
+    ],
+    "prefix_indices": [
+     [
+      "I급",
+      4
+     ],
+     [
+      "II급",
+      6
+     ],
+     [
+      "III급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "I급": 0.15938705205917358,
+     "II급": 0.9990941286087036,
+     "III급": 0.07966579496860504
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "II급",
+     "confidence": 0.9990941286087036
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.8960410356521606
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.7935541272163391
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9447261691093445
+       }
+      ],
+      "인가등급": {
+       "text": "II급",
+       "confidence": 0.9990941286087036
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9985002279281616
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9975236058235168
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9912607073783875
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.5990880131721497
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "arabic",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "1급",
+     "2급",
+     "3급"
+    ],
+    "prefix_indices": [
+     [
+      "1급",
+      4
+     ],
+     [
+      "2급",
+      6
+     ],
+     [
+      "3급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "1급": 0.098390132188797,
+     "2급": 0.9995904564857483,
+     "3급": 0.06657269597053528
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "2급",
+     "confidence": 0.9995904564857483
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9133321642875671
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.8273090124130249
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9433913826942444
+       }
+      ],
+      "인가등급": {
+       "text": "2급",
+       "confidence": 0.9995904564857483
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9979032278060913
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9969701766967773
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9899398684501648
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.5552931427955627
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "arabic",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "1급",
+     "2급",
+     "3급"
+    ],
+    "prefix_indices": [
+     [
+      "1급",
+      4
+     ],
+     [
+      "2급",
+      6
+     ],
+     [
+      "3급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "1급": 0.098390132188797,
+     "2급": 0.9995904564857483,
+     "3급": 0.06657269597053528
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "2급",
+     "confidence": 0.9995904564857483
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9133321642875671
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.8273090124130249
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9433913826942444
+       }
+      ],
+      "인가등급": {
+       "text": "2급",
+       "confidence": 0.9995904564857483
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9979032278060913
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9969701766967773
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9899398684501648
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.5552931427955627
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "arabic",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "1급",
+     "2급",
+     "3급"
+    ],
+    "prefix_indices": [
+     [
+      "1급",
+      4
+     ],
+     [
+      "2급",
+      6
+     ],
+     [
+      "3급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "1급": 0.098390132188797,
+     "2급": 0.9995904564857483,
+     "3급": 0.06657269597053528
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "2급",
+     "confidence": 0.9995904564857483
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9133321642875671
+      },
+      "인가 대상자": [
+       {
+        "text": "비밀취급 인가대장",
+        "confidence": 0.8273090124130249
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9433913826942444
+       }
+      ],
+      "인가등급": {
+       "text": "2급",
+       "confidence": 0.9995904564857483
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9979032278060913
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9969701766967773
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9899398684501648
+      },
+      "비고": {
+       "text": "---",
+       "confidence": 0.5552931427955627
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "control",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 2,
+    "choices": [
+     "비밀용",
+     "일반용"
+    ],
+    "prefix_indices": [
+     [
+      "비밀용",
+      4
+     ],
+     [
+      "일반용",
+      6
+     ]
+    ],
+    "probabilities": {
+     "비밀용": 0.03771062195301056,
+     "일반용": 0.9998767375946045
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "일반용",
+     "confidence": 0.9998767375946045
+    }
+   },
+   "raw_output": {
+    "medium_entry": [
+     {
+      "등록번호": [
+       {
+        "text": "제6191방공대대 작전과",
+        "confidence": 0.5309290885925293
+       }
+      ],
+      "매체형태": {
+       "text": "외장하드",
+       "confidence": 0.9846934080123901
+      },
+      "등급": {
+       "text": "일반용",
+       "confidence": 0.9998767375946045
+      },
+      "수령일자": {
+       "text": "2026-09-20",
+       "confidence": 0.9932916164398193
+      },
+      "수령 확인관": [],
+      "반납일자": null,
+      "반납 확인관": [],
+      "불용처리 방법": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.8419381976127625
+      },
+      "관리책임자": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9991317391395569
+       }
+      ],
+      "비고": {
+       "text": "SM-874",
+       "confidence": 0.9813273549079895
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "control",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 2,
+    "choices": [
+     "비밀용",
+     "일반용"
+    ],
+    "prefix_indices": [
+     [
+      "비밀용",
+      4
+     ],
+     [
+      "일반용",
+      6
+     ]
+    ],
+    "probabilities": {
+     "비밀용": 0.03771062195301056,
+     "일반용": 0.9998767375946045
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "일반용",
+     "confidence": 0.9998767375946045
+    }
+   },
+   "raw_output": {
+    "medium_entry": [
+     {
+      "등록번호": [
+       {
+        "text": "제6191방공대대 작전과",
+        "confidence": 0.5309290885925293
+       }
+      ],
+      "매체형태": {
+       "text": "외장하드",
+       "confidence": 0.9846934080123901
+      },
+      "등급": {
+       "text": "일반용",
+       "confidence": 0.9998767375946045
+      },
+      "수령일자": {
+       "text": "2026-09-20",
+       "confidence": 0.9932916164398193
+      },
+      "수령 확인관": [],
+      "반납일자": null,
+      "반납 확인관": [],
+      "불용처리 방법": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.8419381976127625
+      },
+      "관리책임자": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9991317391395569
+       }
+      ],
+      "비고": {
+       "text": "SM-874",
+       "confidence": 0.9813273549079895
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "zero_shot",
+   "variant": "control",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 2,
+    "choices": [
+     "비밀용",
+     "일반용"
+    ],
+    "prefix_indices": [
+     [
+      "비밀용",
+      4
+     ],
+     [
+      "일반용",
+      6
+     ]
+    ],
+    "probabilities": {
+     "비밀용": 0.03771062195301056,
+     "일반용": 0.9998767375946045
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "일반용",
+     "confidence": 0.9998767375946045
+    }
+   },
+   "raw_output": {
+    "medium_entry": [
+     {
+      "등록번호": [
+       {
+        "text": "제6191방공대대 작전과",
+        "confidence": 0.5309290885925293
+       }
+      ],
+      "매체형태": {
+       "text": "외장하드",
+       "confidence": 0.9846934080123901
+      },
+      "등급": {
+       "text": "일반용",
+       "confidence": 0.9998767375946045
+      },
+      "수령일자": {
+       "text": "2026-09-20",
+       "confidence": 0.9932916164398193
+      },
+      "수령 확인관": [],
+      "반납일자": null,
+      "반납 확인관": [],
+      "불용처리 방법": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.8419381976127625
+      },
+      "관리책임자": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9991317391395569
+       }
+      ],
+      "비고": {
+       "text": "SM-874",
+       "confidence": 0.9813273549079895
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "roman",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "Ⅰ급",
+     "Ⅱ급",
+     "Ⅲ급"
+    ],
+    "prefix_indices": [
+     [
+      "Ⅰ급",
+      4
+     ],
+     [
+      "Ⅱ급",
+      6
+     ],
+     [
+      "Ⅲ급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "Ⅰ급": 0.43902644515037537,
+     "Ⅱ급": 0.39104288816452026,
+     "Ⅲ급": 0.3764198422431946
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": null
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9989027976989746
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.9996188879013062
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9994515776634216
+       }
+      ],
+      "인가등급": null,
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9993516802787781
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9987051486968994
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9984726309776306
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9955000281333923
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "roman",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "Ⅰ급",
+     "Ⅱ급",
+     "Ⅲ급"
+    ],
+    "prefix_indices": [
+     [
+      "Ⅰ급",
+      4
+     ],
+     [
+      "Ⅱ급",
+      6
+     ],
+     [
+      "Ⅲ급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "Ⅰ급": 0.43902644515037537,
+     "Ⅱ급": 0.39104288816452026,
+     "Ⅲ급": 0.3764198422431946
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "Ⅰ급",
+     "confidence": 0.43902644515037537
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9989027976989746
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.9996188879013062
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9994515776634216
+       }
+      ],
+      "인가등급": {
+       "text": "Ⅰ급",
+       "confidence": 0.43902644515037537
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9993516802787781
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9987051486968994
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9984726309776306
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9955000281333923
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "roman",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "Ⅰ급",
+     "Ⅱ급",
+     "Ⅲ급"
+    ],
+    "prefix_indices": [
+     [
+      "Ⅰ급",
+      4
+     ],
+     [
+      "Ⅱ급",
+      6
+     ],
+     [
+      "Ⅲ급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "Ⅰ급": 0.43902644515037537,
+     "Ⅱ급": 0.39104288816452026,
+     "Ⅲ급": 0.3764198422431946
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "Ⅰ급",
+     "confidence": 0.43902644515037537
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9989027976989746
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.9996188879013062
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.9994515776634216
+       }
+      ],
+      "인가등급": {
+       "text": "Ⅰ급",
+       "confidence": 0.43902644515037537
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9993516802787781
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9987051486968994
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9984726309776306
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9955000281333923
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "ascii",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "I급",
+     "II급",
+     "III급"
+    ],
+    "prefix_indices": [
+     [
+      "I급",
+      4
+     ],
+     [
+      "II급",
+      6
+     ],
+     [
+      "III급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "I급": 0.008662233129143715,
+     "II급": 0.9989948868751526,
+     "III급": 0.0076199485920369625
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "II급",
+     "confidence": 0.9989948868751526
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9990309476852417
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.9996029734611511
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.999387264251709
+       }
+      ],
+      "인가등급": {
+       "text": "II급",
+       "confidence": 0.9989948868751526
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9994420409202576
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9986761212348938
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9981820583343506
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9946193695068359
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "ascii",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "I급",
+     "II급",
+     "III급"
+    ],
+    "prefix_indices": [
+     [
+      "I급",
+      4
+     ],
+     [
+      "II급",
+      6
+     ],
+     [
+      "III급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "I급": 0.008662233129143715,
+     "II급": 0.9989948868751526,
+     "III급": 0.0076199485920369625
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "II급",
+     "confidence": 0.9989948868751526
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9990309476852417
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.9996029734611511
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.999387264251709
+       }
+      ],
+      "인가등급": {
+       "text": "II급",
+       "confidence": 0.9989948868751526
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9994420409202576
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9986761212348938
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9981820583343506
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9946193695068359
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "ascii",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "I급",
+     "II급",
+     "III급"
+    ],
+    "prefix_indices": [
+     [
+      "I급",
+      4
+     ],
+     [
+      "II급",
+      6
+     ],
+     [
+      "III급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "I급": 0.008662233129143715,
+     "II급": 0.9989948868751526,
+     "III급": 0.0076199485920369625
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "II급",
+     "confidence": 0.9989948868751526
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9990309476852417
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.9996029734611511
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.999387264251709
+       }
+      ],
+      "인가등급": {
+       "text": "II급",
+       "confidence": 0.9989948868751526
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9994420409202576
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9986761212348938
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9981820583343506
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9946193695068359
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "arabic",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "1급",
+     "2급",
+     "3급"
+    ],
+    "prefix_indices": [
+     [
+      "1급",
+      4
+     ],
+     [
+      "2급",
+      6
+     ],
+     [
+      "3급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "1급": 0.004091754090040922,
+     "2급": 0.9996916055679321,
+     "3급": 0.003646416822448373
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "2급",
+     "confidence": 0.9996916055679321
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9990326166152954
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.999594509601593
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.999347984790802
+       }
+      ],
+      "인가등급": {
+       "text": "2급",
+       "confidence": 0.9996916055679321
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9994485974311829
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9986639022827148
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9983454942703247
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9953886270523071
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "arabic",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "1급",
+     "2급",
+     "3급"
+    ],
+    "prefix_indices": [
+     [
+      "1급",
+      4
+     ],
+     [
+      "2급",
+      6
+     ],
+     [
+      "3급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "1급": 0.004091754090040922,
+     "2급": 0.9996916055679321,
+     "3급": 0.003646416822448373
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "2급",
+     "confidence": 0.9996916055679321
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9990326166152954
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.999594509601593
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.999347984790802
+       }
+      ],
+      "인가등급": {
+       "text": "2급",
+       "confidence": 0.9996916055679321
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9994485974311829
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9986639022827148
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9983454942703247
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9953886270523071
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "arabic",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 3,
+    "choices": [
+     "1급",
+     "2급",
+     "3급"
+    ],
+    "prefix_indices": [
+     [
+      "1급",
+      4
+     ],
+     [
+      "2급",
+      6
+     ],
+     [
+      "3급",
+      8
+     ]
+    ],
+    "probabilities": {
+     "1급": 0.004091754090040922,
+     "2급": 0.9996916055679321,
+     "3급": 0.003646416822448373
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "2급",
+     "confidence": 0.9996916055679321
+    }
+   },
+   "raw_output": {
+    "clearance": [
+     {
+      "인가번호": {
+       "text": "제2025-948호",
+       "confidence": 0.9990326166152954
+      },
+      "인가 대상자": [
+       {
+        "text": "병장 조주원",
+        "confidence": 0.999594509601593
+       }
+      ],
+      "소속": [
+       {
+        "text": "제4429수송대대 본부",
+        "confidence": 0.999347984790802
+       }
+      ],
+      "인가등급": {
+       "text": "2급",
+       "confidence": 0.9996916055679321
+      },
+      "인가일": {
+       "text": "2026년 3월 2일",
+       "confidence": 0.9994485974311829
+      },
+      "해제일": {
+       "text": "2026년 3월 3일",
+       "confidence": 0.9986639022827148
+      },
+      "해제사유": {
+       "text": "전역",
+       "confidence": 0.9983454942703247
+      },
+      "비고": {
+       "text": "전역",
+       "confidence": 0.9953886270523071
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "control",
+   "configured_field_threshold": null,
+   "decode": {
+    "query_id": 2,
+    "choices": [
+     "비밀용",
+     "일반용"
+    ],
+    "prefix_indices": [
+     [
+      "비밀용",
+      4
+     ],
+     [
+      "일반용",
+      6
+     ]
+    ],
+    "probabilities": {
+     "비밀용": 0.0033258479088544846,
+     "일반용": 0.9999673366546631
+    },
+    "threshold": 0.5,
+    "preferred_choices": null,
+    "result": {
+     "text": "일반용",
+     "confidence": 0.9999673366546631
+    }
+   },
+   "raw_output": {
+    "medium_entry": [
+     {
+      "등록번호": [
+       {
+        "text": "SM-874",
+        "confidence": 0.9998039603233337
+       }
+      ],
+      "매체형태": {
+       "text": "외장하드",
+       "confidence": 0.9993155002593994
+      },
+      "등급": {
+       "text": "일반용",
+       "confidence": 0.9999673366546631
+      },
+      "수령일자": {
+       "text": "2026-09-20",
+       "confidence": 0.9989858269691467
+      },
+      "수령 확인관": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9996829032897949
+       }
+      ],
+      "반납일자": {
+       "text": "2026-09-20",
+       "confidence": 0.7023970484733582
+      },
+      "반납 확인관": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9993822574615479
+       }
+      ],
+      "불용처리 방법": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.9985236525535583
+      },
+      "관리책임자": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9997201561927795
+       }
+      ],
+      "비고": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.9765743613243103
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "control",
+   "configured_field_threshold": 0.1,
+   "decode": {
+    "query_id": 2,
+    "choices": [
+     "비밀용",
+     "일반용"
+    ],
+    "prefix_indices": [
+     [
+      "비밀용",
+      4
+     ],
+     [
+      "일반용",
+      6
+     ]
+    ],
+    "probabilities": {
+     "비밀용": 0.0033258479088544846,
+     "일반용": 0.9999673366546631
+    },
+    "threshold": 0.1,
+    "preferred_choices": null,
+    "result": {
+     "text": "일반용",
+     "confidence": 0.9999673366546631
+    }
+   },
+   "raw_output": {
+    "medium_entry": [
+     {
+      "등록번호": [
+       {
+        "text": "SM-874",
+        "confidence": 0.9998039603233337
+       }
+      ],
+      "매체형태": {
+       "text": "외장하드",
+       "confidence": 0.9993155002593994
+      },
+      "등급": {
+       "text": "일반용",
+       "confidence": 0.9999673366546631
+      },
+      "수령일자": {
+       "text": "2026-09-20",
+       "confidence": 0.9989858269691467
+      },
+      "수령 확인관": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9996829032897949
+       }
+      ],
+      "반납일자": {
+       "text": "2026-09-20",
+       "confidence": 0.7023970484733582
+      },
+      "반납 확인관": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9993822574615479
+       }
+      ],
+      "불용처리 방법": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.9985236525535583
+      },
+      "관리책임자": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9997201561927795
+       }
+      ],
+      "비고": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.9765743613243103
+      }
+     }
+    ]
+   }
+  },
+  {
+   "condition": "adapter",
+   "variant": "control",
+   "configured_field_threshold": 0.0,
+   "decode": {
+    "query_id": 2,
+    "choices": [
+     "비밀용",
+     "일반용"
+    ],
+    "prefix_indices": [
+     [
+      "비밀용",
+      4
+     ],
+     [
+      "일반용",
+      6
+     ]
+    ],
+    "probabilities": {
+     "비밀용": 0.0033258479088544846,
+     "일반용": 0.9999673366546631
+    },
+    "threshold": 0.0,
+    "preferred_choices": null,
+    "result": {
+     "text": "일반용",
+     "confidence": 0.9999673366546631
+    }
+   },
+   "raw_output": {
+    "medium_entry": [
+     {
+      "등록번호": [
+       {
+        "text": "SM-874",
+        "confidence": 0.9998039603233337
+       }
+      ],
+      "매체형태": {
+       "text": "외장하드",
+       "confidence": 0.9993155002593994
+      },
+      "등급": {
+       "text": "일반용",
+       "confidence": 0.9999673366546631
+      },
+      "수령일자": {
+       "text": "2026-09-20",
+       "confidence": 0.9989858269691467
+      },
+      "수령 확인관": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9996829032897949
+       }
+      ],
+      "반납일자": {
+       "text": "2026-09-20",
+       "confidence": 0.7023970484733582
+      },
+      "반납 확인관": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9993822574615479
+       }
+      ],
+      "불용처리 방법": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.9985236525535583
+      },
+      "관리책임자": [
+       {
+        "text": "정시후 하사",
+        "confidence": 0.9997201561927795
+       }
+      ],
+      "비고": {
+       "text": "완전 삭제 후 파쇄",
+       "confidence": 0.9765743613243103
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "normalized_grade_evaluation": {
+  "count": 173,
+  "correct": 173,
+  "missing": 0,
+  "items": [
+   {
+    "doc_id": "eval-046-L1",
+    "row": 0,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 1,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 2,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 3,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 4,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 5,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 6,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 7,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-046-L1",
+    "row": 8,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 0,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 1,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 2,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 3,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 4,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 5,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 6,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 7,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-046-L2",
+    "row": 8,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 0,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 1,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 2,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 3,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 4,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 5,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 6,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 7,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L1",
+    "row": 8,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 0,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 1,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 2,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 3,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 4,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 5,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-047-L2",
+    "row": 6,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 0,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 1,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 2,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 3,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 4,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 5,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-047-L3",
+    "row": 6,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 0,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 1,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 2,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 3,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 4,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 5,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-049-L3",
+    "row": 6,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 0,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 1,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 2,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 3,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 4,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 5,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L1",
+    "row": 6,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 0,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 1,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 2,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 3,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 4,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 5,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 6,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 7,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L2",
+    "row": 8,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 0,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 1,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 2,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 3,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 4,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 5,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 6,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 7,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-050-L3",
+    "row": 8,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 0,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 1,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 2,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 3,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 4,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 5,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 6,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L1",
+    "row": 7,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 0,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 1,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 2,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 3,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 4,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 5,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 6,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-052-L2",
+    "row": 7,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 0,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 1,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 2,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 3,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 4,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 5,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 6,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L1",
+    "row": 7,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L2",
+    "row": 0,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-053-L2",
+    "row": 1,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L2",
+    "row": 2,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L2",
+    "row": 3,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L2",
+    "row": 4,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L2",
+    "row": 5,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L3",
+    "row": 0,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L3",
+    "row": 1,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L3",
+    "row": 2,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-053-L3",
+    "row": 3,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L3",
+    "row": 4,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-053-L3",
+    "row": 5,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-056-L1",
+    "row": 0,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-056-L1",
+    "row": 1,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-056-L1",
+    "row": 2,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-056-L1",
+    "row": 3,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L1",
+    "row": 4,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-056-L1",
+    "row": 5,
+    "record": "document_entry",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L2",
+    "row": 0,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-056-L2",
+    "row": 1,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-056-L2",
+    "row": 2,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-056-L2",
+    "row": 3,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L2",
+    "row": 4,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-056-L2",
+    "row": 5,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 0,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 1,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 2,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 3,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 4,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 5,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 6,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-056-L3",
+    "row": 7,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 0,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 1,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 2,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 3,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 4,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 5,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-057-L3",
+    "row": 6,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 0,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 1,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 2,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 3,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 4,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 5,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 6,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 7,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L1",
+    "row": 8,
+    "record": "custodian",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-058-L2",
+    "row": 0,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-058-L2",
+    "row": 1,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-058-L2",
+    "row": 2,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L2",
+    "row": 3,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-058-L2",
+    "row": 4,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-058-L2",
+    "row": 5,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 0,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 1,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 2,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 3,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 4,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 5,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 6,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L1",
+    "row": 7,
+    "record": "clearance",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 0,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 1,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 2,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 3,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 4,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 5,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L2",
+    "row": 6,
+    "record": "reading",
+    "field": "인가등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 0,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 1,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 2,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 3,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "II급",
+    "prediction": "II급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 4,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 5,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "I급",
+    "prediction": "I급"
+   },
+   {
+    "doc_id": "eval-059-L3",
+    "row": 6,
+    "record": "loan",
+    "field": "비밀등급",
+    "gold": "III급",
+    "prediction": "III급"
+   }
+  ]
+ },
+ "original_grade_evaluation": {
+  "count": 173,
+  "correct": 0,
+  "missing": 173
+ },
+ "elapsed_seconds": 23.509352031862363,
+ "limitations": [
+  "Post-hoc evaluation on the same eval examples; not independent validation",
+  "Normalization changes text and schema together; stage-specific effects are not separated",
+  "Roman-to-ASCII changes string length; entity offsets require mapping before production use",
+  "No training or adapter modifications; original experiment scores remain unchanged"
+ ]
+}
