@@ -1,0 +1,34 @@
+{
+  "arm": "llm",
+  "python": "3.14.4 (main, Apr 14 2026, 14:25:48) [Clang 22.1.3 ]",
+  "codeSha256": "046a37b9e0f1dbfd9bcdd858853373146ba4cd514a9757466d83f97fa8c0649d",
+  "datasetSha256": "44a654384c644cae6753f370a580f8e80a8ca1098388dd401742f7b78c7ec5af",
+  "threads": 4,
+  "device": "external GPU service",
+  "threshold": null,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "gliner2": "2.1.0",
+    "gliner": "0.2.30",
+    "glirel": "1.2.1"
+  },
+  "startedAt": 1796874999.942355,
+  "models": {
+    "qwen3-30b-a3b": "existing local vLLM service; exact weight revision not exposed"
+  },
+  "promptSha256": "191ffa4e5f2b6a3c6fd0ca4a503a9494f52a981df59f96bc5ee7679184b5f026",
+  "temperature": 0,
+  "loadSeconds": 4.806392826139927e-05,
+  "status": "complete",
+  "finishedAt": 1796875115.6122603,
+  "mountedModel": {
+    "path": "/home/jeek_lee/models/Qwen3-30B-A3B-Instruct-2507",
+    "name": "Qwen3-30B-A3B-Instruct-2507",
+    "downloadMetadataRevisions": [
+      "0d7cf23991f47feeb3a57ecb4c9cee8ea4a17bfe"
+    ],
+    "configSha256": "a1ee086a68d0cbfc87316da00ba4b8507bd1292978108e2496201a30a450f438",
+    "note": "Mount and local download metadata inspected after inference; weights were not rehashed."
+  }
+}

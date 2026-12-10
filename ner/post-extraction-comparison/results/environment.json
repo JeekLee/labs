@@ -1,0 +1,31 @@
+{
+  "platform": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+  "machine": "aarch64",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "gliner": "0.2.30",
+    "glirel": "1.2.1",
+    "gliner2": "2.1.0",
+    "kiwipiepy": "0.24.1",
+    "huggingface-hub": "2.4.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "loguru": "0.8.0",
+    "seqeval": "1.2.2",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0"
+  },
+  "note": "Captured after pipeline dependency installation. JointIE/LLM started before added scikit-learn/numpy dependencies. Per-arm core package versions are in arm meta; full initial environment was not frozen.",
+  "labsHead": "4f4e9579d0eca2cc8ee0830f7ab23d3ee02203af",
+  "sharedSplitterSourceSha256": "4ed8b678bd643df7653388c85747b37473883b053a5f3aefb5422c478e9711b1",
+  "backboneTokenizerCaches": {
+    "microsoft/mdeberta-v3-base": [
+      "a0484667b22365f84929a935b5e50a51f71f159d"
+    ],
+    "microsoft/deberta-v3-large": [
+      "64a8c8eab3e352a784c658aef62be1662607476f"
+    ]
+  }
+}

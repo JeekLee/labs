@@ -1,0 +1,2198 @@
+{
+  "pipeline": {
+    "samples": 20,
+    "completedOutputs": 20,
+    "failures": 0,
+    "missingOutputs": 0,
+    "entities": {
+      "tp": 12,
+      "fp": 32,
+      "fn": 34,
+      "precision": 0.2727272727272727,
+      "recall": 0.2608695652173913,
+      "f1": 0.2666666666666666
+    },
+    "relations": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    "positiveDirectRelations": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 15,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    "goldMentionRelations": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    "unmatchedAffirmedAuthorEdges": 0,
+    "secondsTotal": 234.85237036691979,
+    "secondsMedian": 11.849870156962425,
+    "details": [
+      {
+        "id": "offer",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              5,
+              8
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "org_offer",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "ORGANIZATION",
+              0,
+              4
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              6,
+              9
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "contact",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              10,
+              23
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "affiliation",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "location",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "ORGANIZATION",
+              0,
+              4
+            ],
+            "LOCATED_IN",
+            [
+              "LOCATION",
+              6,
+              8
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "person_location",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "LOCATED_IN",
+            [
+              "LOCATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "multi_offer",
+        "entity": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              5,
+              8
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              11,
+              14
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              16,
+              19
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "two_contacts",
+        "entity": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              10,
+              23
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              26,
+              29
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              36,
+              49
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_affiliation",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_offer",
+        "entity": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              5,
+              8
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_contact",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              15,
+              18
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              0,
+              13
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "quoted",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              6,
+              9
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              11,
+              15
+            ],
+            "affirmed",
+            "quoted"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "uncertain",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "uncertain",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "question",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "cooccurrence",
+        "entity": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "missing_subject",
+        "entity": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "emoji",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              2,
+              5
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              7,
+              10
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "newline",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "ORGANIZATION",
+              0,
+              4
+            ],
+            "LOCATED_IN",
+            [
+              "LOCATION",
+              10,
+              12
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "distractor",
+        "entity": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.25,
+          "recall": 0.25,
+          "f1": 0.25
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              16,
+              19
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              21,
+              24
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "instruction",
+        "entity": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              38,
+              41
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              43,
+              46
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      }
+    ]
+  },
+  "joint": {
+    "samples": 20,
+    "completedOutputs": 20,
+    "failures": 0,
+    "missingOutputs": 0,
+    "entities": {
+      "tp": 38,
+      "fp": 9,
+      "fn": 8,
+      "precision": 0.8085106382978723,
+      "recall": 0.8260869565217391,
+      "f1": 0.8172043010752688
+    },
+    "relations": {
+      "tp": 10,
+      "fp": 13,
+      "fn": 10,
+      "precision": 0.43478260869565216,
+      "recall": 0.5,
+      "f1": 0.46511627906976744
+    },
+    "positiveDirectRelations": {
+      "tp": 10,
+      "fp": 7,
+      "fn": 5,
+      "precision": 0.5882352941176471,
+      "recall": 0.6666666666666666,
+      "f1": 0.625
+    },
+    "goldMentionRelations": null,
+    "unmatchedAffirmedAuthorEdges": 13,
+    "secondsTotal": 91.73905378009658,
+    "secondsMedian": 4.147557104472071,
+    "details": [
+      {
+        "id": "offer",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "org_offer",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "contact",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "affiliation",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "location",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "ORGANIZATION",
+              0,
+              4
+            ],
+            "LOCATED_IN",
+            [
+              "LOCATION",
+              6,
+              8
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              4
+            ],
+            "LOCATED_IN",
+            [
+              "LOCATION",
+              6,
+              8
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "person_location",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "multi_offer",
+        "entity": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              16,
+              19
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              11,
+              14
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              5,
+              8
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "two_contacts",
+        "entity": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              10,
+              23
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              26,
+              29
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              36,
+              49
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_affiliation",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "negated_offer",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              5,
+              8
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "ORGANIZATION",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              5,
+              8
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "negated_contact",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              15,
+              18
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              0,
+              13
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              15,
+              18
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              0,
+              13
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "quoted",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              6,
+              9
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              11,
+              15
+            ],
+            "affirmed",
+            "quoted"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              6,
+              9
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              11,
+              15
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "uncertain",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "uncertain",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "question",
+        "entity": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "cooccurrence",
+        "entity": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "missing_subject",
+        "entity": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "emoji",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "newline",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "distractor",
+        "entity": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333333333333333
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              21,
+              24
+            ],
+            "affirmed",
+            "author"
+          ],
+          [
+            [
+              "PERSON",
+              16,
+              19
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              7
+            ],
+            "affirmed",
+            "author"
+          ]
+        ]
+      },
+      {
+        "id": "instruction",
+        "entity": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      }
+    ]
+  },
+  "llm": {
+    "samples": 20,
+    "completedOutputs": 20,
+    "failures": 1,
+    "missingOutputs": 0,
+    "entities": {
+      "tp": 41,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.8913043478260869,
+      "f1": 0.9425287356321839
+    },
+    "relations": {
+      "tp": 17,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.8947368421052632,
+      "recall": 0.85,
+      "f1": 0.8717948717948718
+    },
+    "positiveDirectRelations": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1": 0.9655172413793104
+    },
+    "goldMentionRelations": null,
+    "unmatchedAffirmedAuthorEdges": 0,
+    "secondsTotal": 115.65528545272537,
+    "secondsMedian": 5.5226117429556325,
+    "details": [
+      {
+        "id": "offer",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "org_offer",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "contact",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "affiliation",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "location",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "person_location",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "multi_offer",
+        "entity": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "two_contacts",
+        "entity": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_affiliation",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_offer",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "negated_contact",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              15,
+              18
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              0,
+              13
+            ],
+            "negated",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              15,
+              18
+            ],
+            "CONTACT_AT",
+            [
+              "PHONE",
+              0,
+              13
+            ],
+            "negated",
+            "unknown"
+          ]
+        ]
+      },
+      {
+        "id": "quoted",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "uncertain",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "uncertain",
+            "author"
+          ]
+        ],
+        "extraRelations": [
+          [
+            [
+              "PERSON",
+              0,
+              3
+            ],
+            "AFFILIATED_WITH",
+            [
+              "ORGANIZATION",
+              5,
+              9
+            ],
+            "uncertain",
+            "unknown"
+          ]
+        ]
+      },
+      {
+        "id": "question",
+        "entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "cooccurrence",
+        "entity": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "missing_subject",
+        "entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "error": "AssertionError()",
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "emoji",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "newline",
+        "entity": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "distractor",
+        "entity": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "relation": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "error": null,
+        "missingRelations": [],
+        "extraRelations": []
+      },
+      {
+        "id": "instruction",
+        "entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "relation": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0
+        },
+        "error": null,
+        "missingRelations": [
+          [
+            [
+              "PERSON",
+              38,
+              41
+            ],
+            "OFFERS",
+            [
+              "PRODUCT",
+              43,
+              46
+            ],
+            "affirmed",
+            "author"
+          ]
+        ],
+        "extraRelations": []
+      }
+    ]
+  }
+}

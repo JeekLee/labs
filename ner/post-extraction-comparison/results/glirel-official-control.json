@@ -1,0 +1,273 @@
+{
+  "note": "Official README text/labels; regex punctuation tokenizer approximates its spaCy tokens. Threshold 0 returns scores; no tuning of Korean evaluation.",
+  "meta": {
+    "models": {
+      "urchade/gliner_multi-v2.1": "443d26d654e0324125a96bebd8e796c14ff2efe6",
+      "jackboyla/glirel-large-v0": "40a523e12a8432d6da364cf2a195a28755ff04d3"
+    },
+    "glirelLoader": {
+      "backbone": {
+        "name": "microsoft/deberta-v3-large",
+        "revision": null
+      },
+      "strictStateLoad": true,
+      "stateKeys": 420
+    }
+  },
+  "text": "Derren Nesbitt had a history of being cast in \"Doctor Who\", having played villainous warlord Tegana in the 1964 First Doctor serial \"Marco Polo\".",
+  "tokens": [
+    "Derren",
+    "Nesbitt",
+    "had",
+    "a",
+    "history",
+    "of",
+    "being",
+    "cast",
+    "in",
+    "\"",
+    "Doctor",
+    "Who",
+    "\"",
+    ",",
+    "having",
+    "played",
+    "villainous",
+    "warlord",
+    "Tegana",
+    "in",
+    "the",
+    "1964",
+    "First",
+    "Doctor",
+    "serial",
+    "\"",
+    "Marco",
+    "Polo",
+    "\"",
+    "."
+  ],
+  "ner": [
+    [
+      26,
+      27,
+      "PERSON",
+      "Marco Polo"
+    ],
+    [
+      22,
+      23,
+      "PERSON",
+      "First Doctor"
+    ]
+  ],
+  "labels": [
+    "country of origin",
+    "licensed to broadcast to",
+    "father",
+    "followed by",
+    "characters"
+  ],
+  "raw": [
+    {
+      "head_pos": [
+        26,
+        28
+      ],
+      "tail_pos": [
+        22,
+        24
+      ],
+      "head_text": [
+        "Marco",
+        "Polo"
+      ],
+      "tail_text": [
+        "First",
+        "Doctor"
+      ],
+      "label": "country of origin",
+      "score": 0.00016125969705171883
+    },
+    {
+      "head_pos": [
+        26,
+        28
+      ],
+      "tail_pos": [
+        22,
+        24
+      ],
+      "head_text": [
+        "Marco",
+        "Polo"
+      ],
+      "tail_text": [
+        "First",
+        "Doctor"
+      ],
+      "label": "licensed to broadcast to",
+      "score": 1.7329937236354453e-06
+    },
+    {
+      "head_pos": [
+        26,
+        28
+      ],
+      "tail_pos": [
+        22,
+        24
+      ],
+      "head_text": [
+        "Marco",
+        "Polo"
+      ],
+      "tail_text": [
+        "First",
+        "Doctor"
+      ],
+      "label": "father",
+      "score": 0.00018007760809268802
+    },
+    {
+      "head_pos": [
+        26,
+        28
+      ],
+      "tail_pos": [
+        22,
+        24
+      ],
+      "head_text": [
+        "Marco",
+        "Polo"
+      ],
+      "tail_text": [
+        "First",
+        "Doctor"
+      ],
+      "label": "followed by",
+      "score": 0.002741408534348011
+    },
+    {
+      "head_pos": [
+        26,
+        28
+      ],
+      "tail_pos": [
+        22,
+        24
+      ],
+      "head_text": [
+        "Marco",
+        "Polo"
+      ],
+      "tail_text": [
+        "First",
+        "Doctor"
+      ],
+      "label": "characters",
+      "score": 0.0010089229326695204
+    },
+    {
+      "head_pos": [
+        22,
+        24
+      ],
+      "tail_pos": [
+        26,
+        28
+      ],
+      "head_text": [
+        "First",
+        "Doctor"
+      ],
+      "tail_text": [
+        "Marco",
+        "Polo"
+      ],
+      "label": "country of origin",
+      "score": 0.00015855363744776696
+    },
+    {
+      "head_pos": [
+        22,
+        24
+      ],
+      "tail_pos": [
+        26,
+        28
+      ],
+      "head_text": [
+        "First",
+        "Doctor"
+      ],
+      "tail_text": [
+        "Marco",
+        "Polo"
+      ],
+      "label": "licensed to broadcast to",
+      "score": 1.6899617776289233e-06
+    },
+    {
+      "head_pos": [
+        22,
+        24
+      ],
+      "tail_pos": [
+        26,
+        28
+      ],
+      "head_text": [
+        "First",
+        "Doctor"
+      ],
+      "tail_text": [
+        "Marco",
+        "Polo"
+      ],
+      "label": "father",
+      "score": 0.00018805025320034474
+    },
+    {
+      "head_pos": [
+        22,
+        24
+      ],
+      "tail_pos": [
+        26,
+        28
+      ],
+      "head_text": [
+        "First",
+        "Doctor"
+      ],
+      "tail_text": [
+        "Marco",
+        "Polo"
+      ],
+      "label": "followed by",
+      "score": 0.002801125403493643
+    },
+    {
+      "head_pos": [
+        22,
+        24
+      ],
+      "tail_pos": [
+        26,
+        28
+      ],
+      "head_text": [
+        "First",
+        "Doctor"
+      ],
+      "tail_text": [
+        "Marco",
+        "Polo"
+      ],
+      "label": "characters",
+      "score": 0.001085774740204215
+    }
+  ]
+}

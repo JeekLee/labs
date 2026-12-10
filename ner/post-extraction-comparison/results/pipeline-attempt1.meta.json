@@ -1,0 +1,20 @@
+{
+  "arm": "pipeline",
+  "python": "3.14.4 (main, Apr 14 2026, 14:25:48) [Clang 22.1.3 ]",
+  "codeSha256": "046a37b9e0f1dbfd9bcdd858853373146ba4cd514a9757466d83f97fa8c0649d",
+  "datasetSha256": "44a654384c644cae6753f370a580f8e80a8ca1098388dd401742f7b78c7ec5af",
+  "threads": 4,
+  "device": "cpu",
+  "threshold": 0.5,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "gliner2": "2.1.0",
+    "gliner": "0.2.30",
+    "glirel": "1.2.1"
+  },
+  "startedAt": 1796875046.3024142,
+  "status": "failed",
+  "error": "Traceback (most recent call last):\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/run.py\", line 170, in main\n    start=time.perf_counter();predict={'pipeline':load_pipeline,'joint':load_joint,'llm':load_llm}[args.arm](meta)\n                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/run.py\", line 81, in load_pipeline\n    from glirel import GLiREL\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/.venv/lib/python3.14/site-packages/glirel/__init__.py\", line 3, in <module>\n    from .model import GLiREL\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/.venv/lib/python3.14/site-packages/glirel/model.py\", line 16, in <module>\n    from glirel.modules.evaluator import greedy_search, RelEvaluator\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/.venv/lib/python3.14/site-packages/glirel/modules/evaluator.py\", line 7, in <module>\n    from seqeval.metrics.v1 import _prf_divide\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/.venv/lib/python3.14/site-packages/seqeval/metrics/__init__.py\", line 1, in <module>\n    from seqeval.metrics.sequence_labeling import (accuracy_score,\n    ...<2 lines>...\n                                                   precision_score, recall_score)\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/.venv/lib/python3.14/site-packages/seqeval/metrics/sequence_labeling.py\", line 14, in <module>\n    from seqeval.metrics.v1 import SCORES, _precision_recall_fscore_support\n  File \"/home/jeek_lee/work/personal/labs/ner/post-extraction-comparison/.venv/lib/python3.14/site-packages/seqeval/metrics/v1.py\", line 5, in <module>\n    from sklearn.exceptions import UndefinedMetricWarning\nModuleNotFoundError: No module named 'sklearn'\n",
+  "finishedAt": 1796875059.9656708
+}

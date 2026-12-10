@@ -1,0 +1,24 @@
+{
+  "arm": "joint",
+  "python": "3.14.4 (main, Apr 14 2026, 14:25:48) [Clang 22.1.3 ]",
+  "codeSha256": "046a37b9e0f1dbfd9bcdd858853373146ba4cd514a9757466d83f97fa8c0649d",
+  "datasetSha256": "44a654384c644cae6753f370a580f8e80a8ca1098388dd401742f7b78c7ec5af",
+  "threads": 4,
+  "device": "cpu",
+  "threshold": 0.5,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "gliner2": "2.1.0",
+    "gliner": "0.2.30",
+    "glirel": "1.2.1"
+  },
+  "startedAt": 1796874992.6253848,
+  "models": {
+    "fastino/gliner2.5-multi-v1": "7b005274e82da37dcf1f5fd9d6a2ef413c6a004c"
+  },
+  "loadSeconds": 26.44025387405418,
+  "status": "complete",
+  "finishedAt": 1796875115.2293105,
+  "numpyVersionNote": "2.5.4 inherited before pipeline-specific dependency installation"
+}

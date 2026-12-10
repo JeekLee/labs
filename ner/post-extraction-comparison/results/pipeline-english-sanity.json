@@ -1,0 +1,145 @@
+{
+  "note": "Two English positive controls, not a benchmark; fixed threshold 0.5.",
+  "meta": {
+    "models": {
+      "urchade/gliner_multi-v2.1": "443d26d654e0324125a96bebd8e796c14ff2efe6",
+      "jackboyla/glirel-large-v0": "40a523e12a8432d6da364cf2a195a28755ff04d3"
+    },
+    "glirelLoader": {
+      "backbone": {
+        "name": "microsoft/deberta-v3-large",
+        "revision": null
+      },
+      "strictStateLoad": true,
+      "stateKeys": 420
+    }
+  },
+  "items": [
+    {
+      "text": "Alice sells a laptop.",
+      "referenceEntities": [
+        {
+          "type": "PERSON",
+          "start": 0,
+          "end": 5,
+          "text": "Alice"
+        },
+        {
+          "type": "PRODUCT",
+          "start": 14,
+          "end": 20,
+          "text": "laptop"
+        }
+      ],
+      "expectedPredicate": "OFFERS",
+      "prediction": {
+        "entities": [
+          {
+            "type": "PERSON",
+            "start": 0,
+            "end": 5,
+            "text": "Alice"
+          },
+          {
+            "type": "PRODUCT",
+            "start": 14,
+            "end": 20,
+            "text": "laptop"
+          }
+        ],
+        "relations": [],
+        "goldMentionRelations": []
+      },
+      "raw": {
+        "ner": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "Alice",
+            "label": "person",
+            "score": 0.9673948884010315
+          },
+          {
+            "start": 14,
+            "end": 20,
+            "text": "laptop",
+            "label": "product",
+            "score": 0.8006892204284668
+          }
+        ],
+        "re": {
+          "unaligned": [],
+          "relations": []
+        },
+        "goldMentionRe": {
+          "unaligned": [],
+          "relations": []
+        }
+      },
+      "seconds": 16.838954680017196
+    },
+    {
+      "text": "Alice is affiliated with Acme.",
+      "referenceEntities": [
+        {
+          "type": "PERSON",
+          "start": 0,
+          "end": 5,
+          "text": "Alice"
+        },
+        {
+          "type": "ORGANIZATION",
+          "start": 25,
+          "end": 29,
+          "text": "Acme"
+        }
+      ],
+      "expectedPredicate": "AFFILIATED_WITH",
+      "prediction": {
+        "entities": [
+          {
+            "type": "PERSON",
+            "start": 0,
+            "end": 5,
+            "text": "Alice"
+          },
+          {
+            "type": "ORGANIZATION",
+            "start": 25,
+            "end": 29,
+            "text": "Acme"
+          }
+        ],
+        "relations": [],
+        "goldMentionRelations": []
+      },
+      "raw": {
+        "ner": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "Alice",
+            "label": "person",
+            "score": 0.9767332673072815
+          },
+          {
+            "start": 25,
+            "end": 29,
+            "text": "Acme",
+            "label": "organization",
+            "score": 0.9477754831314087
+          }
+        ],
+        "re": {
+          "unaligned": [],
+          "relations": []
+        },
+        "goldMentionRe": {
+          "unaligned": [],
+          "relations": []
+        }
+      },
+      "seconds": 10.749623074079864
+    }
+  ]
+}

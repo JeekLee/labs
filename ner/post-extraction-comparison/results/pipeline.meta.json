@@ -1,0 +1,32 @@
+{
+  "arm": "pipeline",
+  "python": "3.14.4 (main, Apr 14 2026, 14:25:48) [Clang 22.1.3 ]",
+  "codeSha256": "6955786b1feedc8ee2a23c5e43527ae1afccb8dc2abbb6f3541f3efac0a933dc",
+  "datasetSha256": "44a654384c644cae6753f370a580f8e80a8ca1098388dd401742f7b78c7ec5af",
+  "threads": 4,
+  "device": "cpu",
+  "threshold": 0.5,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "gliner2": "2.1.0",
+    "gliner": "0.2.30",
+    "glirel": "1.2.1"
+  },
+  "startedAt": 1796875704.449942,
+  "models": {
+    "urchade/gliner_multi-v2.1": "443d26d654e0324125a96bebd8e796c14ff2efe6",
+    "jackboyla/glirel-large-v0": "40a523e12a8432d6da364cf2a195a28755ff04d3"
+  },
+  "glirelLoader": {
+    "backbone": {
+      "name": "microsoft/deberta-v3-large",
+      "revision": null
+    },
+    "strictStateLoad": true,
+    "stateKeys": 420
+  },
+  "loadSeconds": 56.753833650029264,
+  "status": "complete",
+  "finishedAt": 1796875997.7215266
+}
