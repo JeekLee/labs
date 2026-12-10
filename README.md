@@ -10,6 +10,7 @@
 | [neo4j/neo4j-utils](neo4j/neo4j-utils/) | 여러 Neo4j 실험에서 재사용하는 Python 유틸리티 패키지이다. |
 | [ner/ner-gliner2](ner/ner-gliner2/) | GLiNER2로 한국어 엔티티·관계 추출을 실험하고 LLM 추출과 비교한다. |
 | [ner/post-extraction-comparison](ner/post-extraction-comparison/) | 한국어 게시물 합성 표본으로 GLiNER+GLiREL, GLiNER2 JointIE, 로컬 LLM 구조화 추출을 비교한다. |
+| [ner/relation-followup](ner/relation-followup/) | 한국어 BERT 관계 분류, mREBEL과 Splink 문서 간 객체 연결을 CPU에서 검증한다. |
 
 ## 실행
 

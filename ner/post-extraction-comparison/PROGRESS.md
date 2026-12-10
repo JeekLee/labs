@@ -51,3 +51,13 @@
 - 정확한 라이브러리/토크나이저 조합의 공식 예제 재현이 GLiREL 후속 실험의 선행 조건이다.
   본 한국어 표본으로 임계값을 조정하여 비교 결과를 덮어쓰지 않는다.
 - 최종 결과와 해석, 구현 인계 문서, 환경/원시 출력/실패 실행 기록을 모두 이 디렉터리에 보존했다.
+
+## 후속 조사: 대형 LLM 상시 운영 없는 경로
+
+- PURE식 객체 쌍 분류, 한국어 KLUE RE, 문서 수준 ATLOP/DREEAM, mREBEL을 조사했다.
+- 문서 간 entity resolution과 cross-document relation reasoning을 구분하고, 운영 레퍼런스로
+  OpenSanctions/nomenklatura와 Splink, 연구 레퍼런스로 CodRED를 확인했다.
+- mREBEL 카드에 ko가 명시됨을 확인하고 파라미터/언어/revision metadata를 research/에 보존했다.
+- 이번 후속 조사는 모델 실행이나 성능 검증을 포함하지 않는다. CPU 지연과 전체 메모리는 미측정이다.
+- 이전 smoke만으로 전용 모델 전반을 배제하지 않고, 한국어 지도학습 관계 분류기와 문서 간 객체 연결을
+  다음 독립 실험으로 제안한다. 상세 출처/한계/평가 계획은 research/2026-12-10-relation-extraction-methods.md에 있다.

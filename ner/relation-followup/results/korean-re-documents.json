@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "script": "run_korean_re.py",
+    "codeSha256": "89638a0659a090d1e2765a5d54723534bce21cb433f05621fde001ad56d0829f",
+    "platform": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.4.0",
+      "splink": "5.0.0",
+      "duckdb": "2.0.1",
+      "psutil": "7.2.2",
+      "pyarrow": "26.0.1"
+    },
+    "startedAt": 1796878563.1348124,
+    "device": "cpu",
+    "threads": 4,
+    "model": "ainize/klue-bert-base-re",
+    "revision": "2f2020505553ad3d31c3e3131bc2d517692e03c0",
+    "precision": "FP32",
+    "batchSize": 1,
+    "maximumTokens": 128,
+    "padding": "longest",
+    "benchmarkSha256": "d150873430e592a5c569d35b20d88fbbbfba751dae0ffa4d8cbfb6b7321dea14",
+    "probeSha256": "24a86e7092d595c25707e8780f476be309d35f87cb710e5e77d499b296ea5005",
+    "loadSeconds": 2.649241078994237,
+    "parameterCount": 110643486,
+    "cardExample": {
+      "prediction": "per:place_of_birth",
+      "confidence": 0.9562574625015259,
+      "top3": [
+        {
+          "label": "per:place_of_birth",
+          "score": 0.9562574625015259
+        },
+        {
+          "label": "per:origin",
+          "score": 0.012547537684440613
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.010782985016703606
+        }
+      ],
+      "truncated": false
+    },
+    "documentProbeSourceSha256": "93dd58a8c68177959d11f49bb4cf8ecff42463cd6e4d612fdea815624a882213",
+    "sampledPeakRssBytes": 1236918272,
+    "minimumSystemAvailableBytes": 35555336192,
+    "samplingIntervalSeconds": 0.05,
+    "status": "complete"
+  },
+  "labelOrder": [
+    "no_relation",
+    "org:dissolved",
+    "org:founded",
+    "org:place_of_headquarters",
+    "org:alternate_names",
+    "org:member_of",
+    "org:members",
+    "org:political/religious_affiliation",
+    "org:product",
+    "org:founded_by",
+    "org:top_members/employees",
+    "org:number_of_employees/members",
+    "per:date_of_birth",
+    "per:date_of_death",
+    "per:place_of_birth",
+    "per:place_of_death",
+    "per:place_of_residence",
+    "per:origin",
+    "per:employee_of",
+    "per:schools_attended",
+    "per:alternate_names",
+    "per:parents",
+    "per:children",
+    "per:siblings",
+    "per:spouse",
+    "per:other_family",
+    "per:colleagues",
+    "per:product",
+    "per:religion",
+    "per:title"
+  ],
+  "summary": {
+    "benchmark": {
+      "n": 0,
+      "accuracy": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "p50Seconds": null,
+      "p95Seconds": null,
+      "failures": 0
+    },
+    "koreanProbes": {
+      "n": 5,
+      "accuracy": 0.6,
+      "tp": 3,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.7499999999999999,
+      "p50Seconds": 0.4013176530133933,
+      "p95Seconds": 0.42766862106509507,
+      "failures": 0
+    },
+    "englishProbes": {
+      "n": 0,
+      "accuracy": null,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "p50Seconds": null,
+      "p95Seconds": null,
+      "failures": 0
+    }
+  },
+  "benchmark": [],
+  "probes": [
+    {
+      "id": "doc_employer",
+      "language": "ko",
+      "text": "김도윤이 새 직원으로 소개됐다. 그는 새봄상사에서 근무한다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 21,
+        "end": 25
+      },
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.9898679256439209,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9898679256439209
+        },
+        {
+          "label": "no_relation",
+          "score": 0.006601120810955763
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0006092928233556449
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.4124068709788844
+    },
+    {
+      "id": "doc_hq",
+      "language": "ko",
+      "text": "새봄상사가 사업장을 공개했다. 이 회사의 본사는 인천에 있다.",
+      "subject": {
+        "text": "새봄상사",
+        "start": 0,
+        "end": 4
+      },
+      "object": {
+        "text": "인천",
+        "start": 27,
+        "end": 29
+      },
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "org:place_of_headquarters",
+      "confidence": 0.9390520453453064,
+      "top3": [
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.9390520453453064
+        },
+        {
+          "label": "no_relation",
+          "score": 0.03990922123193741
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.006875218823552132
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.42766862106509507
+    },
+    {
+      "id": "doc_residence",
+      "language": "ko",
+      "text": "김도윤의 거주지가 확인됐다. 그는 대구에 산다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "대구",
+        "start": 19,
+        "end": 21
+      },
+      "expectedLabel": "per:place_of_residence",
+      "prediction": "per:place_of_residence",
+      "confidence": 0.654424250125885,
+      "top3": [
+        {
+          "label": "per:place_of_residence",
+          "score": 0.654424250125885
+        },
+        {
+          "label": "per:place_of_birth",
+          "score": 0.1580418050289154
+        },
+        {
+          "label": "per:origin",
+          "score": 0.07821208238601685
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.36317471601068974
+    },
+    {
+      "id": "doc_negated",
+      "language": "ko",
+      "text": "김도윤이 지원자로 등장했다. 그는 새봄상사 직원이 아니다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 19,
+        "end": 23
+      },
+      "expectedLabel": "no_relation",
+      "prediction": "per:employee_of",
+      "confidence": 0.9673470258712769,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9673470258712769
+        },
+        {
+          "label": "no_relation",
+          "score": 0.02724532224237919
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0013375006383284926
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.4013176530133933
+    },
+    {
+      "id": "doc_other_person",
+      "language": "ko",
+      "text": "김도윤이 인사했다. 윤하린은 새봄상사 직원이다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 16,
+        "end": 20
+      },
+      "expectedLabel": "no_relation",
+      "prediction": "per:employee_of",
+      "confidence": 0.9476659297943115,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9476659297943115
+        },
+        {
+          "label": "no_relation",
+          "score": 0.04680958390235901
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0011265133507549763
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.3734897159738466
+    }
+  ]
+}

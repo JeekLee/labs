@@ -1,0 +1,3468 @@
+{
+  "meta": {
+    "script": "run_korean_re.py",
+    "codeSha256": "89638a0659a090d1e2765a5d54723534bce21cb433f05621fde001ad56d0829f",
+    "platform": "Linux-6.17.0-1014-nvidia-aarch64-with-glibc2.39",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.4.0",
+      "splink": "5.0.0",
+      "duckdb": "2.0.1",
+      "psutil": "7.2.2",
+      "pyarrow": "26.0.1"
+    },
+    "startedAt": 1796878442.3785233,
+    "device": "cpu",
+    "threads": 4,
+    "model": "ainize/klue-bert-base-re",
+    "revision": "2f2020505553ad3d31c3e3131bc2d517692e03c0",
+    "precision": "FP32",
+    "batchSize": 1,
+    "maximumTokens": 128,
+    "padding": "longest",
+    "benchmarkSha256": "d150873430e592a5c569d35b20d88fbbbfba751dae0ffa4d8cbfb6b7321dea14",
+    "probeSha256": "24a86e7092d595c25707e8780f476be309d35f87cb710e5e77d499b296ea5005",
+    "loadSeconds": 7.089451290899888,
+    "parameterCount": 110643486,
+    "cardExample": {
+      "prediction": "per:place_of_birth",
+      "confidence": 0.9562574625015259,
+      "top3": [
+        {
+          "label": "per:place_of_birth",
+          "score": 0.9562574625015259
+        },
+        {
+          "label": "per:origin",
+          "score": 0.012547537684440613
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.010782985016703606
+        }
+      ],
+      "truncated": false
+    },
+    "sampledPeakRssBytes": 1302872064,
+    "minimumSystemAvailableBytes": 35106562048,
+    "samplingIntervalSeconds": 0.05,
+    "status": "complete"
+  },
+  "labelOrder": [
+    "no_relation",
+    "org:dissolved",
+    "org:founded",
+    "org:place_of_headquarters",
+    "org:alternate_names",
+    "org:member_of",
+    "org:members",
+    "org:political/religious_affiliation",
+    "org:product",
+    "org:founded_by",
+    "org:top_members/employees",
+    "org:number_of_employees/members",
+    "per:date_of_birth",
+    "per:date_of_death",
+    "per:place_of_birth",
+    "per:place_of_death",
+    "per:place_of_residence",
+    "per:origin",
+    "per:employee_of",
+    "per:schools_attended",
+    "per:alternate_names",
+    "per:parents",
+    "per:children",
+    "per:siblings",
+    "per:spouse",
+    "per:other_family",
+    "per:colleagues",
+    "per:product",
+    "per:religion",
+    "per:title"
+  ],
+  "summary": {
+    "benchmark": {
+      "n": 120,
+      "accuracy": 0.6833333333333333,
+      "tp": 28,
+      "fp": 23,
+      "fn": 22,
+      "precision": 0.5490196078431373,
+      "recall": 0.56,
+      "f1": 0.5544554455445545,
+      "p50Seconds": 0.8573828620137647,
+      "p95Seconds": 1.1975921149132773,
+      "failures": 0
+    },
+    "koreanProbes": {
+      "n": 10,
+      "accuracy": 0.8,
+      "tp": 7,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1": 0.8750000000000001,
+      "p50Seconds": 0.5930603629676625,
+      "p95Seconds": 0.7428883609827608,
+      "failures": 0
+    },
+    "englishProbes": {
+      "n": 3,
+      "accuracy": 0.3333333333333333,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "p50Seconds": 0.3493957070168108,
+      "p95Seconds": 0.38146927300840616,
+      "failures": 0
+    }
+  },
+  "benchmark": [
+    {
+      "id": "klue-re-v1_dev_06816",
+      "sourceIndex": 6816,
+      "expectedLabel": "per:place_of_residence",
+      "prediction": "per:place_of_residence",
+      "confidence": 0.4459981918334961,
+      "top3": [
+        {
+          "label": "per:place_of_residence",
+          "score": 0.4459981918334961
+        },
+        {
+          "label": "per:origin",
+          "score": 0.3495747447013855
+        },
+        {
+          "label": "per:place_of_birth",
+          "score": 0.07581234723329544
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8785017268965021
+    },
+    {
+      "id": "klue-re-v1_dev_04538",
+      "sourceIndex": 4538,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6817337870597839,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6817337870597839
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.14085428416728973
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.10232193768024445
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.86267157306429
+    },
+    {
+      "id": "klue-re-v1_dev_02464",
+      "sourceIndex": 2464,
+      "expectedLabel": "org:members",
+      "prediction": "no_relation",
+      "confidence": 0.9385167360305786,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9385167360305786
+        },
+        {
+          "label": "org:members",
+          "score": 0.03997192531824112
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.004817191977053881
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.977679492905736
+    },
+    {
+      "id": "klue-re-v1_dev_03966",
+      "sourceIndex": 3966,
+      "expectedLabel": "per:title",
+      "prediction": "per:title",
+      "confidence": 0.9243353009223938,
+      "top3": [
+        {
+          "label": "per:title",
+          "score": 0.9243353009223938
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.04778241738677025
+        },
+        {
+          "label": "no_relation",
+          "score": 0.00888117030262947
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7402714610798284
+    },
+    {
+      "id": "klue-re-v1_dev_03855",
+      "sourceIndex": 3855,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8017796874046326,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8017796874046326
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.18195773661136627
+        },
+        {
+          "label": "per:product",
+          "score": 0.004132989794015884
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.43543465400580317
+    },
+    {
+      "id": "klue-re-v1_dev_02032",
+      "sourceIndex": 2032,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9757559299468994,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9757559299468994
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.016642579808831215
+        },
+        {
+          "label": "per:title",
+          "score": 0.0017932431073859334
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8729514370206743
+    },
+    {
+      "id": "klue-re-v1_dev_05629",
+      "sourceIndex": 5629,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.48642897605895996,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.48642897605895996
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.4226546883583069
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.0470447838306427
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7836783629609272
+    },
+    {
+      "id": "klue-re-v1_dev_01206",
+      "sourceIndex": 1206,
+      "expectedLabel": "per:origin",
+      "prediction": "per:other_family",
+      "confidence": 0.6118126511573792,
+      "top3": [
+        {
+          "label": "per:other_family",
+          "score": 0.6118126511573792
+        },
+        {
+          "label": "per:parents",
+          "score": 0.1563888043165207
+        },
+        {
+          "label": "no_relation",
+          "score": 0.09549256414175034
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5199892739765346
+    },
+    {
+      "id": "klue-re-v1_dev_03411",
+      "sourceIndex": 3411,
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.4395710229873657,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.4395710229873657
+        },
+        {
+          "label": "per:schools_attended",
+          "score": 0.420907586812973
+        },
+        {
+          "label": "per:origin",
+          "score": 0.03150388225913048
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7852202780777588
+    },
+    {
+      "id": "klue-re-v1_dev_02534",
+      "sourceIndex": 2534,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.29742369055747986,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.29742369055747986
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.2586459517478943
+        },
+        {
+          "label": "per:place_of_death",
+          "score": 0.2465161830186844
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6343373050913215
+    },
+    {
+      "id": "klue-re-v1_dev_02334",
+      "sourceIndex": 2334,
+      "expectedLabel": "per:product",
+      "prediction": "org:product",
+      "confidence": 0.6836227178573608,
+      "top3": [
+        {
+          "label": "org:product",
+          "score": 0.6836227178573608
+        },
+        {
+          "label": "per:product",
+          "score": 0.2216906100511551
+        },
+        {
+          "label": "no_relation",
+          "score": 0.030970396474003792
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.473562267026864
+    },
+    {
+      "id": "klue-re-v1_dev_00891",
+      "sourceIndex": 891,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.7590298652648926,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.7590298652648926
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.20102012157440186
+        },
+        {
+          "label": "per:title",
+          "score": 0.02185070514678955
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.3094949970254675
+    },
+    {
+      "id": "klue-re-v1_dev_06562",
+      "sourceIndex": 6562,
+      "expectedLabel": "no_relation",
+      "prediction": "per:employee_of",
+      "confidence": 0.5122219920158386,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.5122219920158386
+        },
+        {
+          "label": "no_relation",
+          "score": 0.36770638823509216
+        },
+        {
+          "label": "per:product",
+          "score": 0.06005680933594704
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8445805739611387
+    },
+    {
+      "id": "klue-re-v1_dev_02963",
+      "sourceIndex": 2963,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.5337535738945007,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.5337535738945007
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.4335514008998871
+        },
+        {
+          "label": "per:origin",
+          "score": 0.021438680589199066
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6832752960035577
+    },
+    {
+      "id": "klue-re-v1_dev_04449",
+      "sourceIndex": 4449,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9959619641304016,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9959619641304016
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.0007318746065720916
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.00039958482375368476
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7506854820530862
+    },
+    {
+      "id": "klue-re-v1_dev_05879",
+      "sourceIndex": 5879,
+      "expectedLabel": "per:alternate_names",
+      "prediction": "per:alternate_names",
+      "confidence": 0.9943189024925232,
+      "top3": [
+        {
+          "label": "per:alternate_names",
+          "score": 0.9943189024925232
+        },
+        {
+          "label": "org:alternate_names",
+          "score": 0.0015250060241669416
+        },
+        {
+          "label": "per:siblings",
+          "score": 0.000510191370267421
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7506876969709992
+    },
+    {
+      "id": "klue-re-v1_dev_01065",
+      "sourceIndex": 1065,
+      "expectedLabel": "org:member_of",
+      "prediction": "no_relation",
+      "confidence": 0.6570757627487183,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6570757627487183
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.332783579826355
+        },
+        {
+          "label": "org:members",
+          "score": 0.0025205491110682487
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6641701159533113
+    },
+    {
+      "id": "klue-re-v1_dev_05189",
+      "sourceIndex": 5189,
+      "expectedLabel": "per:title",
+      "prediction": "per:title",
+      "confidence": 0.991157591342926,
+      "top3": [
+        {
+          "label": "per:title",
+          "score": 0.991157591342926
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.0029656365513801575
+        },
+        {
+          "label": "no_relation",
+          "score": 0.000990638742223382
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7986622030148283
+    },
+    {
+      "id": "klue-re-v1_dev_07740",
+      "sourceIndex": 7740,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9144496917724609,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9144496917724609
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.01862301118671894
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.015023398213088512
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8724952159682289
+    },
+    {
+      "id": "klue-re-v1_dev_05428",
+      "sourceIndex": 5428,
+      "expectedLabel": "per:siblings",
+      "prediction": "per:siblings",
+      "confidence": 0.7096782326698303,
+      "top3": [
+        {
+          "label": "per:siblings",
+          "score": 0.7096782326698303
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.17435920238494873
+        },
+        {
+          "label": "per:children",
+          "score": 0.051647841930389404
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5988850699504837
+    },
+    {
+      "id": "klue-re-v1_dev_05883",
+      "sourceIndex": 5883,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9747806191444397,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9747806191444397
+        },
+        {
+          "label": "org:founded",
+          "score": 0.008548078127205372
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.004335978999733925
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8590298810740933
+    },
+    {
+      "id": "klue-re-v1_dev_05712",
+      "sourceIndex": 5712,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6580289602279663,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6580289602279663
+        },
+        {
+          "label": "org:founded",
+          "score": 0.2281036674976349
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.0798056498169899
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7351855320157483
+    },
+    {
+      "id": "klue-re-v1_dev_01354",
+      "sourceIndex": 1354,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8864007592201233,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8864007592201233
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.05802971497178078
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.04020611569285393
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6937797620194033
+    },
+    {
+      "id": "klue-re-v1_dev_03680",
+      "sourceIndex": 3680,
+      "expectedLabel": "org:top_members/employees",
+      "prediction": "no_relation",
+      "confidence": 0.9814599752426147,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9814599752426147
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.007180517539381981
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.002706509083509445
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9370941380038857
+    },
+    {
+      "id": "klue-re-v1_dev_04479",
+      "sourceIndex": 4479,
+      "expectedLabel": "org:member_of",
+      "prediction": "org:member_of",
+      "confidence": 0.8612563014030457,
+      "top3": [
+        {
+          "label": "org:member_of",
+          "score": 0.8612563014030457
+        },
+        {
+          "label": "no_relation",
+          "score": 0.1276642382144928
+        },
+        {
+          "label": "org:members",
+          "score": 0.002614872297272086
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.3534957050578669
+    },
+    {
+      "id": "klue-re-v1_dev_06321",
+      "sourceIndex": 6321,
+      "expectedLabel": "no_relation",
+      "prediction": "org:member_of",
+      "confidence": 0.9220262765884399,
+      "top3": [
+        {
+          "label": "org:member_of",
+          "score": 0.9220262765884399
+        },
+        {
+          "label": "no_relation",
+          "score": 0.06700301170349121
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.0022949152626097202
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.765729702077806
+    },
+    {
+      "id": "klue-re-v1_dev_04718",
+      "sourceIndex": 4718,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.5452271699905396,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.5452271699905396
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.19814437627792358
+        },
+        {
+          "label": "per:children",
+          "score": 0.12496011704206467
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.1016318089095876
+    },
+    {
+      "id": "klue-re-v1_dev_00478",
+      "sourceIndex": 478,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8271450996398926,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8271450996398926
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.11570706218481064
+        },
+        {
+          "label": "per:title",
+          "score": 0.03830350562930107
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6810639719478786
+    },
+    {
+      "id": "klue-re-v1_dev_04124",
+      "sourceIndex": 4124,
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "org:place_of_headquarters",
+      "confidence": 0.5374565720558167,
+      "top3": [
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.5374565720558167
+        },
+        {
+          "label": "no_relation",
+          "score": 0.3743027150630951
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.06980853527784348
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.0215575500624254
+    },
+    {
+      "id": "klue-re-v1_dev_04552",
+      "sourceIndex": 4552,
+      "expectedLabel": "org:product",
+      "prediction": "no_relation",
+      "confidence": 0.4831972122192383,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.4831972122192383
+        },
+        {
+          "label": "org:product",
+          "score": 0.4102928340435028
+        },
+        {
+          "label": "org:members",
+          "score": 0.0673760399222374
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9556124800583348
+    },
+    {
+      "id": "klue-re-v1_dev_06917",
+      "sourceIndex": 6917,
+      "expectedLabel": "per:origin",
+      "prediction": "per:origin",
+      "confidence": 0.7352110147476196,
+      "top3": [
+        {
+          "label": "per:origin",
+          "score": 0.7352110147476196
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.15496833622455597
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.04050762578845024
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8788901070365682
+    },
+    {
+      "id": "klue-re-v1_dev_05364",
+      "sourceIndex": 5364,
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "no_relation",
+      "confidence": 0.655232310295105,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.655232310295105
+        },
+        {
+          "label": "org:members",
+          "score": 0.28718918561935425
+        },
+        {
+          "label": "org:product",
+          "score": 0.024705220013856888
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.1052936179330572
+    },
+    {
+      "id": "klue-re-v1_dev_00516",
+      "sourceIndex": 516,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9888737201690674,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9888737201690674
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.004339761566370726
+        },
+        {
+          "label": "org:founded",
+          "score": 0.001473877695389092
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7376322889467701
+    },
+    {
+      "id": "klue-re-v1_dev_02009",
+      "sourceIndex": 2009,
+      "expectedLabel": "per:employee_of",
+      "prediction": "no_relation",
+      "confidence": 0.883571445941925,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.883571445941925
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.036985475569963455
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.03269605711102486
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9546372969634831
+    },
+    {
+      "id": "klue-re-v1_dev_03828",
+      "sourceIndex": 3828,
+      "expectedLabel": "no_relation",
+      "prediction": "org:top_members/employees",
+      "confidence": 0.4638993740081787,
+      "top3": [
+        {
+          "label": "org:top_members/employees",
+          "score": 0.4638993740081787
+        },
+        {
+          "label": "no_relation",
+          "score": 0.4087178111076355
+        },
+        {
+          "label": "org:product",
+          "score": 0.06458167731761932
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8358675090130419
+    },
+    {
+      "id": "klue-re-v1_dev_00869",
+      "sourceIndex": 869,
+      "expectedLabel": "no_relation",
+      "prediction": "org:top_members/employees",
+      "confidence": 0.5624350905418396,
+      "top3": [
+        {
+          "label": "org:top_members/employees",
+          "score": 0.5624350905418396
+        },
+        {
+          "label": "no_relation",
+          "score": 0.42316240072250366
+        },
+        {
+          "label": "org:members",
+          "score": 0.0025995858013629913
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.0737163490848616
+    },
+    {
+      "id": "klue-re-v1_dev_02759",
+      "sourceIndex": 2759,
+      "expectedLabel": "per:product",
+      "prediction": "per:product",
+      "confidence": 0.8237502574920654,
+      "top3": [
+        {
+          "label": "per:product",
+          "score": 0.8237502574920654
+        },
+        {
+          "label": "no_relation",
+          "score": 0.08698537200689316
+        },
+        {
+          "label": "org:product",
+          "score": 0.032706279307603836
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7779479189775884
+    },
+    {
+      "id": "klue-re-v1_dev_03149",
+      "sourceIndex": 3149,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.3588438630104065,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.3588438630104065
+        },
+        {
+          "label": "org:members",
+          "score": 0.35145795345306396
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.25020623207092285
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9064020520308986
+    },
+    {
+      "id": "klue-re-v1_dev_03901",
+      "sourceIndex": 3901,
+      "expectedLabel": "per:place_of_residence",
+      "prediction": "per:place_of_residence",
+      "confidence": 0.5085018873214722,
+      "top3": [
+        {
+          "label": "per:place_of_residence",
+          "score": 0.5085018873214722
+        },
+        {
+          "label": "no_relation",
+          "score": 0.21976888179779053
+        },
+        {
+          "label": "per:origin",
+          "score": 0.18885760009288788
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6902001969283447
+    },
+    {
+      "id": "klue-re-v1_dev_07354",
+      "sourceIndex": 7354,
+      "expectedLabel": "no_relation",
+      "prediction": "per:schools_attended",
+      "confidence": 0.5905272364616394,
+      "top3": [
+        {
+          "label": "per:schools_attended",
+          "score": 0.5905272364616394
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.24658307433128357
+        },
+        {
+          "label": "no_relation",
+          "score": 0.08594506978988647
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7705871000653133
+    },
+    {
+      "id": "klue-re-v1_dev_00051",
+      "sourceIndex": 51,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9947316646575928,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9947316646575928
+        },
+        {
+          "label": "org:founded",
+          "score": 0.0014941827394068241
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.0007190390024334192
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7162711540004238
+    },
+    {
+      "id": "klue-re-v1_dev_03168",
+      "sourceIndex": 3168,
+      "expectedLabel": "no_relation",
+      "prediction": "org:member_of",
+      "confidence": 0.4427286386489868,
+      "top3": [
+        {
+          "label": "org:member_of",
+          "score": 0.4427286386489868
+        },
+        {
+          "label": "no_relation",
+          "score": 0.41158702969551086
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.1310979425907135
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7926567510003224
+    },
+    {
+      "id": "klue-re-v1_dev_04649",
+      "sourceIndex": 4649,
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.9895920157432556,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9895920157432556
+        },
+        {
+          "label": "no_relation",
+          "score": 0.007025393191725016
+        },
+        {
+          "label": "per:origin",
+          "score": 0.00053964409744367
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8487200440140441
+    },
+    {
+      "id": "klue-re-v1_dev_03156",
+      "sourceIndex": 3156,
+      "expectedLabel": "org:dissolved",
+      "prediction": "org:dissolved",
+      "confidence": 0.7786303162574768,
+      "top3": [
+        {
+          "label": "org:dissolved",
+          "score": 0.7786303162574768
+        },
+        {
+          "label": "no_relation",
+          "score": 0.08646849542856216
+        },
+        {
+          "label": "org:founded",
+          "score": 0.03585917502641678
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7099037820007652
+    },
+    {
+      "id": "klue-re-v1_dev_02636",
+      "sourceIndex": 2636,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9749460220336914,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9749460220336914
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.013547096401453018
+        },
+        {
+          "label": "org:founded",
+          "score": 0.002483081305399537
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.2152241150615737
+    },
+    {
+      "id": "klue-re-v1_dev_03518",
+      "sourceIndex": 3518,
+      "expectedLabel": "per:other_family",
+      "prediction": "per:other_family",
+      "confidence": 0.8315765261650085,
+      "top3": [
+        {
+          "label": "per:other_family",
+          "score": 0.8315765261650085
+        },
+        {
+          "label": "no_relation",
+          "score": 0.04821540415287018
+        },
+        {
+          "label": "per:parents",
+          "score": 0.028972573578357697
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8890927380416542
+    },
+    {
+      "id": "klue-re-v1_dev_02272",
+      "sourceIndex": 2272,
+      "expectedLabel": "per:alternate_names",
+      "prediction": "per:alternate_names",
+      "confidence": 0.9940713047981262,
+      "top3": [
+        {
+          "label": "per:alternate_names",
+          "score": 0.9940713047981262
+        },
+        {
+          "label": "org:alternate_names",
+          "score": 0.0011683858465403318
+        },
+        {
+          "label": "per:children",
+          "score": 0.0007778022554703057
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9306053399341181
+    },
+    {
+      "id": "klue-re-v1_dev_03385",
+      "sourceIndex": 3385,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6500940322875977,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6500940322875977
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.2149626463651657
+        },
+        {
+          "label": "per:origin",
+          "score": 0.04933568835258484
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9433000779245049
+    },
+    {
+      "id": "klue-re-v1_dev_02646",
+      "sourceIndex": 2646,
+      "expectedLabel": "per:other_family",
+      "prediction": "per:spouse",
+      "confidence": 0.9682108759880066,
+      "top3": [
+        {
+          "label": "per:spouse",
+          "score": 0.9682108759880066
+        },
+        {
+          "label": "no_relation",
+          "score": 0.015476753935217857
+        },
+        {
+          "label": "per:parents",
+          "score": 0.0039577847346663475
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9988228660076857
+    },
+    {
+      "id": "klue-re-v1_dev_04729",
+      "sourceIndex": 4729,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9951804876327515,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9951804876327515
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.0007655156077817082
+        },
+        {
+          "label": "org:founded",
+          "score": 0.0005952379433438182
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9914422830333933
+    },
+    {
+      "id": "klue-re-v1_dev_03297",
+      "sourceIndex": 3297,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6160340905189514,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6160340905189514
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.23526926338672638
+        },
+        {
+          "label": "org:political/religious_affiliation",
+          "score": 0.0626203715801239
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9919778339099139
+    },
+    {
+      "id": "klue-re-v1_dev_07676",
+      "sourceIndex": 7676,
+      "expectedLabel": "no_relation",
+      "prediction": "org:top_members/employees",
+      "confidence": 0.5537341833114624,
+      "top3": [
+        {
+          "label": "org:top_members/employees",
+          "score": 0.5537341833114624
+        },
+        {
+          "label": "no_relation",
+          "score": 0.31509387493133545
+        },
+        {
+          "label": "org:product",
+          "score": 0.04829522594809532
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.127687097992748
+    },
+    {
+      "id": "klue-re-v1_dev_00285",
+      "sourceIndex": 285,
+      "expectedLabel": "no_relation",
+      "prediction": "per:spouse",
+      "confidence": 0.6891945600509644,
+      "top3": [
+        {
+          "label": "per:spouse",
+          "score": 0.6891945600509644
+        },
+        {
+          "label": "no_relation",
+          "score": 0.28209465742111206
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.008479327894747257
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.899803968030028
+    },
+    {
+      "id": "klue-re-v1_dev_02866",
+      "sourceIndex": 2866,
+      "expectedLabel": "no_relation",
+      "prediction": "per:children",
+      "confidence": 0.5678799748420715,
+      "top3": [
+        {
+          "label": "per:children",
+          "score": 0.5678799748420715
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.19549621641635895
+        },
+        {
+          "label": "per:parents",
+          "score": 0.14987848699092865
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7441574679687619
+    },
+    {
+      "id": "klue-re-v1_dev_06501",
+      "sourceIndex": 6501,
+      "expectedLabel": "org:members",
+      "prediction": "no_relation",
+      "confidence": 0.8576000332832336,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8576000332832336
+        },
+        {
+          "label": "org:members",
+          "score": 0.11295398324728012
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.007689210586249828
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8328412279952317
+    },
+    {
+      "id": "klue-re-v1_dev_03086",
+      "sourceIndex": 3086,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9858258366584778,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9858258366584778
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.00807597953826189
+        },
+        {
+          "label": "org:members",
+          "score": 0.0021179742179811
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.111741544911638
+    },
+    {
+      "id": "klue-re-v1_dev_04873",
+      "sourceIndex": 4873,
+      "expectedLabel": "org:alternate_names",
+      "prediction": "org:member_of",
+      "confidence": 0.3545078933238983,
+      "top3": [
+        {
+          "label": "org:member_of",
+          "score": 0.3545078933238983
+        },
+        {
+          "label": "no_relation",
+          "score": 0.31578025221824646
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.20204365253448486
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8939179769949988
+    },
+    {
+      "id": "klue-re-v1_dev_01833",
+      "sourceIndex": 1833,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.673293948173523,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.673293948173523
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.13456982374191284
+        },
+        {
+          "label": "per:origin",
+          "score": 0.11346229165792465
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9499767040833831
+    },
+    {
+      "id": "klue-re-v1_dev_06652",
+      "sourceIndex": 6652,
+      "expectedLabel": "per:title",
+      "prediction": "per:spouse",
+      "confidence": 0.3880597949028015,
+      "top3": [
+        {
+          "label": "per:spouse",
+          "score": 0.3880597949028015
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.16316159069538116
+        },
+        {
+          "label": "no_relation",
+          "score": 0.12276283651590347
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9010791420005262
+    },
+    {
+      "id": "klue-re-v1_dev_01624",
+      "sourceIndex": 1624,
+      "expectedLabel": "no_relation",
+      "prediction": "per:origin",
+      "confidence": 0.31213903427124023,
+      "top3": [
+        {
+          "label": "per:origin",
+          "score": 0.31213903427124023
+        },
+        {
+          "label": "no_relation",
+          "score": 0.29827749729156494
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.19419214129447937
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.34253164508845657
+    },
+    {
+      "id": "klue-re-v1_dev_07573",
+      "sourceIndex": 7573,
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.9949833154678345,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9949833154678345
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0006561934133060277
+        },
+        {
+          "label": "per:title",
+          "score": 0.0005983863957226276
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8647722291061655
+    },
+    {
+      "id": "klue-re-v1_dev_00959",
+      "sourceIndex": 959,
+      "expectedLabel": "no_relation",
+      "prediction": "org:product",
+      "confidence": 0.9700562357902527,
+      "top3": [
+        {
+          "label": "org:product",
+          "score": 0.9700562357902527
+        },
+        {
+          "label": "per:product",
+          "score": 0.010868196375668049
+        },
+        {
+          "label": "no_relation",
+          "score": 0.005203832406550646
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5942040149820969
+    },
+    {
+      "id": "klue-re-v1_dev_03859",
+      "sourceIndex": 3859,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9832247495651245,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9832247495651245
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.006015274673700333
+        },
+        {
+          "label": "org:founded",
+          "score": 0.002699768403545022
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9053756970679387
+    },
+    {
+      "id": "klue-re-v1_dev_02193",
+      "sourceIndex": 2193,
+      "expectedLabel": "org:top_members/employees",
+      "prediction": "no_relation",
+      "confidence": 0.8475728034973145,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8475728034973145
+        },
+        {
+          "label": "per:title",
+          "score": 0.1293412744998932
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.009053048677742481
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8665745020844042
+    },
+    {
+      "id": "klue-re-v1_dev_06923",
+      "sourceIndex": 6923,
+      "expectedLabel": "no_relation",
+      "prediction": "org:top_members/employees",
+      "confidence": 0.7727399468421936,
+      "top3": [
+        {
+          "label": "org:top_members/employees",
+          "score": 0.7727399468421936
+        },
+        {
+          "label": "no_relation",
+          "score": 0.09246739745140076
+        },
+        {
+          "label": "org:founded_by",
+          "score": 0.029332416132092476
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6525387059664354
+    },
+    {
+      "id": "klue-re-v1_dev_02838",
+      "sourceIndex": 2838,
+      "expectedLabel": "per:children",
+      "prediction": "per:children",
+      "confidence": 0.7182083129882812,
+      "top3": [
+        {
+          "label": "per:children",
+          "score": 0.7182083129882812
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.08567187935113907
+        },
+        {
+          "label": "per:siblings",
+          "score": 0.0755382552742958
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5970180300064385
+    },
+    {
+      "id": "klue-re-v1_dev_00836",
+      "sourceIndex": 836,
+      "expectedLabel": "no_relation",
+      "prediction": "per:date_of_birth",
+      "confidence": 0.9020114541053772,
+      "top3": [
+        {
+          "label": "per:date_of_birth",
+          "score": 0.9020114541053772
+        },
+        {
+          "label": "no_relation",
+          "score": 0.06672164052724838
+        },
+        {
+          "label": "per:date_of_death",
+          "score": 0.01319840643554926
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6271552291000262
+    },
+    {
+      "id": "klue-re-v1_dev_02174",
+      "sourceIndex": 2174,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.696019172668457,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.696019172668457
+        },
+        {
+          "label": "org:members",
+          "score": 0.23180821537971497
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.04268929362297058
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9584692630451173
+    },
+    {
+      "id": "klue-re-v1_dev_01193",
+      "sourceIndex": 1193,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8661483526229858,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8661483526229858
+        },
+        {
+          "label": "org:members",
+          "score": 0.049220047891139984
+        },
+        {
+          "label": "org:alternate_names",
+          "score": 0.03720537945628166
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6256347430171445
+    },
+    {
+      "id": "klue-re-v1_dev_07180",
+      "sourceIndex": 7180,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.5862573981285095,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.5862573981285095
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.12207291275262833
+        },
+        {
+          "label": "per:siblings",
+          "score": 0.1114104613661766
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.39098167594056576
+    },
+    {
+      "id": "klue-re-v1_dev_03592",
+      "sourceIndex": 3592,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9646180272102356,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9646180272102356
+        },
+        {
+          "label": "org:members",
+          "score": 0.01125690620392561
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.010885396040976048
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8324828390032053
+    },
+    {
+      "id": "klue-re-v1_dev_00130",
+      "sourceIndex": 130,
+      "expectedLabel": "per:alternate_names",
+      "prediction": "per:children",
+      "confidence": 0.4352492690086365,
+      "top3": [
+        {
+          "label": "per:children",
+          "score": 0.4352492690086365
+        },
+        {
+          "label": "per:alternate_names",
+          "score": 0.2077345848083496
+        },
+        {
+          "label": "per:parents",
+          "score": 0.16710427403450012
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.2566988660255447
+    },
+    {
+      "id": "klue-re-v1_dev_03227",
+      "sourceIndex": 3227,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9844444990158081,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9844444990158081
+        },
+        {
+          "label": "org:product",
+          "score": 0.0027120299637317657
+        },
+        {
+          "label": "org:members",
+          "score": 0.0017293652053922415
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.14774154801853
+    },
+    {
+      "id": "klue-re-v1_dev_03871",
+      "sourceIndex": 3871,
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "org:place_of_headquarters",
+      "confidence": 0.8900275230407715,
+      "top3": [
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.8900275230407715
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.05637458339333534
+        },
+        {
+          "label": "no_relation",
+          "score": 0.03956322744488716
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9602042189799249
+    },
+    {
+      "id": "klue-re-v1_dev_03549",
+      "sourceIndex": 3549,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.981213390827179,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.981213390827179
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.004439108539372683
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.0033637722954154015
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.5155925310682505
+    },
+    {
+      "id": "klue-re-v1_dev_03370",
+      "sourceIndex": 3370,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6456563472747803,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6456563472747803
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.15413083136081696
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.08068205416202545
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7760368010494858
+    },
+    {
+      "id": "klue-re-v1_dev_03788",
+      "sourceIndex": 3788,
+      "expectedLabel": "org:top_members/employees",
+      "prediction": "no_relation",
+      "confidence": 0.8728671669960022,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8728671669960022
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.10182010382413864
+        },
+        {
+          "label": "org:number_of_employees/members",
+          "score": 0.0046431333757936954
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9527846759883687
+    },
+    {
+      "id": "klue-re-v1_dev_01600",
+      "sourceIndex": 1600,
+      "expectedLabel": "no_relation",
+      "prediction": "org:members",
+      "confidence": 0.7550385594367981,
+      "top3": [
+        {
+          "label": "org:members",
+          "score": 0.7550385594367981
+        },
+        {
+          "label": "no_relation",
+          "score": 0.18196342885494232
+        },
+        {
+          "label": "org:alternate_names",
+          "score": 0.02258564531803131
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9240057229762897
+    },
+    {
+      "id": "klue-re-v1_dev_01462",
+      "sourceIndex": 1462,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9755555391311646,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9755555391311646
+        },
+        {
+          "label": "per:product",
+          "score": 0.008151709102094173
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.003417047904804349
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8641946200514212
+    },
+    {
+      "id": "klue-re-v1_dev_00152",
+      "sourceIndex": 152,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9226682186126709,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9226682186126709
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.04771638289093971
+        },
+        {
+          "label": "per:title",
+          "score": 0.013258561491966248
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.5110930629307404
+    },
+    {
+      "id": "klue-re-v1_dev_01051",
+      "sourceIndex": 1051,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.7079426646232605,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.7079426646232605
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.24757367372512817
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.014926676638424397
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9356441679410636
+    },
+    {
+      "id": "klue-re-v1_dev_06038",
+      "sourceIndex": 6038,
+      "expectedLabel": "per:title",
+      "prediction": "per:title",
+      "confidence": 0.9928373694419861,
+      "top3": [
+        {
+          "label": "per:title",
+          "score": 0.9928373694419861
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0021701159421354532
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.0009785732254385948
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9567897559609264
+    },
+    {
+      "id": "klue-re-v1_dev_01177",
+      "sourceIndex": 1177,
+      "expectedLabel": "org:alternate_names",
+      "prediction": "per:alternate_names",
+      "confidence": 0.5528262257575989,
+      "top3": [
+        {
+          "label": "per:alternate_names",
+          "score": 0.5528262257575989
+        },
+        {
+          "label": "no_relation",
+          "score": 0.20167887210845947
+        },
+        {
+          "label": "org:alternate_names",
+          "score": 0.1555715650320053
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7310992480488494
+    },
+    {
+      "id": "klue-re-v1_dev_04047",
+      "sourceIndex": 4047,
+      "expectedLabel": "per:product",
+      "prediction": "per:product",
+      "confidence": 0.8825724720954895,
+      "top3": [
+        {
+          "label": "per:product",
+          "score": 0.8825724720954895
+        },
+        {
+          "label": "no_relation",
+          "score": 0.05475937947630882
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.020867932587862015
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6832669940777123
+    },
+    {
+      "id": "klue-re-v1_dev_02178",
+      "sourceIndex": 2178,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8706616163253784,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8706616163253784
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.11503775417804718
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.004249081015586853
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7062756279483438
+    },
+    {
+      "id": "klue-re-v1_dev_00821",
+      "sourceIndex": 821,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9865636825561523,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9865636825561523
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.004183959681540728
+        },
+        {
+          "label": "org:founded",
+          "score": 0.0023009441792964935
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.0209637059597299
+    },
+    {
+      "id": "klue-re-v1_dev_04082",
+      "sourceIndex": 4082,
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "no_relation",
+      "confidence": 0.5120379328727722,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.5120379328727722
+        },
+        {
+          "label": "org:members",
+          "score": 0.40562301874160767
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.03290122002363205
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7328526470810175
+    },
+    {
+      "id": "klue-re-v1_dev_00941",
+      "sourceIndex": 941,
+      "expectedLabel": "per:children",
+      "prediction": "per:children",
+      "confidence": 0.9603986740112305,
+      "top3": [
+        {
+          "label": "per:children",
+          "score": 0.9603986740112305
+        },
+        {
+          "label": "per:parents",
+          "score": 0.011463365517556667
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.0057901968248188496
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.94253594300244
+    },
+    {
+      "id": "klue-re-v1_dev_06553",
+      "sourceIndex": 6553,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9751120209693909,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9751120209693909
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.019188636913895607
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.0015390610788017511
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9246936989948153
+    },
+    {
+      "id": "klue-re-v1_dev_02672",
+      "sourceIndex": 2672,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8064054846763611,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8064054846763611
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.1780083030462265
+        },
+        {
+          "label": "org:members",
+          "score": 0.0035220743156969547
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8682328080758452
+    },
+    {
+      "id": "klue-re-v1_dev_00420",
+      "sourceIndex": 420,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9516118764877319,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9516118764877319
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.03172373026609421
+        },
+        {
+          "label": "org:members",
+          "score": 0.005221633240580559
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7396121310302988
+    },
+    {
+      "id": "klue-re-v1_dev_00459",
+      "sourceIndex": 459,
+      "expectedLabel": "per:origin",
+      "prediction": "per:origin",
+      "confidence": 0.6920915842056274,
+      "top3": [
+        {
+          "label": "per:origin",
+          "score": 0.6920915842056274
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.24952545762062073
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.03509869799017906
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.41449765395373106
+    },
+    {
+      "id": "klue-re-v1_dev_04141",
+      "sourceIndex": 4141,
+      "expectedLabel": "org:member_of",
+      "prediction": "org:member_of",
+      "confidence": 0.7580088973045349,
+      "top3": [
+        {
+          "label": "org:member_of",
+          "score": 0.7580088973045349
+        },
+        {
+          "label": "no_relation",
+          "score": 0.22453942894935608
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.003581010503694415
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5798567530000582
+    },
+    {
+      "id": "klue-re-v1_dev_07688",
+      "sourceIndex": 7688,
+      "expectedLabel": "org:member_of",
+      "prediction": "no_relation",
+      "confidence": 0.9883025288581848,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9883025288581848
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.008970278315246105
+        },
+        {
+          "label": "org:members",
+          "score": 0.0003962126502301544
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8632595241069794
+    },
+    {
+      "id": "klue-re-v1_dev_00741",
+      "sourceIndex": 741,
+      "expectedLabel": "per:title",
+      "prediction": "per:title",
+      "confidence": 0.9838046431541443,
+      "top3": [
+        {
+          "label": "per:title",
+          "score": 0.9838046431541443
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.007357107009738684
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0027260498609393835
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5215557150077075
+    },
+    {
+      "id": "klue-re-v1_dev_05134",
+      "sourceIndex": 5134,
+      "expectedLabel": "org:top_members/employees",
+      "prediction": "no_relation",
+      "confidence": 0.8874450325965881,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8874450325965881
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.039100829511880875
+        },
+        {
+          "label": "per:title",
+          "score": 0.03203515708446503
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6392534970073029
+    },
+    {
+      "id": "klue-re-v1_dev_05338",
+      "sourceIndex": 5338,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9525778293609619,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9525778293609619
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.03186299279332161
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.006189539562910795
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.39067513996269554
+    },
+    {
+      "id": "klue-re-v1_dev_01702",
+      "sourceIndex": 1702,
+      "expectedLabel": "per:colleagues",
+      "prediction": "no_relation",
+      "confidence": 0.8726299405097961,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8726299405097961
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.09641586244106293
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.010771549306809902
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8573828620137647
+    },
+    {
+      "id": "klue-re-v1_dev_02801",
+      "sourceIndex": 2801,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9791655540466309,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9791655540466309
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.006638292223215103
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.0035394250880926847
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.49470813700463623
+    },
+    {
+      "id": "klue-re-v1_dev_04555",
+      "sourceIndex": 4555,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.994831383228302,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.994831383228302
+        },
+        {
+          "label": "org:founded",
+          "score": 0.0009421338909305632
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.0008053466444835067
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7580799090210348
+    },
+    {
+      "id": "klue-re-v1_dev_01113",
+      "sourceIndex": 1113,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9684814810752869,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9684814810752869
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.01569272205233574
+        },
+        {
+          "label": "per:origin",
+          "score": 0.002447965554893017
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.0810554429190233
+    },
+    {
+      "id": "klue-re-v1_dev_03666",
+      "sourceIndex": 3666,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9721956849098206,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9721956849098206
+        },
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.008827966637909412
+        },
+        {
+          "label": "org:members",
+          "score": 0.007648993283510208
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7749997270293534
+    },
+    {
+      "id": "klue-re-v1_dev_07380",
+      "sourceIndex": 7380,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.7170132398605347,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.7170132398605347
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.17892462015151978
+        },
+        {
+          "label": "per:parents",
+          "score": 0.022552868351340294
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8686114449519664
+    },
+    {
+      "id": "klue-re-v1_dev_00146",
+      "sourceIndex": 146,
+      "expectedLabel": "per:employee_of",
+      "prediction": "no_relation",
+      "confidence": 0.9658536314964294,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9658536314964294
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.01445546094328165
+        },
+        {
+          "label": "per:product",
+          "score": 0.004112481139600277
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5487702820682898
+    },
+    {
+      "id": "klue-re-v1_dev_06802",
+      "sourceIndex": 6802,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8490168452262878,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8490168452262878
+        },
+        {
+          "label": "per:children",
+          "score": 0.06881768256425858
+        },
+        {
+          "label": "per:other_family",
+          "score": 0.023098668083548546
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6768195549957454
+    },
+    {
+      "id": "klue-re-v1_dev_06485",
+      "sourceIndex": 6485,
+      "expectedLabel": "per:origin",
+      "prediction": "per:origin",
+      "confidence": 0.6319060921669006,
+      "top3": [
+        {
+          "label": "per:origin",
+          "score": 0.6319060921669006
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.3035593032836914
+        },
+        {
+          "label": "per:place_of_residence",
+          "score": 0.02589666098356247
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.4819187530083582
+    },
+    {
+      "id": "klue-re-v1_dev_01998",
+      "sourceIndex": 1998,
+      "expectedLabel": "no_relation",
+      "prediction": "per:product",
+      "confidence": 0.6760535836219788,
+      "top3": [
+        {
+          "label": "per:product",
+          "score": 0.6760535836219788
+        },
+        {
+          "label": "no_relation",
+          "score": 0.06284363567829132
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.05534578859806061
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5425887439632788
+    },
+    {
+      "id": "klue-re-v1_dev_01208",
+      "sourceIndex": 1208,
+      "expectedLabel": "no_relation",
+      "prediction": "org:place_of_headquarters",
+      "confidence": 0.904719889163971,
+      "top3": [
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.904719889163971
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0673990547657013
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.01319985743612051
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9309130769688636
+    },
+    {
+      "id": "klue-re-v1_dev_01899",
+      "sourceIndex": 1899,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.8063931465148926,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.8063931465148926
+        },
+        {
+          "label": "per:title",
+          "score": 0.16805721819400787
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.007774819619953632
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6193992199841887
+    },
+    {
+      "id": "klue-re-v1_dev_07206",
+      "sourceIndex": 7206,
+      "expectedLabel": "org:members",
+      "prediction": "org:members",
+      "confidence": 0.6922641396522522,
+      "top3": [
+        {
+          "label": "org:members",
+          "score": 0.6922641396522522
+        },
+        {
+          "label": "no_relation",
+          "score": 0.21503688395023346
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.05060282722115517
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5356168110156432
+    },
+    {
+      "id": "klue-re-v1_dev_05690",
+      "sourceIndex": 5690,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6115524172782898,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6115524172782898
+        },
+        {
+          "label": "org:product",
+          "score": 0.35250118374824524
+        },
+        {
+          "label": "org:members",
+          "score": 0.006693131756037474
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7335657940711826
+    },
+    {
+      "id": "klue-re-v1_dev_01136",
+      "sourceIndex": 1136,
+      "expectedLabel": "per:title",
+      "prediction": "per:title",
+      "confidence": 0.9852461218833923,
+      "top3": [
+        {
+          "label": "per:title",
+          "score": 0.9852461218833923
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.005337755661457777
+        },
+        {
+          "label": "no_relation",
+          "score": 0.003144378075376153
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9267823159461841
+    },
+    {
+      "id": "klue-re-v1_dev_04071",
+      "sourceIndex": 4071,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9205549955368042,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9205549955368042
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.03917483612895012
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.01749860867857933
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9597718629520386
+    },
+    {
+      "id": "klue-re-v1_dev_00943",
+      "sourceIndex": 943,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.5845874547958374,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.5845874547958374
+        },
+        {
+          "label": "org:product",
+          "score": 0.3658319413661957
+        },
+        {
+          "label": "org:members",
+          "score": 0.023168018087744713
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8686625410337001
+    },
+    {
+      "id": "klue-re-v1_dev_01166",
+      "sourceIndex": 1166,
+      "expectedLabel": "per:title",
+      "prediction": "per:title",
+      "confidence": 0.9521242380142212,
+      "top3": [
+        {
+          "label": "per:title",
+          "score": 0.9521242380142212
+        },
+        {
+          "label": "no_relation",
+          "score": 0.02315240539610386
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.01237806398421526
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.9977803429355845
+    },
+    {
+      "id": "klue-re-v1_dev_04271",
+      "sourceIndex": 4271,
+      "expectedLabel": "org:top_members/employees",
+      "prediction": "no_relation",
+      "confidence": 0.4874800145626068,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.4874800145626068
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.4301093518733978
+        },
+        {
+          "label": "org:members",
+          "score": 0.03790055215358734
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.1975921149132773
+    },
+    {
+      "id": "klue-re-v1_dev_05115",
+      "sourceIndex": 5115,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.6947522163391113,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6947522163391113
+        },
+        {
+          "label": "per:title",
+          "score": 0.13962391018867493
+        },
+        {
+          "label": "per:spouse",
+          "score": 0.13169679045677185
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6825009749736637
+    },
+    {
+      "id": "klue-re-v1_dev_03752",
+      "sourceIndex": 3752,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9898697733879089,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9898697733879089
+        },
+        {
+          "label": "org:founded",
+          "score": 0.002931473311036825
+        },
+        {
+          "label": "org:dissolved",
+          "score": 0.0020963107235729694
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.836219709017314
+    },
+    {
+      "id": "klue-re-v1_dev_05554",
+      "sourceIndex": 5554,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.9108812808990479,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9108812808990479
+        },
+        {
+          "label": "per:title",
+          "score": 0.07346048951148987
+        },
+        {
+          "label": "org:top_members/employees",
+          "score": 0.0025520226918160915
+        }
+      ],
+      "truncated": false,
+      "seconds": 1.0182366350200027
+    },
+    {
+      "id": "klue-re-v1_dev_05850",
+      "sourceIndex": 5850,
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.990565836429596,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.990565836429596
+        },
+        {
+          "label": "per:title",
+          "score": 0.0016613862244412303
+        },
+        {
+          "label": "per:product",
+          "score": 0.001253481605090201
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.8804470109753311
+    }
+  ],
+  "probes": [
+    {
+      "id": "employer",
+      "language": "ko",
+      "text": "김도윤은 새봄상사 직원이다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 5,
+        "end": 9
+      },
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.9939894676208496,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9939894676208496
+        },
+        {
+          "label": "no_relation",
+          "score": 0.001646802294999361
+        },
+        {
+          "label": "per:origin",
+          "score": 0.000983826699666679
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5948246750049293
+    },
+    {
+      "id": "employer_alt",
+      "language": "ko",
+      "text": "윤하린은 청명물류에 근무하고 있다.",
+      "subject": {
+        "text": "윤하린",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "청명물류",
+        "start": 5,
+        "end": 9
+      },
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.990718424320221,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.990718424320221
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0019439907046034932
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0015355172799900174
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.6249106689356267
+    },
+    {
+      "id": "hq",
+      "language": "ko",
+      "text": "새봄상사의 본사는 인천에 있다.",
+      "subject": {
+        "text": "새봄상사",
+        "start": 0,
+        "end": 4
+      },
+      "object": {
+        "text": "인천",
+        "start": 10,
+        "end": 12
+      },
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "org:place_of_headquarters",
+      "confidence": 0.9518526792526245,
+      "top3": [
+        {
+          "label": "org:place_of_headquarters",
+          "score": 0.9518526792526245
+        },
+        {
+          "label": "no_relation",
+          "score": 0.030039211735129356
+        },
+        {
+          "label": "org:member_of",
+          "score": 0.006910335272550583
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5930603629676625
+    },
+    {
+      "id": "residence",
+      "language": "ko",
+      "text": "김도윤은 현재 대구에 거주한다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "대구",
+        "start": 8,
+        "end": 10
+      },
+      "expectedLabel": "per:place_of_residence",
+      "prediction": "per:place_of_residence",
+      "confidence": 0.5594140887260437,
+      "top3": [
+        {
+          "label": "per:place_of_residence",
+          "score": 0.5594140887260437
+        },
+        {
+          "label": "per:place_of_birth",
+          "score": 0.22664958238601685
+        },
+        {
+          "label": "per:origin",
+          "score": 0.1237858384847641
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.5283462509978563
+    },
+    {
+      "id": "negated",
+      "language": "ko",
+      "text": "김도윤은 새봄상사 직원이 아니다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 5,
+        "end": 9
+      },
+      "expectedLabel": "no_relation",
+      "prediction": "per:employee_of",
+      "confidence": 0.9878852963447571,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9878852963447571
+        },
+        {
+          "label": "no_relation",
+          "score": 0.006736355368047953
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0011496234219521284
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.34034509491175413
+    },
+    {
+      "id": "question",
+      "language": "ko",
+      "text": "김도윤은 새봄상사 직원인가요?",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 5,
+        "end": 9
+      },
+      "expectedLabel": "no_relation",
+      "prediction": "per:employee_of",
+      "confidence": 0.9908921718597412,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9908921718597412
+        },
+        {
+          "label": "no_relation",
+          "score": 0.003943637944757938
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0015252330340445042
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.329573565046303
+    },
+    {
+      "id": "cooccurrence",
+      "language": "ko",
+      "text": "검색어: 김도윤, 새봄상사.",
+      "subject": {
+        "text": "김도윤",
+        "start": 5,
+        "end": 8
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 10,
+        "end": 14
+      },
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.7999999523162842,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.7999999523162842
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.15144890546798706
+        },
+        {
+          "label": "per:colleagues",
+          "score": 0.01581369899213314
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.3189560470636934
+    },
+    {
+      "id": "quoted",
+      "language": "ko",
+      "text": "글쓴이는 \"김도윤은 새봄상사 직원이다\"라는 말을 인용했다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 6,
+        "end": 9
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 11,
+        "end": 15
+      },
+      "expectedLabel": null,
+      "prediction": "per:employee_of",
+      "confidence": 0.9905575513839722,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9905575513839722
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0043375687673687935
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0009798284154385328
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.41570147208403796
+    },
+    {
+      "id": "cross_sentence",
+      "language": "ko",
+      "text": "김도윤의 직장은 새봄상사다. 그는 거기서 일한다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 9,
+        "end": 13
+      },
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.953680694103241,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.953680694103241
+        },
+        {
+          "label": "no_relation",
+          "score": 0.02331194467842579
+        },
+        {
+          "label": "per:schools_attended",
+          "score": 0.006215959321707487
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.7428883609827608
+    },
+    {
+      "id": "distractor",
+      "language": "ko",
+      "text": "윤하린은 청명물류 직원이다. 김도윤은 새봄상사에서 일한다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 16,
+        "end": 19
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 21,
+        "end": 25
+      },
+      "expectedLabel": "per:employee_of",
+      "prediction": "per:employee_of",
+      "confidence": 0.9918221831321716,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.9918221831321716
+        },
+        {
+          "label": "no_relation",
+          "score": 0.0048158057034015656
+        },
+        {
+          "label": "per:origin",
+          "score": 0.0007231300114654005
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.662612423999235
+    },
+    {
+      "id": "reverse",
+      "language": "ko",
+      "text": "김도윤은 새봄상사 직원이다.",
+      "subject": {
+        "text": "새봄상사",
+        "start": 5,
+        "end": 9
+      },
+      "object": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "expectedLabel": "org:top_members/employees",
+      "prediction": "org:top_members/employees",
+      "confidence": 0.9882456064224243,
+      "top3": [
+        {
+          "label": "org:top_members/employees",
+          "score": 0.9882456064224243
+        },
+        {
+          "label": "no_relation",
+          "score": 0.005980744957923889
+        },
+        {
+          "label": "org:founded_by",
+          "score": 0.0012547106016427279
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.46936787106096745
+    },
+    {
+      "id": "time_change",
+      "language": "ko",
+      "text": "김도윤은 과거 새봄상사에서 일했지만 지금은 퇴사했다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "새봄상사",
+        "start": 8,
+        "end": 12
+      },
+      "expectedLabel": null,
+      "prediction": "per:employee_of",
+      "confidence": 0.802964448928833,
+      "top3": [
+        {
+          "label": "per:employee_of",
+          "score": 0.802964448928833
+        },
+        {
+          "label": "no_relation",
+          "score": 0.1783728152513504
+        },
+        {
+          "label": "per:origin",
+          "score": 0.005562133621424437
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.3507168299984187
+    },
+    {
+      "id": "sale_unsupported",
+      "language": "ko",
+      "text": "김도윤은 태블릿을 판매한다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "태블릿",
+        "start": 5,
+        "end": 8
+      },
+      "expectedLabel": null,
+      "prediction": "no_relation",
+      "confidence": 0.6951985359191895,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.6951985359191895
+        },
+        {
+          "label": "org:product",
+          "score": 0.15279671549797058
+        },
+        {
+          "label": "per:product",
+          "score": 0.10729159414768219
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.3130379869835451
+    },
+    {
+      "id": "phone_unsupported",
+      "language": "ko",
+      "text": "김도윤의 연락처는 010-0000-0000이다.",
+      "subject": {
+        "text": "김도윤",
+        "start": 0,
+        "end": 3
+      },
+      "object": {
+        "text": "010-0000-0000",
+        "start": 10,
+        "end": 23
+      },
+      "expectedLabel": null,
+      "prediction": "no_relation",
+      "confidence": 0.9163728356361389,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9163728356361389
+        },
+        {
+          "label": "per:date_of_birth",
+          "score": 0.033723652362823486
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.008318863809108734
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.35532382200472057
+    },
+    {
+      "id": "en_employer",
+      "language": "en",
+      "text": "Daniel works for Spring Trading.",
+      "subject": {
+        "text": "Daniel",
+        "start": 0,
+        "end": 6
+      },
+      "object": {
+        "text": "Spring Trading",
+        "start": 17,
+        "end": 31
+      },
+      "expectedLabel": "per:employee_of",
+      "prediction": "no_relation",
+      "confidence": 0.736073911190033,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.736073911190033
+        },
+        {
+          "label": "per:product",
+          "score": 0.1362432837486267
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.05492734536528587
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.3327678570058197
+    },
+    {
+      "id": "en_hq",
+      "language": "en",
+      "text": "Spring Trading is headquartered in Incheon.",
+      "subject": {
+        "text": "Spring Trading",
+        "start": 0,
+        "end": 14
+      },
+      "object": {
+        "text": "Incheon",
+        "start": 35,
+        "end": 42
+      },
+      "expectedLabel": "org:place_of_headquarters",
+      "prediction": "no_relation",
+      "confidence": 0.9464331269264221,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.9464331269264221
+        },
+        {
+          "label": "org:members",
+          "score": 0.01533013116568327
+        },
+        {
+          "label": "org:product",
+          "score": 0.009329300373792648
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.38146927300840616
+    },
+    {
+      "id": "en_negated",
+      "language": "en",
+      "text": "Daniel does not work for Spring Trading.",
+      "subject": {
+        "text": "Daniel",
+        "start": 0,
+        "end": 6
+      },
+      "object": {
+        "text": "Spring Trading",
+        "start": 25,
+        "end": 39
+      },
+      "expectedLabel": "no_relation",
+      "prediction": "no_relation",
+      "confidence": 0.5598315596580505,
+      "top3": [
+        {
+          "label": "no_relation",
+          "score": 0.5598315596580505
+        },
+        {
+          "label": "per:product",
+          "score": 0.30550816655158997
+        },
+        {
+          "label": "per:employee_of",
+          "score": 0.046989284455776215
+        }
+      ],
+      "truncated": false,
+      "seconds": 0.3493957070168108
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "공개 KLUE dev 표본·고정 padding": {
+    "n": 120,
+    "accuracy": 0.6833333333333333,
+    "tp": 28,
+    "fp": 23,
+    "fn": 22,
+    "precision": 0.5490196078431373,
+    "recall": 0.56,
+    "f1": 0.5544554455445545,
+    "p50Seconds": 1.5917528079589829,
+    "p95Seconds": 1.6291476569604129,
+    "failures": 0
+  },
+  "동일 표본·dynamic padding": {
+    "n": 120,
+    "accuracy": 0.6833333333333333,
+    "tp": 28,
+    "fp": 23,
+    "fn": 22,
+    "precision": 0.5490196078431373,
+    "recall": 0.56,
+    "f1": 0.5544554455445545,
+    "p50Seconds": 0.8573828620137647,
+    "p95Seconds": 1.1975921149132773,
+    "failures": 0
+  },
+  "복수문장 진단·dynamic padding": {
+    "n": 5,
+    "accuracy": 0.6,
+    "tp": 3,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.7499999999999999,
+    "p50Seconds": 0.4013176530133933,
+    "p95Seconds": 0.42766862106509507,
+    "failures": 0
+  },
+  "syntheticKoreanPairProbes": {
+    "n": 10,
+    "accuracy": 0.8,
+    "tp": 7,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.7777777777777778,
+    "recall": 1.0,
+    "f1": 0.8750000000000001,
+    "p50Seconds": 1.527402090956457,
+    "p95Seconds": 1.6051282139960676,
+    "failures": 0
+  },
+  "paddingPredictionAgreement": {
+    "same": 137,
+    "total": 137
+  },
+  "mrebel": {
+    "scoredKoreanCases": 9,
+    "tp": 5,
+    "fp": 2,
+    "fn": 1,
+    "precision": 0.7142857142857143,
+    "recall": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "failures": 0,
+    "unfinished": 0,
+    "p50Seconds": 9.065835344023071,
+    "p95Seconds": 15.803419020026922,
+    "triples": 17,
+    "unalignedTriples": 0
+  },
+  "bertOnOverlappingLabelProbeSubset": {
+    "n": 9,
+    "accuracy": 0.7777777777777778,
+    "tp": 6,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571428571428571,
+    "p50Seconds": 1.527402090956457,
+    "p95Seconds": 1.6051282139960676,
+    "failures": 0
+  },
+  "mrebelDocumentProbes": {
+    "scoredKoreanCases": 5,
+    "tp": 2,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "failures": 0,
+    "unfinished": 0,
+    "p50Seconds": 6.1044629130046815,
+    "p95Seconds": 8.65539450594224,
+    "triples": 5,
+    "unalignedTriples": 0
+  },
+  "이름·생년월일·전화·도시": {
+    "splink": {
+      "tp": 62,
+      "fp": 0,
+      "fn": 10,
+      "precision": 1.0,
+      "recall": 0.8611111111111112,
+      "f1": 0.9253731343283582
+    },
+    "conservativeRule": {
+      "tp": 55,
+      "fp": 2,
+      "fn": 17,
+      "precision": 0.9649122807017544,
+      "recall": 0.7638888888888888,
+      "f1": 0.8527131782945737
+    },
+    "phoneOnlyRule": {
+      "tp": 58,
+      "fp": 166,
+      "fn": 14,
+      "precision": 0.25892857142857145,
+      "recall": 0.8055555555555556,
+      "f1": 0.39189189189189194
+    },
+    "candidateRecall": 0.9166666666666666,
+    "testAllPairs": 2556,
+    "blockedCandidatePairs": 241,
+    "testPredictionSeconds": 0.20414201298262924,
+    "selectedThreshold": 0.95,
+    "devChoices": [
+      {
+        "threshold": 0.5,
+        "tp": 63,
+        "fp": 3,
+        "fn": 9,
+        "precision": 0.9545454545454546,
+        "recall": 0.875,
+        "f1": 0.9130434782608695
+      },
+      {
+        "threshold": 0.8,
+        "tp": 62,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "f1": 0.9253731343283582
+      },
+      {
+        "threshold": 0.9,
+        "tp": 62,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "f1": 0.9253731343283582
+      },
+      {
+        "threshold": 0.95,
+        "tp": 62,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "f1": 0.9253731343283582
+      },
+      {
+        "threshold": 0.99,
+        "tp": 42,
+        "fp": 0,
+        "fn": 30,
+        "precision": 1.0,
+        "recall": 0.5833333333333334,
+        "f1": 0.7368421052631579
+      }
+    ],
+    "falsePositivePairs": [],
+    "falseNegativePairs": [
+      [
+        "test-0-0",
+        "test-0-2"
+      ],
+      [
+        "test-0-1",
+        "test-0-2"
+      ],
+      [
+        "test-11-0",
+        "test-11-2"
+      ],
+      [
+        "test-11-1",
+        "test-11-2"
+      ],
+      [
+        "test-12-1",
+        "test-12-2"
+      ],
+      [
+        "test-15-1",
+        "test-15-2"
+      ],
+      [
+        "test-20-0",
+        "test-20-2"
+      ],
+      [
+        "test-20-1",
+        "test-20-2"
+      ],
+      [
+        "test-22-0",
+        "test-22-2"
+      ],
+      [
+        "test-22-1",
+        "test-22-2"
+      ]
+    ]
+  },
+  "이름·전화만": {
+    "splink": {
+      "tp": 50,
+      "fp": 10,
+      "fn": 22,
+      "precision": 0.8333333333333334,
+      "recall": 0.6944444444444444,
+      "f1": 0.7575757575757577
+    },
+    "conservativeRule": {
+      "tp": 50,
+      "fp": 10,
+      "fn": 22,
+      "precision": 0.8333333333333334,
+      "recall": 0.6944444444444444,
+      "f1": 0.7575757575757577
+    },
+    "phoneOnlyRule": {
+      "tp": 58,
+      "fp": 166,
+      "fn": 14,
+      "precision": 0.25892857142857145,
+      "recall": 0.8055555555555556,
+      "f1": 0.39189189189189194
+    },
+    "candidateRecall": 0.8888888888888888,
+    "testAllPairs": 2556,
+    "blockedCandidatePairs": 239,
+    "testPredictionSeconds": 0.16991744400002062,
+    "selectedThreshold": 0.9,
+    "devChoices": [
+      {
+        "threshold": 0.5,
+        "tp": 50,
+        "fp": 10,
+        "fn": 22,
+        "precision": 0.8333333333333334,
+        "recall": 0.6944444444444444,
+        "f1": 0.7575757575757577
+      },
+      {
+        "threshold": 0.8,
+        "tp": 50,
+        "fp": 10,
+        "fn": 22,
+        "precision": 0.8333333333333334,
+        "recall": 0.6944444444444444,
+        "f1": 0.7575757575757577
+      },
+      {
+        "threshold": 0.9,
+        "tp": 50,
+        "fp": 10,
+        "fn": 22,
+        "precision": 0.8333333333333334,
+        "recall": 0.6944444444444444,
+        "f1": 0.7575757575757577
+      },
+      {
+        "threshold": 0.95,
+        "tp": 0,
+        "fp": 0,
+        "fn": 72,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      {
+        "threshold": 0.99,
+        "tp": 0,
+        "fp": 0,
+        "fn": 72,
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0
+      }
+    ],
+    "falsePositivePairs": [
+      [
+        "test-10-0",
+        "test-11-0"
+      ],
+      [
+        "test-10-0",
+        "test-11-1"
+      ],
+      [
+        "test-10-1",
+        "test-11-0"
+      ],
+      [
+        "test-10-1",
+        "test-11-1"
+      ],
+      [
+        "test-20-0",
+        "test-21-0"
+      ],
+      [
+        "test-20-0",
+        "test-21-1"
+      ],
+      [
+        "test-20-0",
+        "test-21-2"
+      ],
+      [
+        "test-20-1",
+        "test-21-0"
+      ],
+      [
+        "test-20-1",
+        "test-21-1"
+      ],
+      [
+        "test-20-1",
+        "test-21-2"
+      ]
+    ],
+    "falseNegativePairs": [
+      [
+        "test-0-0",
+        "test-0-2"
+      ],
+      [
+        "test-0-1",
+        "test-0-2"
+      ],
+      [
+        "test-10-0",
+        "test-10-2"
+      ],
+      [
+        "test-10-1",
+        "test-10-2"
+      ],
+      [
+        "test-11-0",
+        "test-11-2"
+      ],
+      [
+        "test-11-1",
+        "test-11-2"
+      ],
+      [
+        "test-12-0",
+        "test-12-2"
+      ],
+      [
+        "test-12-1",
+        "test-12-2"
+      ],
+      [
+        "test-15-0",
+        "test-15-2"
+      ],
+      [
+        "test-15-1",
+        "test-15-2"
+      ],
+      [
+        "test-16-0",
+        "test-16-2"
+      ],
+      [
+        "test-16-1",
+        "test-16-2"
+      ],
+      [
+        "test-20-0",
+        "test-20-2"
+      ],
+      [
+        "test-20-1",
+        "test-20-2"
+      ],
+      [
+        "test-22-0",
+        "test-22-2"
+      ],
+      [
+        "test-22-1",
+        "test-22-2"
+      ],
+      [
+        "test-4-0",
+        "test-4-2"
+      ],
+      [
+        "test-4-1",
+        "test-4-2"
+      ],
+      [
+        "test-5-0",
+        "test-5-2"
+      ],
+      [
+        "test-5-1",
+        "test-5-2"
+      ],
+      [
+        "test-8-0",
+        "test-8-2"
+      ],
+      [
+        "test-8-1",
+        "test-8-2"
+      ]
+    ]
+  }
+}

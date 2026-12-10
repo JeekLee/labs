@@ -62,3 +62,9 @@ GLiREL은 예측 Mention과 gold Mention 입력을 따로 실행해 NER 오류 �
 
 진행 기록: [PROGRESS.md](PROGRESS.md). 요약 결과: [RESULTS.md](RESULTS.md).
 [해석과 다음 단계](INTERPRETATION.md), [구현 담당자 전달 사항](HANDOFF.md).
+
+## 추가 조사
+
+[문서 내·문서 간 관계 추출 방식 조사](research/2026-12-10-relation-extraction-methods.md):
+한국어 관계 분류기, ATLOP/DREEAM, mREBEL, OpenSanctions/nomenklatura, Splink, CodRED를
+문제 범위·운영 자원·학습 요구사항에 따라 비교한다. 모델 실행 결과가 아닌 문헌/공식 문서 조사다.

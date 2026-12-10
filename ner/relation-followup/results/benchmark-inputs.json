@@ -1,0 +1,14 @@
+{
+  "relation_list.json": {
+    "url": "https://raw.githubusercontent.com/KLUE-benchmark/KLUE/3efd98708a40ff49251fddde35453f8fbb11f536/klue_benchmark/klue-re-v1.1/relation_list.json",
+    "revision": "3efd98708a40ff49251fddde35453f8fbb11f536",
+    "sha256": "74b9b50540891b21711418a996d3fe3adb92d5d904c6e7c7f4fa7d16be83ed13",
+    "pinnedSourceVerified": true
+  },
+  "klue-re-v1.1_dev.json": {
+    "url": "https://raw.githubusercontent.com/KLUE-benchmark/KLUE/3efd98708a40ff49251fddde35453f8fbb11f536/klue_benchmark/klue-re-v1.1/klue-re-v1.1_dev.json",
+    "revision": "3efd98708a40ff49251fddde35453f8fbb11f536",
+    "sha256": "d150873430e592a5c569d35b20d88fbbbfba751dae0ffa4d8cbfb6b7321dea14",
+    "pinnedSourceVerified": true
+  }
+}

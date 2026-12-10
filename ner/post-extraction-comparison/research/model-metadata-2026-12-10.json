@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-10",
+  "note": "Metadata only; no weights downloaded or inference performed. Missing license metadata means unverified, not unrestricted.",
+  "models": [
+    {
+      "model": "Babelscape/mrebel-large",
+      "revision": "50e0587ac7ac87d28b9abd069d72333528a5aa09",
+      "languages": [
+        "ar",
+        "ca",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt",
+        "ru",
+        "sv",
+        "vi",
+        "zh"
+      ],
+      "license": "cc-by-nc-sa-4.0",
+      "safetensorsParameters": 611146967,
+      "source": "https://huggingface.co/api/models/Babelscape/mrebel-large"
+    },
+    {
+      "model": "Babelscape/rebel-large",
+      "revision": "44eb6cb4585df284ce6c4d6a7013f83fe473c052",
+      "languages": [
+        "en"
+      ],
+      "license": "cc-by-nc-sa-4.0",
+      "safetensorsParameters": 406348896,
+      "source": "https://huggingface.co/api/models/Babelscape/rebel-large"
+    },
+    {
+      "model": "klue/roberta-base",
+      "revision": "02f94ba5e3fcb7e2a58a390b8639b0fac974a8da",
+      "languages": "ko",
+      "license": null,
+      "safetensorsParameters": 110652162,
+      "source": "https://huggingface.co/api/models/klue/roberta-base"
+    }
+  ]
+}
